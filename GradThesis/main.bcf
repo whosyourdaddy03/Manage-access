@@ -2944,25 +2944,39 @@
     <bcf:citekey order="5" intorder="1">fusion_cuav</bcf:citekey>
     <bcf:citekey order="6" intorder="1">optical_cuav</bcf:citekey>
     <bcf:citekey order="7" intorder="1">zhang_calib</bcf:citekey>
-    <bcf:citekey order="8" intorder="1">bala2025review</bcf:citekey>
-    <bcf:citekey order="9" intorder="1">fpn</bcf:citekey>
-    <bcf:citekey order="9" intorder="2">ema</bcf:citekey>
-    <bcf:citekey order="10" intorder="1">yolov8_mpeb</bcf:citekey>
-    <bcf:citekey order="10" intorder="2">global_local_mav</bcf:citekey>
-    <bcf:citekey order="11" intorder="1">detfly</bcf:citekey>
-    <bcf:citekey order="12" intorder="1">ema</bcf:citekey>
-    <bcf:citekey order="13" intorder="1">bala2025review</bcf:citekey>
-    <bcf:citekey order="14" intorder="1">yolov8_mpeb</bcf:citekey>
-    <bcf:citekey order="15" intorder="1">fpn</bcf:citekey>
-    <bcf:citekey order="15" intorder="2">panet</bcf:citekey>
-    <bcf:citekey order="16" intorder="1">detfly</bcf:citekey>
-    <bcf:citekey order="17" intorder="1">cbam</bcf:citekey>
-    <bcf:citekey order="18" intorder="1">ema</bcf:citekey>
-    <bcf:citekey order="19" intorder="1">zhang_calib</bcf:citekey>
-    <bcf:citekey order="20" intorder="1">kalman</bcf:citekey>
-    <bcf:citekey order="21" intorder="1">adaptive_kf</bcf:citekey>
-    <bcf:citekey order="21" intorder="2">adaptive_noise</bcf:citekey>
-    <bcf:citekey order="22" intorder="1" nocite="1">*</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">faster_rcnn</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">yolo</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">rt_detr</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">fpn</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">panet</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">cbam</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">ema</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">yolov8_mpeb</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">global_local_mav</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">detfly</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">visdrone</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">bala2025review</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">sort</bcf:citekey>
+    <bcf:citekey order="21" intorder="1">ocsort</bcf:citekey>
+    <bcf:citekey order="22" intorder="1">bytetrack</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">adaptive_kf</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">adaptive_noise</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">zhang_calib</bcf:citekey>
+    <bcf:citekey order="26" intorder="1">hartley_mvg</bcf:citekey>
+    <bcf:citekey order="27" intorder="1">mav_pose_da</bcf:citekey>
+    <bcf:citekey order="28" intorder="1">ema</bcf:citekey>
+    <bcf:citekey order="29" intorder="1">bala2025review</bcf:citekey>
+    <bcf:citekey order="30" intorder="1">yolov8_mpeb</bcf:citekey>
+    <bcf:citekey order="31" intorder="1">fpn</bcf:citekey>
+    <bcf:citekey order="31" intorder="2">panet</bcf:citekey>
+    <bcf:citekey order="32" intorder="1">detfly</bcf:citekey>
+    <bcf:citekey order="33" intorder="1">cbam</bcf:citekey>
+    <bcf:citekey order="34" intorder="1">ema</bcf:citekey>
+    <bcf:citekey order="35" intorder="1">zhang_calib</bcf:citekey>
+    <bcf:citekey order="36" intorder="1">kalman</bcf:citekey>
+    <bcf:citekey order="37" intorder="1">adaptive_kf</bcf:citekey>
+    <bcf:citekey order="37" intorder="2">adaptive_noise</bcf:citekey>
+    <bcf:citekey order="38" intorder="1" nocite="1">*</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">

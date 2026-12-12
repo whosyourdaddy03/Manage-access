@@ -32,7 +32,7 @@
 
 \begin{table}[htbp]
 \centering
-\caption{不同目标情况下的三态转换触发条件}
+\bicaption{不同目标情况下的三态转换触发条件}{Trigger conditions for three-state transitions under different target scenarios}
 \label{tab:ch4-state-transition}
 \small
 \renewcommand{\arraystretch}{1.4}
@@ -108,7 +108,7 @@
 
 \begin{table}[htbp]
 \centering
-\caption{三态跟踪、定位与遮挡处理的主要参数}
+\bicaption{三态跟踪、定位与遮挡处理的主要参数}{Key parameters of three-state tracking, localization and occlusion handling}
 \label{tab:ch4-params}
 \small
 \begin{tabularx}{\textwidth}{P{3.5cm} L{5.0cm} Z}
@@ -131,7 +131,7 @@
 算法~\ref{alg:ch4-tracking}给出了主要的逐帧处理过程。搜索时选择最可信的候选建立航迹，锁定后优先选择与上一帧目标位置接近的候选；有真实检测时更新距离、角度和滤波状态，没有有效检测且原航迹仍存在时，按照第4.2.4节进行限时预测。
 
 \begin{algorithm}[htbp]
-\caption{三态目标跟踪、单目定位与遮挡处理}
+\bicaption{三态目标跟踪、单目定位与遮挡处理}{Three-state target tracking, monocular localization and occlusion handling}
 \label{alg:ch4-tracking}
 \small
 \begin{algorithmic}[1]
@@ -190,7 +190,7 @@
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.94\textwidth]{images/pictures/dashboard_statemachine.png}
-\caption{集成平台中的目标状态、距离与方位显示}
+\bicaption{集成平台中的目标状态、距离与方位显示}{Target state, distance and azimuth display on the integrated platform}
 \label{fig:ch4-platform}
 \end{figure}
 
@@ -212,7 +212,7 @@
 
 \begin{table}[htbp]
 \centering
-\caption{仿真系统跟踪定位结果（2818帧，约87\,s）}
+\bicaption{仿真系统跟踪定位结果（2818帧，约87\,s）}{Simulation tracking and localization results (2818 frames, approx. 87\,s)}
 \label{tab:ch4-esim}
 \small
 \begin{tabularx}{\textwidth}{P{0.67\textwidth} Q}
@@ -239,7 +239,7 @@
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.96\textwidth]{images/pictures/sim_angle_error_2panel.pdf}
-\caption{仿真系统的角度误差双联分析视图}
+\bicaption{仿真系统的角度误差双联分析视图}{Paired angle-error analysis view of the simulation system}
 \label{fig:ch4-sim-analysis}
 \end{figure}
 
@@ -247,7 +247,7 @@
 
 \begin{table}[htbp]
 \centering
-\caption{实拍视频的距离滤波对比}
+\bicaption{实拍视频的距离滤波对比}{Distance filtering comparison on real-captured video}
 \label{tab:ch4-e3-filter}
 \small
 \begin{tabularx}{\textwidth}{Q P{0.25\textwidth} P{0.25\textwidth}}
@@ -268,7 +268,7 @@
 
 \begin{table}[htbp]
 \centering
-\caption{正常录像与遮挡场景的状态测试结果}
+\bicaption{正常录像与遮挡场景的状态测试结果}{State transition test results for normal recording and occlusion scenarios}
 \label{tab:ch4-gtest}
 \small
 \begin{tabularx}{\textwidth}{P{0.23\textwidth} Q Q Q Q Q Q}
@@ -297,7 +297,7 @@ C13 遮挡第3轮 & 437 & 259 & 154 & 24 & 59.3\% & 94.5\% \\
 
 \begin{table}[htbp]
 \centering
-\caption{实拍视频的未来轨迹预测对比}
+\bicaption{实拍视频的未来轨迹预测对比}{Future trajectory prediction comparison on real-captured video}
 \label{tab:ch4-e3-pred}
 \small
 \begin{tabularx}{\textwidth}{Q Q Q Q}
@@ -346,7 +346,7 @@ C13 遮挡第3轮 & 437 & 259 & 154 & 24 & 59.3\% & 94.5\% \\
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.76\textwidth]{images/pictures/chart_threshold.png}
-\caption{继续跟踪所需置信度对跟踪结果的影响}
+\bicaption{继续跟踪所需置信度对跟踪结果的影响}{Effect of confidence threshold for continued tracking on tracking results}
 \label{fig:ch4-threshold}
 \end{figure}
 
@@ -357,7 +357,7 @@ C13 遮挡第3轮 & 437 & 259 & 154 & 24 & 59.3\% & 94.5\% \\
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.76\textwidth]{images/pictures/chart_size.png}
-\caption{等效尺寸设置对测距结果的影响}
+\bicaption{等效尺寸设置对测距结果的影响}{Effect of equivalent size settings on ranging results}
 \label{fig:ch4-size}
 \end{figure}
 

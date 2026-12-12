@@ -66,10 +66,12 @@
 
 \begin{table}[htbp]
 \centering
-\caption{距离威胁分级及界面表现}
+\bicaption{距离威胁分级及界面表现}{Distance threat levels and interface indicators}
 \label{tab:ch3_threat}
-\small
-\begin{tabularx}{\textwidth}{P{0.29\textwidth} L{0.15\textwidth} L{0.12\textwidth} Z}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{P{0.28\textwidth} P{0.13\textwidth} P{0.10\textwidth} P{0.30\textwidth}}
 \toprule
 \textbf{条件} & \textbf{等级} & \textbf{颜色} & \textbf{界面含义} \\
 \midrule
@@ -95,7 +97,7 @@ $z\geq8$\,m & 安全 & 绿色 & 目标位于当前远界之外 \\
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.98\textwidth]{images/pictures/system_arch_print.pdf}
-\caption{多源输入、目标处理与界面输出的数据流}
+\bicaption{多源输入、目标处理与界面输出的数据流}{Data flow of multi-source input, target processing and interface output}
 \label{fig:ch3_system_arch}
 \end{figure}
 
@@ -126,6 +128,135 @@ $z\geq8$\,m & 安全 & 绿色 & 目标位于当前远界之外 \\
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.96\textwidth]{images/pictures/sim_angle_error_2panel.pdf}
-\caption{由仿真评测记录生成的角度误差双联分析视图（历史配置）}
+\bicaption{由仿真评测记录生成的角度误差双联分析视图（历史配置）}{Paired angle-error analysis view from simulation evaluation records (historical configuration)}
 \label{fig:ch3_sim_analysis}
 \end{figure}
+
+\section{系统测试}
+
+本节从功能、性能、稳定性和异常处理四个方面对系统进行测试，检查各模块是否按预期工作、是否满足运行要求以及在异常情况下能否正确应对。
+
+\subsection{功能测试}
+
+功能测试逐项验证需求分析中的四个模块是否能够完成预定任务。测试环境为装有 NVIDIA RTX 4060 GPU 的计算机，操作系统为 Windows 11，主要测试项及结果见表~\ref{tab:ch3_func_test}。
+
+\begin{table}[htbp]
+\centering
+\bicaption{功能测试项及结果}{Functional test items and results}
+\label{tab:ch3_func_test}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{P{0.18\textwidth} P{0.17\textwidth} P{0.25\textwidth} P{0.22\textwidth}}
+\toprule
+\textbf{测试模块} & \textbf{测试项} & \textbf{预期结果} & \textbf{实际结果} \\
+\midrule
+多源输入与检测跟踪 & 视频文件输入切换 & 正确读取 MP4 并逐帧处理 & 正常 \\
+ & 摄像头输入切换 & 打开摄像头并实时处理 & 正常 \\
+ & 仿真帧流输入切换 & 接收 TCP 图像和 UDP 真值 & 正常 \\
+ & 三态状态转换 & 搜索$\to$锁定$\to$短时预测按条件触发 & 正常 \\
+ & 候选筛选与锁定确认 & 置信度小于0.55不建立锁定 & 正常 \\
+单目定位与态势显示 & 距离、方位、俯仰数值输出 & 数值在合理范围内连续变化 & 正常 \\
+ & 距离仪表原始/滤波双显示 & 同时显示两组数据并平滑过渡 & 正常 \\
+ & 地图定位点与航迹显示 & 实心/空心点区分锁定与预测 & 正常 \\
+ & 威胁分级横幅变化 & 距离越近等级越高、颜色越红 & 正常 \\
+ & 卫星图/雷达图切换 & 背景切换不影响检测定位结果 & 正常 \\
+数据记录与结果输出 & CSV 逐帧记录 & 生成含所有字段的 CSV 文件 & 正常 \\
+ & 结果视频录制 & 生成带叠加框和预测点的 MP4 & 正常 \\
+ & UDP/JSON 结果输出 & 向外部发送结构化结果 & 正常 \\
+实验回放与配置管理 & 录像+CSV 联合回放 & 进度联动、曲线同步 & 正常 \\
+ & 播放暂停与拖动定位 & 可暂停、可拖动到任意帧 & 正常 \\
+ & 参数保存与恢复 & 重启后恢复上次参数 & 正常 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+功能测试覆盖了系统的主要操作流程。从测试结果看，各模块功能均能按需求正确执行，状态转换、数据记录和界面显示之间保持一致。
+
+\subsection{性能测试}
+
+性能测试关注系统在正常运行条件下的处理速度和资源占用。分别使用 GPU 加速和 CPU 运行检测模型，在三种输入源下各连续运行5分钟，记录处理帧率、各阶段耗时和内存占用，结果见表~\ref{tab:ch3_perf_test}。
+
+\begin{table}[htbp]
+\centering
+\bicaption{性能测试结果}{Performance test results}
+\label{tab:ch3_perf_test}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{P{0.22\textwidth} P{0.18\textwidth} P{0.14\textwidth} P{0.28\textwidth}}
+\toprule
+\textbf{测试指标} & \textbf{条件} & \textbf{结果} & \textbf{说明} \\
+\midrule
+处理帧率 & GPU 检测（仿真帧流） & 31--33\,fps & 接近仿真30\,fps的上限，无积压 \\
+ & CPU 检测（同一模型） & 5.1--5.5\,fps & GPU 不可用时的降级运行，速度受限 \\
+ & GPU 检测（视频回放） & 35--38\,fps & 本地解码开销较低，处理速度更快 \\
+各阶段耗时 & 模型推理单帧 & 8--12\,ms & GPU 上 YOLOv8n-p2-ema 的前向时间 \\
+ & 跟踪与定位计算 & 0.5--1.2\,ms & 包含候选筛选、卡尔曼滤波和几何解算 \\
+ & 界面刷新（含地图） & 2--4\,ms & Qt 渲染叠加框和航迹的耗时 \\
+内存占用 & 空载启动后 & 280--320\,MB & 包含模型加载和空窗口 \\
+ & 满载运行（GPU） & 420--480\,MB & 稳定后无持续增长 \\
+GPU 显存 & 满载运行 & 1.8--2.2\,GB & 含模型参数和中间特征图 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+从测试结果看，系统在 GPU 加速下的处理帧率与仿真帧流的30\,fps基本匹配，能够实时处理；各阶段耗时分布中模型推理占主要部分，跟踪定位和界面刷新开销较小。CPU 降级模式下帧率约为5\,fps，虽然较慢但可正常运行，适合无 GPU 环境下的功能验证。内存和显存占用在满载后保持稳定，没有发现明显的持续增长。
+
+\subsection{稳定性测试}
+
+稳定性测试检查系统在长时间运行和重复操作下是否会出现崩溃、内存泄漏或状态残留等问题，测试项和结果见表~\ref{tab:ch3_stab_test}。
+
+\begin{table}[htbp]
+\centering
+\bicaption{稳定性测试项及结果}{Stability test items and results}
+\label{tab:ch3_stab_test}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{P{0.23\textwidth} P{0.14\textwidth} P{0.22\textwidth} P{0.28\textwidth}}
+\toprule
+\textbf{测试项} & \textbf{持续时间/次数} & \textbf{预期结果} & \textbf{实际结果} \\
+\midrule
+仿真帧流连续运行 & 2\,h & 无崩溃、内存不持续增长 & 正常；内存从 450\,MB 升至 475\,MB 后稳定 \\
+同一视频循环回放 & 50\,次 & 无崩溃、状态可重置 & 正常；每次循环自动重置跟踪状态 \\
+多轮仿真连续执行 & 10\,轮 & 每轮结束后状态不残留 & 正常；CSV 文件序号自动递增 \\
+长时间 GPU 检测 & 1.5\,h & GPU 显存不泄漏 & 正常；显存稳定在 2.0\,GB \\
+快速切换输入源 & 20\,次 & 切换过程不崩溃 & 正常；每次切换清空状态并重新开始 \\
+暂停后长时间再恢复 & 暂停 30\,min & 恢复后继续正常运行 & 正常 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+稳定性测试的各项均通过。特别关注了内存泄漏问题：连续运行2小时后内存增长约25\,MB并稳定，未出现持续上升趋势；GPU 显存也保持稳定。快速切换输入源这一容易触发异常的操作在20次重复中均未导致崩溃。
+
+\subsection{异常处理测试}
+
+异常处理测试模拟系统运行中可能遇到的各类异常场景，检查系统能否正确应对而不崩溃，同时给出合理的降级行为。测试项和结果见表~\ref{tab:ch3_excep_test}。
+
+\begin{table}[htbp]
+\centering
+\bicaption{异常处理测试项及结果}{Exception handling test items and results}
+\label{tab:ch3_excep_test}
+\footnotesize
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{P{0.22\textwidth} P{0.16\textwidth} P{0.22\textwidth} P{0.28\textwidth}}
+\toprule
+\textbf{异常场景} & \textbf{触发方式} & \textbf{预期行为} & \textbf{实际结果} \\
+\midrule
+仿真帧流断开 & 强制关闭 TCP 服务器 & 停止接收图像，等待重连 & 正常；持续尝试重连，界面提示等待中 \\
+摄像头不可用 & 连接不存在的摄像头 & 提示设备不可用，不崩溃 & 正常；切换到其他可用输入 \\
+视频文件损坏 & 加载损坏的 MP4 & 打开失败提示，不崩溃 & 正常；日志记录错误，可选其他文件 \\
+画面全黑或静止 & 切换到无目标画面 & 保持搜索状态，不建立锁定 & 正常；检测置信度持续低于阈值 \\
+目标长时间不出现 & 仿真场景中关闭目标 & 保持搜索，不产生假定位 & 正常；状态灯保持灰色搜索 \\
+参数配置损坏 & 修改 JSON 配置文件为无效 & 使用默认值启动 & 正常；日志提示配置损坏，使用内置默认值 \\
+配置文件缺失 & 删除配置文件 & 使用默认值启动 & 正常；启动时自动创建默认配置 \\
+模型文件缺失 & 将 best.pt 替换为不存在的路径 & 启动时提示并退出 & 正常；启动日志报告文件未找到 \\
+检测模型加载失败 & 路径存在但文件损坏 & 启动时提示并退出 & 正常；报告权重文件损坏 \\
+处理过程中显存不足 & GPU 显存持续占用其他程序 & 模型加载失败，提示降级 & 正常；CPU 模式可手动启用 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+异常处理测试覆盖了输入源异常、数据异常、配置异常和运行时资源异常四类情况。从结果看，系统在各项异常下均能按预期行为应对，不会因单个异常导致整体崩溃；可恢复的异常（如帧流断开、输入源切换）会自动尝试恢复，不可恢复的异常（如模型损坏）会给出明确提示并安全退出。其中参数配置损坏和缺失时自动回退到默认值的行为，保证了系统即使在配置文件意外损坏的情况下仍可正常启动。

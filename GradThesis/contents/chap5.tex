@@ -48,7 +48,7 @@
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.96\textwidth]{images/pictures/network_arch.pdf}
-\caption{协同检测网络结构}
+\bicaption{协同检测网络结构}{Structure of the collaborative detection network}
 \label{fig:ch5_network}
 \end{figure}
 
@@ -81,7 +81,7 @@
 
 \begin{table}[htbp]
 \centering
-\caption{仿真失效分析与距离分层采样设计}
+\bicaption{仿真失效分析与距离分层采样设计}{Simulation failure analysis and distance-stratified sampling design}
 \label{tab:ch5_sampling}
 \small
 \begin{tabularx}{\textwidth}{P{0.14\textwidth} P{0.08\textwidth} L{0.24\textwidth} Z}
@@ -139,7 +139,7 @@
 
 \begin{table}[htbp]
 \centering
-\caption{\textcolor{black}{公开数据集}检测模型训练配置}
+\bicaption{\textcolor{black}{公开数据集}检测模型训练配置}{Detection model training configuration on the public dataset}
 \label{tab:ch5_train_config}
 \small
 \begin{tabularx}{\textwidth}{P{0.28\textwidth} Z}
@@ -162,7 +162,7 @@
 组合改进模型的构建与公开数据训练流程见算法~\ref{alg:ch5-train}。四种结构共用数据读取、损失计算和验证流程，结构差异仅限于高分辨率分支与注意力模块的配置；最佳权重按验证记录中的 mAP50-95 选取。
 
 \begin{algorithm}[htbp]
-\caption{组合改进模型构建与公开数据训练}
+\bicaption{组合改进模型构建与公开数据训练}{Construction of the combined improved model and training on the public dataset}
 \label{alg:ch5-train}
 \small
 \begin{algorithmic}[1]
@@ -198,7 +198,7 @@
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.88\textwidth]{images/pictures/training_curves_p2ema.pdf}
-\caption{\textcolor{black}{组合改进模型在公开数据集上的训练过程曲线}}
+\bicaption{\textcolor{black}{组合改进模型在公开数据集上的训练过程曲线}}{Training curves of the combined improved model on the public dataset}
 \label{fig:ch5_training}
 \end{figure}
 
@@ -222,7 +222,7 @@ w_b&=2.62h_b.
 
 \begin{table}[htbp]
 \centering
-\caption{仿真微调训练配置}
+\bicaption{仿真微调训练配置}{Simulation fine-tuning training configuration}
 \label{tab:ch5_finetune_config}
 \small
 \begin{tabularx}{\textwidth}{P{0.28\textwidth} Z}
@@ -249,7 +249,7 @@ w_b&=2.62h_b.
 仿真样本自动标注与适度微调流程见算法~\ref{alg:ch5-finetune}。采集阶段负责补充不同距离下的仿真样本，训练阶段保持\textcolor{black}{网络各层及其连接方式}不变，最终模型是否可用仍由另一段仿真录像检验。
 
 \begin{algorithm}[htbp]
-\caption{仿真样本自动标注与适度微调}
+\bicaption{仿真样本自动标注与适度微调}{Automatic simulation sample annotation and moderate fine-tuning}
 \label{alg:ch5-finetune}
 \small
 \begin{algorithmic}[1]
@@ -291,7 +291,7 @@ w_b&=2.62h_b.
 \subfloat[样本一：基线模型]{\includegraphics[width=0.90\textwidth]{images/pictures/compare_01_baseline.png}}
 \par\vspace{6pt}
 \subfloat[样本一：协同模型]{\includegraphics[width=0.90\textwidth]{images/pictures/compare_01_combined.png}}
-\caption{基线与协同模型的典型检测样本对比（绿框为无人机检测结果）}
+\bicaption{基线与协同模型的典型检测样本对比（绿框为无人机检测结果）}{Comparison of representative detection samples between baseline and collaborative models (green boxes indicate UAV detections)}
 \label{fig:ch5_compare}
 \end{figure}
 
@@ -301,7 +301,7 @@ w_b&=2.62h_b.
 \subfloat[样本二：基线模型]{\includegraphics[width=0.90\textwidth]{images/pictures/compare_02_baseline.png}}
 \par\vspace{6pt}
 \subfloat[样本二：协同模型]{\includegraphics[width=0.90\textwidth]{images/pictures/compare_02_combined.png}}
-\caption{基线与协同模型的典型检测样本对比（续；绿框为无人机检测结果）}
+\bicaption{基线与协同模型的典型检测样本对比（续；绿框为无人机检测结果）}{Comparison of representative detection samples between baseline and collaborative models (continued; green boxes indicate UAV detections)}
 \end{figure}
 
 \section{实验验证}
@@ -335,7 +335,7 @@ v5和v7是本文两次仿真闭环实验记录的版本编号。v5对应微调�
 
 \begin{table}[htbp]
 \centering
-\caption{检测模型消融实验结果（\textcolor{black}{公开数据集}验证集，输入尺寸为$640\times640$）}
+\bicaption{检测模型消融实验结果（\textcolor{black}{公开数据集}验证集，输入尺寸为$640\times640$）}{Detection model ablation results (public dataset validation set, input size $640\times640$)}
 \label{tab:ch5_ablation}
 \scriptsize
 \setlength{\tabcolsep}{3pt}
@@ -362,14 +362,14 @@ v5和v7是本文两次仿真闭环实验记录的版本编号。v5对应微调�
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.72\textwidth]{images/pictures/pr_curve_p2ema.png}
-\caption{\textcolor{black}{组合改进模型在公开数据集验证集上的}精确率—召回率曲线}
+\bicaption{\textcolor{black}{组合改进模型在公开数据集验证集上的}精确率—召回率曲线}{Precision-recall curves of the combined improved model on the public dataset validation set}
 \label{fig:ch5_pr}
 \end{figure}
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.68\textwidth]{images/pictures/confusion_matrix_p2ema.png}
-\caption{\textcolor{black}{组合改进模型在公开数据集验证集上的归一化混淆矩阵}}
+\bicaption{\textcolor{black}{组合改进模型在公开数据集验证集上的归一化混淆矩阵}}{Normalized confusion matrix of the combined improved model on the public dataset validation set}
 \label{fig:ch5_cm}
 \end{figure}
 
@@ -397,7 +397,7 @@ Faster R-CNN采用区域建议和候选区域精修的两阶段流程。评价�
 
 \begin{table}[htbp]
 \centering
-\caption{仿真微调前后仿真检测结果}
+\bicaption{仿真微调前后仿真检测结果}{Simulation detection results before and after fine-tuning}
 \label{tab:ch5_finetune_result}
 \small
 \begin{tabularx}{\textwidth}{P{0.26\textwidth} L{0.30\textwidth} Z}
@@ -422,14 +422,14 @@ v7 的 100\% 指 2818 帧全轨迹，而不是只截取 3至10\,m 中表现较�
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.90\textwidth]{images/pictures/deadzone_before_after.pdf}
-\caption{仿真微调前后检测死区现象对比}
+\bicaption{仿真微调前后检测死区现象对比}{Comparison of the detection dead-zone phenomenon before and after fine-tuning}
 \label{fig:ch5_deadzone}
 \end{figure}
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.92\textwidth]{images/pictures/sim_angle_error_2panel.pdf}
-\caption{微调后仿真角度误差分析}
+\bicaption{微调后仿真角度误差分析}{Simulation angle-error analysis after fine-tuning}
 \label{fig:ch5_sim_analysis}
 \end{figure}
 
@@ -440,7 +440,7 @@ v7 的 100\% 指 2818 帧全轨迹，而不是只截取 3至10\,m 中表现较�
 
 \begin{table}[htbp]
 \centering
-\caption{微调前后逐距离样本数与检出率}
+\bicaption{微调前后逐距离样本数与检出率}{Sample counts and detection rates by distance bin before and after fine-tuning}
 \label{tab:ch5_distance}
 \small
 \begin{tabularx}{\textwidth}{P{0.13\textwidth} P{0.10\textwidth} P{0.10\textwidth} P{0.10\textwidth} P{0.10\textwidth} Z}

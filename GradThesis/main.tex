@@ -1,5 +1,8 @@
 \documentclass{ustbthesis}
 
+% 注：模板默认使用 cleardoublepage 实现双面印刷（章节起始页为奇数页），
+% 这是模板标准行为，不再覆盖为 clearpage。
+
 \usepackage[backend=biber,
     style=gb7714-2015,
     sortcites=true,
@@ -7,21 +10,19 @@
     autopunct=true,
     hyperref=true,
     natbib]{biblatex}
-\hypersetup{hidelinks,colorlinks=false,citecolor=black}
 \addbibresource{myrefs.bib}
 
 \usepackage{tabularx}
 \usepackage{amsmath}
 \usepackage{amssymb}
 \usepackage[labelfont=bf,textfont=bf,font=small]{subfig}
-\setlength{\headheight}{13pt}
 \newcommand{\figref}[1]{~\ref{#1}~}
 \newcommand{\tabref}[1]{~\ref{#1}~}
 \newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcolumntype{Q}{>{\centering\arraybackslash}X}
 \newcolumntype{Z}{>{\raggedright\arraybackslash}X}
-% 多行公式行间距使用模板默认值（\jot = 3pt）。
+\setlength{\jot}{5pt}
 \AtBeginEnvironment{table}{%
   \renewcommand{\arraystretch}{1.4}%
   \setlength{\tabcolsep}{6pt}%
@@ -29,7 +30,7 @@
 
 % 盲审匿名只改这一处：\anontrue 为匿名稿，\anonfalse 为正式稿。
 \newif\ifanon
-\anontrue
+\anonfalse
 
 % 封面信息：学号请在提交前补全。
 \ifanon
@@ -38,6 +39,8 @@
   \StudentCode{}
   \Supervisor{}
   \EnglishSupervisor{}
+  \SupervisorUnit{}
+  \SupervisorTitle{}
   \hypersetup{pdfauthor={}}
 \else
   \Author{梁 辰}
@@ -45,6 +48,8 @@
   \StudentCode{M202440106}
   \Supervisor{段世红}
   \EnglishSupervisor{Shihong Duan}
+  \SupervisorUnit{北京科技大学}
+  \SupervisorTitle{副教授}
 \fi
 \Title{面向反无人机场景的无人机识别与定位系统设计与实现}
 \EnglishTitle{Design and Implementation of a UAV Recognition and Localization System for Counter-UAV Scenarios}
@@ -98,15 +103,19 @@
 
 \chapter*{参考文献}\addcontentsline{toc}{chapter}{参考文献}
 \nocite{*}
-\printbibliography[heading=none]
+% 参考文献区域内禁止西文断词（局部生效，不影响正文）
+{%
+  \pretolerance=10000\relax
+  \tolerance=10000\relax
+  \emergencystretch=3em\relax
+  \printbibliography[heading=none]
+}
 
 \ifanon\else
   \include{contents/thanks}
   \include{contents/mresume}
 \fi
 \postDeclarations
-\ifanon\else
-  \include{contents/dataset}
-\fi
+\include{contents/dataset}
 
 \end{document}

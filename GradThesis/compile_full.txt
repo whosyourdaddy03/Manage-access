@@ -1,0 +1,251 @@
+﻿This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(ustbthesis.cls
+Document Class: ustbthesis 2023/09/01 v0.1 北京科技大学硕士学位论文模板
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex\ctexbook.cls
+
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex/config\ctexbackend
+.cfg)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-xet
+ex.def))
+Document Class: ctexbook 2026/08/11 v2.6.5 Chinese adapter for class book (CTEX
+)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex\ctexhook.sty
+
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex\ctexpatch.sty
+
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/base\fix-cm.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/base\ts1enc.def))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex/config\ctexopts.cf
+g) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/base\book.cls
+Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/base\bk12.clo))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex/engine\ctex-engine
+-xetex.def
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/xelatex/xecjk\xeCJK.sty
+
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xtemplate\xt
+emplate.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec-xetex
+.sty (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.cfg))
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/xelatex/xecjk\xeCJK.cfg)))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/zhnumber\zhnumber.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/zhnumber\zhnumber-utf8.
+cfg))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex/scheme\ctex-scheme
+-chinese-book.def
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex/config\ctex-name-u
+tf8.cfg))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex\ctex-cs4size.clo)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex/fontset\ctex-fonts
+et-windows.def))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ctex/config\ctex.cfg)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+
+
+Package xcolor Warning: Package option `hyperref' is obsolete and ignored on in
+put line 265.
+
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.def)
+ (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx
+)) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\x11nam.def)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\svgnam.def)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+)))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hxetex.def
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty)))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/grffile\grffile.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/xelatex/xecjk\xeCJKfntef.sty
+
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/ulem\ulem.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/l3experimental/l3draw\l
+3draw.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/accsupp\accsupp.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/accsupp\accsupp-dvipdfm
+.def)))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titletoc.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/paralist\paralist.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/tabu\tabu.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/varwidth\varwidth.sty)
+==> First Aid for varwidth.sty applied!
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/makecell\makecell.sty
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty))
+ (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/caption\bicaption.sty)
+ (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/newfloat\newfloat.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithm.st
+y (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithmic.
+sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty))
+ (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.def))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-dm.def)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-unicode.de
+f)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-compat.def
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.def
+)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-natbib.def
+) (gb7714-2015.bbx
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\numeric-co
+mp.bbx
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\numeric.bb
+x
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\standard.b
+bx)))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/xstring\xstring.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/xstring\xstring.tex))
+) (gb7714-2015.cbx
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/cbx\numeric-co
+mp.cbx)
+
+Package biblatex Warning: Redefining '\citet'.
+
+
+Package biblatex Warning: Redefining '\citep'.
+
+) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.cfg
+)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-case-expl3
+.sty))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+ (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/subfig\subfig.sty)
+(main.aux (contents/abstract.aux)) (main.out) (main.out)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/lbx\english.lb
+x)
+No file main.bbl.
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+[1] [2]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 12.64723pt, for example:
+(fancyhdr)                \setlength{\headheight}{12.64723pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
+
+[3] [4]
+Overfull \hbox (23.07875pt too wide) in paragraph at lines 87--87
+[][] 
+xelatex : 
+所在位置 行:15 字符: 1723
++ ... te\a20261212"; xelatex -interaction=nonstopmode main.tex 2>&1 | Out-F ...
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+dvipdfmx:fatal: Unable to open "main.pdf".
+
+No output PDF file written.
+miktex-dvipdfmx: major issue: So far, you have not checked for MiKTeX updates.
+[5] [6] (contents/abstract.tex
+
+LaTeX Font Warning: Font shape `TU/SimHei(0)/b/n' undefined
+(Font)              using `TU/SimHei(0)/m/n' instead on input line 1.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 12.64723pt, for example:
+(fancyhdr)                \setlength{\headheight}{12.64723pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
+
+
+Sorry, but C:\Users\liang\AppData\Local\Programs\MiKTeX\miktex\bin\x64\xelatex.exe did not succeed.
+
+The log file hopefully contains the information to get MiKTeX going again:
+
+  C:\Users\liang\AppData\Local\MiKTeX\miktex\log\xelatex.log
+xelatex: major issue: So far, you have not checked for MiKTeX updates.
+[1

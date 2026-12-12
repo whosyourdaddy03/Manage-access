@@ -1,16 +1,16 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesClass{ustbthesis}[2023/09/01 v0.1 北京科技大学博士学位论文模板]
+\ProvidesClass{ustbthesis}[2023/09/01 v0.1 北京科技大学硕士学位论文模板]
 \LoadClass[zihao=-4,a4paper,twoside]{ctexbook}
 \RequirePackage{calc,etoolbox,expl3,xparse}
 
 \RequirePackage[x11names,svgnames,table,hyperref]{xcolor}
-\RequirePackage[colorlinks,breaklinks,linkcolor=black]{hyperref}
+\RequirePackage[colorlinks,breaklinks,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
 \ProvideDocumentCommand{\sanhao}{}{\fontsize{16pt}{24pt}\selectfont}
 \ProvideDocumentCommand{\erhao}{}{\fontsize{22pt}{33pt}\selectfont}
 \ProvideDocumentCommand{\chuhao}{}{\fontsize{42pt}{80pt}\selectfont}
 %\RequirePackage[margin=1in]{geometry}
 %\RequirePackage[left=2.5cm,right=2.5cm, top=3cm,bottom=2.5cm,includeheadfoot]{geometry}
-\RequirePackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm]{geometry}
+\RequirePackage[left=3cm,right=3cm, top=3cm,bottom=2cm,bindingoffset=1cm,]{geometry}
 \RequirePackage{graphicx}
 \RequirePackage[multidot,filenameencoding=utf8,space]{grffile}
 %\RequirePackage[most,minted]{tcolorbox}
@@ -25,8 +25,10 @@
 \RequirePackage{setspace}
 
 \setlength{\parindent}{2em}
+%\setlength{\parskip}{0.5em plus .2ex minus .5ex}
 \setlength{\parskip}{0.1em plus .1ex minus .1ex}
-\linespread{1.5}
+%\renewcommand{\baselinestretch}{1.2}
+\linespread{1.3}
 \xeCJKsetup{CJKmath=true}
 
 \everydisplay{
@@ -66,10 +68,10 @@
 
 \RenewDocumentCommand\contentsname{}{目\hspace{1em}录}
 \renewcommand\tableofcontents{%
-\cleardoublepage %另起一页并输出当前页的浮动内容
+\cleardoublepage %保证在奇数页
 \pagestyle{fancy} %页面风格是empty
 %\setlength{\baselineskip}{20pt}
-\linespread{1.3} %目录 1.3 倍行距（模板值）
+\linespread{1.3} %设置1.3倍行距
 %\pdfbookmark[1]{目录}{tableofcontents}
     \if@twocolumn
         \@restoncoltrue\oneclumn
@@ -274,6 +276,10 @@
 \gdef\ustb@Supervisor{}
 \ProvideDocumentCommand{\EnglishSupervisor}{m}{\gdef\ustb@EnglishSupervisor{#1}}
 \gdef\ustb@EnglishSupervisor{}
+\ProvideDocumentCommand{\SupervisorUnit}{m}{\gdef\ustb@SupervisorUnit{#1}}
+\gdef\ustb@SupervisorUnit{}
+\ProvideDocumentCommand{\SupervisorTitle}{m}{\gdef\ustb@SupervisorTitle{#1}}
+\gdef\ustb@SupervisorTitle{}
 
 % 学位类型中英文
 \ProvideDocumentCommand{\DegreeType}{m}{\gdef\ustb@DegreeType{#1}}
@@ -349,9 +355,9 @@
 \begin{center}
     {\zihao{-3}论文题目：}\zihao{-2}\bfseries\ustb@Title
 \end{center}
-% \begin{center}
-% \zihao{-2}\bfseries ---\ustb@Subtitle
-% \end{center}
+\begin{center}
+\zihao{-2}\bfseries \ifdefempty{\ustb@Subtitle}{}{---\ustb@Subtitle}
+\end{center}
 }
 \ProvideDocumentCommand{\TitlePageFooter}{}{
 {\setlength\parindent{22.21mm}
@@ -376,9 +382,9 @@
 \begin{center}
 \zihao{-2}\bfseries\ustb@EnglishTitle
 \end{center}
-% \begin{center}
-% \zihao{-2}\bfseries ---\ustb@EnglishSubtitle
-% \end{center}
+\begin{center}
+\zihao{-2}\bfseries \ifdefempty{\ustb@EnglishSubtitle}{}{---\ustb@EnglishSubtitle}
+\end{center}
 }
 
 \ProvideDocumentCommand{\SecondPage}{}{
@@ -390,7 +396,7 @@
     %\linespread{1}
     \zihao{-2}\bfseries\ustb@Title
 
-    % \bfseries ---\ustb@Subtitle
+   \ifdefempty{\ustb@Subtitle}{}{\bfseries ---\ustb@Subtitle}
 \end{center}
 
 \vfill
@@ -398,7 +404,7 @@
     \linespread{1.4}
     \zihao{-2}\bfseries\ustb@EnglishTitle
 
-    % \zihao{-2}\bfseries ---\ustb@EnglishSubtitle
+    \zihao{-2}\bfseries \ifdefempty{\ustb@EnglishSubtitle}{}{---\ustb@EnglishSubtitle}
 \end{center}
 
 \vfill
@@ -419,7 +425,7 @@
 \begin{center}
 Master Degree Candidate： \ustb@EnglishAuthor
 
-Supervisor： \ustb@EnglishSupervisor
+Supervisor \ustb@EnglishSupervisor
 
 \ustb@EnglishCollege
 
@@ -436,20 +442,17 @@ University of Science and Technology Beijing
 \ProvideDocumentCommand{\ThirdPageTopInfo}{}{
 {
 \zihao{5}
-\noindent\begin{tabu} to \textwidth {>{\begin{CJKfilltwosides}{5em}}l<{\end{CJKfilltwosides}} p{1em} X[c] >{\begin{CJKfilltwosides}{4em}}l<{\end{CJKfilltwosides}} p{1em} X[c]}
+\begin{tabu} to \textwidth {>{\begin{CJKfilltwosides}{5em}}l<{\end{CJKfilltwosides}} p{1em} X[c] >{\begin{CJKfilltwosides}{4em}}l<{\end{CJKfilltwosides}} p{1em} X[c]}
 中图分类号& ：& \ustb@CLCNumber & 学校代码 &: & \ustb@UniversityCode \\
 U D C &：& \ustb@UDCNumber & 密级 &: & \ustb@SecurityLevel \\
 \end{tabu}}
 }
 %% 表格信息
 \ProvideDocumentCommand{\ThirdPageTitleInfo}{}{
-\begin{raggedright}\zihao{4}\linespread{1.3}\selectfont
-\noindent {\bfseries 论文题目：} \wideunderline[11cm]{\zihao{4}面向反无人机场景的无人机识别与定位}\\
-\phantom{\bfseries 论文题目：}\ \wideunderline[11cm]{\zihao{4}系统设计与实现}
-
-% \noindent\vskip0.5em \phantom{\zihao{4}\bfseries 论文题目：} \wideunderline[11cm]{\zihao{4}}
-% \noindent\vskip0.5em \phantom{\zihao{4}\bfseries 论文题目：} \wideunderline[11cm]{\zihao{4} ---\ustb@Subtitle}
-\end{raggedright}
+\begin{center}\zihao{4}
+{\bfseries 论文题目：}\wideunderline[11cm]{\zihao{4}\songti 面向反无人机场景的无人机识别与定位}\\[0.4em]
+\phantom{\bfseries 论文题目：}\wideunderline[11cm]{\zihao{4}\songti 系统设计与实现}
+\end{center}
 }
 
 \ProvideDocumentCommand{\ThirdPageAuthorInfo}{}{
@@ -461,8 +464,8 @@ U D C &：& \ustb@UDCNumber & 密级 &: & \ustb@SecurityLevel \\
     \bfseries
 \noindent \begin{CJKfilltwosides}{8em}指导教师：\end{CJKfilltwosides}\ 
 \wideunderline[4em]{\ustb@Supervisor}\hfill
-单位：\wideunderline[6em]{北京科技大学}\hfill
-职称：\wideunderline[3em]{副教授}
+单位：\wideunderline[6em]{\ustb@SupervisorUnit}\hfill
+职称：\wideunderline[3em]{\ustb@SupervisorTitle}
 
 \noindent \begin{CJKfilltwosides}{8em}指导小组成员：\end{CJKfilltwosides}\ 
 \wideunderline[4em]{}\hfill
@@ -510,7 +513,7 @@ U D C &：& \ustb@UDCNumber & 密级 &: & \ustb@SecurityLevel \\
 \chapter*{\bfseries 摘\quad 要}\addcontentsline{toc}{chapter}{摘要}
 \vskip16.5pt
 }%
-{
+{%\vskip1em
 \noindent {\bfseries\zihao{-4} 关键词：}\ustb@ChineseKeywords \cleardoublepage}
 
 \ProvideDocumentEnvironment{EnglishAbstract}{}%
@@ -534,7 +537,8 @@ ABSTRACT \addcontentsline{toc}{chapter}{ABSTRACT}
 %\centerline{\bfseries\zihao{3}\linespread{2.41} Abstract}
 %\vskip16.5pt
 
-\noindent {\bfseries\zihao{-4} Key Words:} \ustb@EnglishKeywords \cleardoublepage
+%\vskip1em
+\noindent {\bfseries\zihao{-4} Key Words: } \ustb@EnglishKeywords \cleardoublepage
 }
 
 %% 序言
@@ -669,6 +673,9 @@ ABSTRACT \addcontentsline{toc}{chapter}{ABSTRACT}
 \titlespacing{\section}{0pt}{10pt}{10pt}
 \titlespacing{\subsection}{0pt}{10pt}{10pt}
 \titlespacing{\subsubsection}{0pt}{10pt}{10pt}
+
+
+\setlength{\textfloatsep}{1\baselineskip plus 0.2\baselineskip minus 0.5\baselineskip}
 
 \setlength{\textfloatsep}{5pt}
 % \RequirePackage[backend=biber, style=caspervector,utf8,

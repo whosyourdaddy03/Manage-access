@@ -55,7 +55,7 @@ w_n&=\frac{x_{\max}-x_{\min}}{W},
 本文按原始图像中的标注框面积统计目标大小，设框面积为 $A=(x_{\max}-x_{\min})(y_{\max}-y_{\min})$，即像素框宽乘以像素框高，面积单位为平方像素。\textcolor{black}{$A<32^2$ 为小目标，$32^2\leq A<96^2$ 为中目标，$A\geq96^2$ 为大目标；}$32^2$ 和 $96^2$ 分别表示边长为 $32$、$96$ 像素的正方形面积，用作像素面积分档边界，不等号给出各档的包含范围。对 $13270$ 个有效框的统计见表~\ref{tab:ch2_detfly_scale}。
 \begin{table}[htbp]
 \centering
-\caption{\textcolor{black}{数据集}有效标注框的尺度与占画幅统计}
+\bicaption{\textcolor{black}{数据集}有效标注框的尺度与占画幅统计}{Scale statistics of annotated boxes and their frame occupancy}
 \label{tab:ch2_detfly_scale}
 \small
 \begin{tabularx}{\textwidth}{Q P{0.22\textwidth} P{0.16\textwidth}}

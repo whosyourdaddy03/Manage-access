@@ -1,0 +1,20 @@
+\documentclass[a4paper]{article}
+\usepackage{xeCJK}
+\setCJKmainfont{SimSun}
+\usepackage{setspace}
+\newcommand{\wideunderline}[2][2em]{%
+  \underline{\makebox[\ifdim\width>#1\width\else#1\fi]{#2}}%
+}
+\begin{document}
+
+\noindent 1) 正常：\wideunderline[4em]{段世红}
+
+\noindent {\bfseries 2) bfseries：\wideunderline[4em]{段世红}}
+
+\noindent {\zihao{4}\bfseries 3) zihao+bf：\wideunderline[4em]{段世红}}
+
+\begin{center}\zihao{4}\bfseries
+4) center+zihao+bf：\wideunderline[4em]{段世红}
+\end{center}
+
+\end{document}
