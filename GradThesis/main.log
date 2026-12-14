@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  12 DEC 2026 11:20
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  12 DEC 2026 19:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1021,7 +1021,11 @@ Package newfloat Info: New float `tableEng' with options `fileext=lot2' on inpu
 t line 136.
 \c@tableEng=\count363
 Package newfloat Info: float type `tableEng'=16 on input line 136.
-\enitdp@abbrv=\count364
+Package newfloat Info: New float `algorithmEng' with options `fileext=loa2' on 
+input line 137.
+\c@algorithmEng=\count364
+Package newfloat Info: float type `algorithmEng'=32 on input line 137.
+\enitdp@abbrv=\count365
 
 Package fontspec Info: 
 (fontspec)             Font family 'TimesNewRoman(0)' created for font 'Times
@@ -1087,12 +1091,12 @@ Package: amsthm 2020/05/29 v2.20.6
 \thm@headsep=\skip103
 \dth@everypar=\toks34
 )
-\c@definition=\count365
-\c@lemma=\count366
-\c@theorem=\count367
-\c@corollary=\count368
-\c@proposition=\count369
-\c@assumption=\count370
+\c@definition=\count366
+\c@lemma=\count367
+\c@theorem=\count368
+\c@corollary=\count369
+\c@proposition=\count370
+\c@assumption=\count371
 
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithm.st
 y
@@ -1101,7 +1105,7 @@ Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating enviro
 nment
  (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count371
+\c@float@type=\count372
 \float@exts=\toks35
 \float@box=\box84
 \@float@everytoks=\toks36
@@ -1111,16 +1115,16 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 )
 \@float@every@algorithm=\toks37
-\c@algorithm=\count372
+\c@algorithm=\count373
 )
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithmic.
 sty
 Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
 Package: algorithmic 2009/08/24 v0.1 Document Style `algorithmic'
-\c@ALC@unique=\count373
-\c@ALC@line=\count374
-\c@ALC@rem=\count375
-\c@ALC@depth=\count376
+\c@ALC@unique=\count374
+\c@ALC@line=\count375
+\c@ALC@rem=\count376
+\c@ALC@depth=\count377
 \ALC@tlm=\skip104
 \algorithmicindent=\skip105
 )
@@ -1141,54 +1145,54 @@ Package: biblatex 2025/07/10 v3.21 programmable bibliographies (PK/MW)
 
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.sty
 Package: logreq 2010/08/04 v1.0 xml request logger
-\lrq@indent=\count377
+\lrq@indent=\count378
 
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.def
 File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 ))
-\c@tabx@nest=\count378
-\c@listtotal=\count379
-\c@listcount=\count380
-\c@liststart=\count381
-\c@liststop=\count382
-\c@citecount=\count383
-\c@citetotal=\count384
-\c@multicitecount=\count385
-\c@multicitetotal=\count386
-\c@instcount=\count387
-\c@maxnames=\count388
-\c@minnames=\count389
-\c@maxitems=\count390
-\c@minitems=\count391
-\c@citecounter=\count392
-\c@maxcitecounter=\count393
-\c@savedcitecounter=\count394
-\c@uniquelist=\count395
-\c@uniquename=\count396
-\c@refsection=\count397
-\c@refsegment=\count398
-\c@maxextratitle=\count399
-\c@maxextratitleyear=\count400
-\c@maxextraname=\count401
-\c@maxextradate=\count402
-\c@maxextraalpha=\count403
-\c@abbrvpenalty=\count404
-\c@highnamepenalty=\count405
-\c@lownamepenalty=\count406
-\c@maxparens=\count407
-\c@parenlevel=\count408
-\blx@tempcnta=\count409
-\blx@tempcntb=\count410
-\blx@tempcntc=\count411
-\c@blx@maxsection=\count412
-\blx@maxsegment@0=\count413
-\blx@notetype=\count414
-\blx@parenlevel@text=\count415
-\blx@parenlevel@foot=\count416
-\blx@sectionciteorder@0=\count417
-\blx@sectionciteorderinternal@0=\count418
-\blx@entrysetcounter=\count419
-\blx@biblioinstance=\count420
+\c@tabx@nest=\count379
+\c@listtotal=\count380
+\c@listcount=\count381
+\c@liststart=\count382
+\c@liststop=\count383
+\c@citecount=\count384
+\c@citetotal=\count385
+\c@multicitecount=\count386
+\c@multicitetotal=\count387
+\c@instcount=\count388
+\c@maxnames=\count389
+\c@minnames=\count390
+\c@maxitems=\count391
+\c@minitems=\count392
+\c@citecounter=\count393
+\c@maxcitecounter=\count394
+\c@savedcitecounter=\count395
+\c@uniquelist=\count396
+\c@uniquename=\count397
+\c@refsection=\count398
+\c@refsegment=\count399
+\c@maxextratitle=\count400
+\c@maxextratitleyear=\count401
+\c@maxextraname=\count402
+\c@maxextradate=\count403
+\c@maxextraalpha=\count404
+\c@abbrvpenalty=\count405
+\c@highnamepenalty=\count406
+\c@lownamepenalty=\count407
+\c@maxparens=\count408
+\c@parenlevel=\count409
+\blx@tempcnta=\count410
+\blx@tempcntb=\count411
+\blx@tempcntc=\count412
+\c@blx@maxsection=\count413
+\blx@maxsegment@0=\count414
+\blx@notetype=\count415
+\blx@parenlevel@text=\count416
+\blx@parenlevel@foot=\count417
+\blx@sectionciteorder@0=\count418
+\blx@sectionciteorderinternal@0=\count419
+\blx@entrysetcounter=\count420
+\blx@biblioinstance=\count421
 \labelnumberwidth=\skip108
 \labelalphawidth=\skip109
 \biblabelsep=\skip110
@@ -1200,9 +1204,9 @@ File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 \blx@bcfin=\read2
 \blx@bcfout=\write3
 \blx@langwohyphens=\language79
-\c@mincomprange=\count421
-\c@maxcomprange=\count422
-\c@mincompwidth=\count423
+\c@mincomprange=\count422
+\c@maxcomprange=\count423
+\c@mincompwidth=\count424
 Package biblatex Info: Trying to load biblatex default data model...
 Package biblatex Info: ... file 'blx-dm.def' found.
 
@@ -1213,74 +1217,74 @@ Package biblatex Info: Trying to load biblatex style data model...
 Package biblatex Info: ... file 'gb7714-2015.dbx' not found.
 Package biblatex Info: Trying to load biblatex custom data model...
 Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
-\c@afterword=\count424
-\c@savedafterword=\count425
-\c@annotator=\count426
-\c@savedannotator=\count427
-\c@author=\count428
-\c@savedauthor=\count429
-\c@bookauthor=\count430
-\c@savedbookauthor=\count431
-\c@commentator=\count432
-\c@savedcommentator=\count433
-\c@editor=\count434
-\c@savededitor=\count435
-\c@editora=\count436
-\c@savededitora=\count437
-\c@editorb=\count438
-\c@savededitorb=\count439
-\c@editorc=\count440
-\c@savededitorc=\count441
-\c@foreword=\count442
-\c@savedforeword=\count443
-\c@holder=\count444
-\c@savedholder=\count445
-\c@introduction=\count446
-\c@savedintroduction=\count447
-\c@namea=\count448
-\c@savednamea=\count449
-\c@nameb=\count450
-\c@savednameb=\count451
-\c@namec=\count452
-\c@savednamec=\count453
-\c@translator=\count454
-\c@savedtranslator=\count455
-\c@shortauthor=\count456
-\c@savedshortauthor=\count457
-\c@shorteditor=\count458
-\c@savedshorteditor=\count459
-\c@labelname=\count460
-\c@savedlabelname=\count461
-\c@institution=\count462
-\c@savedinstitution=\count463
-\c@lista=\count464
-\c@savedlista=\count465
-\c@listb=\count466
-\c@savedlistb=\count467
-\c@listc=\count468
-\c@savedlistc=\count469
-\c@listd=\count470
-\c@savedlistd=\count471
-\c@liste=\count472
-\c@savedliste=\count473
-\c@listf=\count474
-\c@savedlistf=\count475
-\c@location=\count476
-\c@savedlocation=\count477
-\c@organization=\count478
-\c@savedorganization=\count479
-\c@origlocation=\count480
-\c@savedoriglocation=\count481
-\c@origpublisher=\count482
-\c@savedorigpublisher=\count483
-\c@publisher=\count484
-\c@savedpublisher=\count485
-\c@language=\count486
-\c@savedlanguage=\count487
-\c@origlanguage=\count488
-\c@savedoriglanguage=\count489
-\c@pageref=\count490
-\c@savedpageref=\count491
+\c@afterword=\count425
+\c@savedafterword=\count426
+\c@annotator=\count427
+\c@savedannotator=\count428
+\c@author=\count429
+\c@savedauthor=\count430
+\c@bookauthor=\count431
+\c@savedbookauthor=\count432
+\c@commentator=\count433
+\c@savedcommentator=\count434
+\c@editor=\count435
+\c@savededitor=\count436
+\c@editora=\count437
+\c@savededitora=\count438
+\c@editorb=\count439
+\c@savededitorb=\count440
+\c@editorc=\count441
+\c@savededitorc=\count442
+\c@foreword=\count443
+\c@savedforeword=\count444
+\c@holder=\count445
+\c@savedholder=\count446
+\c@introduction=\count447
+\c@savedintroduction=\count448
+\c@namea=\count449
+\c@savednamea=\count450
+\c@nameb=\count451
+\c@savednameb=\count452
+\c@namec=\count453
+\c@savednamec=\count454
+\c@translator=\count455
+\c@savedtranslator=\count456
+\c@shortauthor=\count457
+\c@savedshortauthor=\count458
+\c@shorteditor=\count459
+\c@savedshorteditor=\count460
+\c@labelname=\count461
+\c@savedlabelname=\count462
+\c@institution=\count463
+\c@savedinstitution=\count464
+\c@lista=\count465
+\c@savedlista=\count466
+\c@listb=\count467
+\c@savedlistb=\count468
+\c@listc=\count469
+\c@savedlistc=\count470
+\c@listd=\count471
+\c@savedlistd=\count472
+\c@liste=\count473
+\c@savedliste=\count474
+\c@listf=\count475
+\c@savedlistf=\count476
+\c@location=\count477
+\c@savedlocation=\count478
+\c@organization=\count479
+\c@savedorganization=\count480
+\c@origlocation=\count481
+\c@savedoriglocation=\count482
+\c@origpublisher=\count483
+\c@savedorigpublisher=\count484
+\c@publisher=\count485
+\c@savedpublisher=\count486
+\c@language=\count487
+\c@savedlanguage=\count488
+\c@origlanguage=\count489
+\c@savedoriglanguage=\count490
+\c@pageref=\count491
+\c@savedpageref=\count492
 \shorthandwidth=\skip116
 \shortjournalwidth=\skip117
 \shortserieswidth=\skip118
@@ -1310,19 +1314,19 @@ Package biblatex Info: Trying to load generic definitions...
 Package biblatex Info: ... file 'biblatex.def' found.
  (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.def
 File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
-\c@textcitecount=\count492
-\c@textcitetotal=\count493
-\c@textcitemaxnames=\count494
-\c@biburlbigbreakpenalty=\count495
-\c@biburlbreakpenalty=\count496
-\c@biburlnumpenalty=\count497
-\c@biburlucpenalty=\count498
-\c@biburllcpenalty=\count499
+\c@textcitecount=\count493
+\c@textcitetotal=\count494
+\c@textcitemaxnames=\count495
+\c@biburlbigbreakpenalty=\count496
+\c@biburlbreakpenalty=\count497
+\c@biburlnumpenalty=\count498
+\c@biburlucpenalty=\count499
+\c@biburllcpenalty=\count500
 \biburlbigskip=\muskip18
 \biburlnumskip=\muskip19
 \biburlucskip=\muskip20
 \biburllcskip=\muskip21
-\c@smartand=\count500
+\c@smartand=\count501
 )
 Package biblatex Info: Trying to load natbib compatibility...
 Package biblatex Info: ... file 'blx-natbib.def' found.
@@ -1354,24 +1358,24 @@ Package biblatex Info: ... file 'standard.bbx' found.
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\standard.b
 bx
 File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
-\c@bbx:relatedcount=\count501
-\c@bbx:relatedtotal=\count502
+\c@bbx:relatedcount=\count502
+\c@bbx:relatedtotal=\count503
 )))
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/xstring\xstring.sty
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/generic/xstring\xstring.tex
-\xs_counta=\count503
-\xs_countb=\count504
+\xs_counta=\count504
+\xs_countb=\count505
 )
 Package: xstring 2023/08/22 v1.86 String manipulations (CT)
 )
 \BracketLift=\skip130
 \footbibmargin=\skip131
 \footbiblabelsep=\skip132
-\c@gbnamefmtcase=\count505
-\c@gbalignlabel=\count506
-\c@gbcitelocalcase=\count507
-\c@gbbiblocalcase=\count508
-\c@lanordernum=\count509
+\c@gbnamefmtcase=\count506
+\c@gbalignlabel=\count507
+\c@gbcitelocalcase=\count508
+\c@gbbiblocalcase=\count509
+\c@lanordernum=\count510
 \bibitemindent=\skip133
 \biblabelextend=\skip134
 Package biblatex Info: Delimiter 'finalnamedelim' in context '' already defined
@@ -1387,10 +1391,10 @@ Package biblatex Info: ... file 'numeric-comp.cbx' found.
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/cbx\numeric-co
 mp.cbx
 File: numeric-comp.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
-\c@cbx@tempcnta=\count510
-\c@cbx@tempcntb=\count511
-\c@cbx@tempcntc=\count512
-\c@cbx@tempcntd=\count513
+\c@cbx@tempcnta=\count511
+\c@cbx@tempcntb=\count512
+\c@cbx@tempcntc=\count513
+\c@cbx@tempcntd=\count514
 Package biblatex Info: Redefining '\cite'.
 Package biblatex Info: Redefining '\parencite'.
 Package biblatex Info: Redefining '\footcite'.
@@ -1403,7 +1407,7 @@ Package biblatex Info: Redefining '\cites'.
 Package biblatex Info: Redefining '\parencites'.
 Package biblatex Info: Redefining '\smartcites'.
 )
-\c@gbrefcompress=\count514
+\c@gbrefcompress=\count515
 Package biblatex Info: Redefining '\cite'.
 Package biblatex Info: Redefining '\parencite'.
 Package biblatex Info: Redefining '\cbx@textcite'.
@@ -1439,7 +1443,7 @@ Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
 \TX@old@col=\dimen354
 \TX@target=\dimen355
 \TX@delta=\dimen356
-\TX@cols=\count515
+\TX@cols=\count516
 \TX@ftn=\toks39
 )
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
@@ -1462,14 +1466,14 @@ Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count516
+\inf@bad=\count517
 LaTeX Info: Redefining \frac on input line 233.
-\uproot@=\count517
-\leftroot@=\count518
+\uproot@=\count518
+\leftroot@=\count519
 LaTeX Info: Redefining \overline on input line 398.
 LaTeX Info: Redefining \colon on input line 409.
-\classnum@=\count519
-\DOTSCASE@=\count520
+\classnum@=\count520
+\DOTSCASE@=\count521
 LaTeX Info: Redefining \ldots on input line 495.
 LaTeX Info: Redefining \dots on input line 498.
 LaTeX Info: Redefining \cdots on input line 619.
@@ -1482,20 +1486,20 @@ LaTeX Info: Redefining \Bigg on input line 724.
 \big@size=\dimen359
 LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
-\macc@depth=\count521
+\macc@depth=\count522
 LaTeX Info: Redefining \bmod on input line 904.
 LaTeX Info: Redefining \pmod on input line 909.
 LaTeX Info: Redefining \smash on input line 939.
 LaTeX Info: Redefining \relbar on input line 969.
 LaTeX Info: Redefining \Relbar on input line 970.
-\c@MaxMatrixCols=\count522
+\c@MaxMatrixCols=\count523
 \dotsspace@=\muskip22
-\c@parentequation=\count523
-\dspbrk@lvl=\count524
+\c@parentequation=\count524
+\dspbrk@lvl=\count525
 \tag@help=\toks41
-\row@=\count525
-\column@=\count526
-\maxfields@=\count527
+\row@=\count526
+\column@=\count527
+\maxfields@=\count528
 \andhelp@=\toks42
 \eqnshift@=\dimen360
 \alignsep@=\dimen361
@@ -1522,17 +1526,17 @@ LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
 )) (C:\Users\liang\AppData\Local\Programs\MiKTeX\tex/latex/subfig\subfig.sty
 Package: subfig 2005/06/28 ver: 1.3 subfig package
-\c@KVtest=\count528
+\c@KVtest=\count529
 \sf@farskip=\skip138
 \sf@captopadj=\dimen366
 \sf@capskip=\skip139
 \sf@nearskip=\skip140
-\c@subfigure=\count529
-\c@subfigure@save=\count530
-\c@lofdepth=\count531
-\c@subtable=\count532
-\c@subtable@save=\count533
-\c@lotdepth=\count534
+\c@subfigure=\count530
+\c@subfigure@save=\count531
+\c@lofdepth=\count532
+\c@subtable=\count533
+\c@subtable@save=\count534
+\c@lotdepth=\count535
 \sf@top=\skip141
 \sf@bottom=\skip142
 )
@@ -1540,8 +1544,8 @@ Package: subfig 2005/06/28 ver: 1.3 subfig package
 LaTeX Font Info:    Overwriting symbol font `CJKmath' in version `bold'
 (Font)                  TU/SimSun(0)/m/n --> TU/SimSun(0)/b/n on input line 83.
 
-\@quotelevel=\count535
-\@quotereset=\count536
+\@quotelevel=\count536
+\@quotereset=\count537
 
 (main.aux (contents/abstract.aux) (contents/chap1.aux) (contents/chap2.aux)
 (contents/chap3.aux) (contents/chap4.aux) (contents/chap5.aux)
@@ -1916,28 +1920,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [2]
-
-LaTeX Warning: Citation 'faster_rcnn' on page 3 undefined on input line 29.
-
-
-LaTeX Warning: Citation 'yolo' on page 3 undefined on input line 29.
-
-
-LaTeX Warning: Citation 'fpn' on page 3 undefined on input line 31.
-
-
-LaTeX Warning: Citation 'panet' on page 3 undefined on input line 31.
-
-
-LaTeX Warning: Citation 'cbam' on page 3 undefined on input line 31.
-
-
-LaTeX Warning: Citation 'detfly' on page 3 undefined on input line 33.
-
-
-LaTeX Warning: Citation 'visdrone' on page 3 undefined on input line 33.
-
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
@@ -1949,14 +1931,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [3]
-
-LaTeX Warning: Citation 'sort' on page 4 undefined on input line 39.
-
-
-LaTeX Warning: Citation 'bytetrack' on page 4 undefined on input line 39.
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 7030) has occurred while \output is active []
 
 
 
@@ -1967,7 +1942,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [4]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 7030) has occurred while \output is active []
 
 
 
@@ -2015,12 +1990,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 ]
 \bfseries 2
 
-LaTeX Warning: Citation 'fpn' on page 9 undefined on input line 12.
-
-
-LaTeX Warning: Citation 'panet' on page 9 undefined on input line 12.
-
-
 Underfull \vbox (badness 1092) has occurred while \output is active []
 
 
@@ -2032,9 +2001,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [9]
-
-LaTeX Warning: Citation 'detfly' on page 10 undefined on input line 24.
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
@@ -2103,10 +2069,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [13]
-
-LaTeX Warning: Citation 'cbam' on page 14 undefined on input line 93.
-
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
@@ -2237,6 +2199,10 @@ Underfull \hbox (badness 10000) in alignment at lines 171--171
  []
 
 
+Underfull \vbox (badness 2181) has occurred while \output is active []
+
+
+
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
 (fancyhdr)                \setlength{\headheight}{12.64723pt}.
@@ -2252,12 +2218,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [26]
-Underfull \hbox (badness 10000) in alignment at lines 201--201
+Underfull \hbox (badness 10000) in alignment at lines 199--199
 [][][][] 
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 228--228
+Underfull \hbox (badness 10000) in alignment at lines 226--226
 [][][][] 
  []
 
@@ -2269,7 +2235,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [27]
-Underfull \hbox (badness 10000) in alignment at lines 259--259
+Underfull \hbox (badness 10000) in alignment at lines 257--257
 [][][][] 
  []
 
@@ -2359,22 +2325,8 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 [35]
 Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on in
 put line 134.
-
-
-! Package caption Error: No float type 'algorithmEng' defined.
-
-See the caption package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.134 ...ular localization and occlusion handling}
-                                                  
-If you do not understand this error, please take a closer look
-at the documentation of the `caption' package, especially the
-section about errors.
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
+Package hyperref Info: bookmark level for unknown algorithmEng defaults to 0 on
+ input line 134.
 
 Underfull \vbox (badness 6063) has occurred while \output is active []
 
@@ -2584,22 +2536,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [55]
-
-! Package caption Error: No float type 'algorithmEng' defined.
-
-See the caption package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.165 ...model and training on the public dataset}
-                                                  
-If you do not understand this error, please take a closer look
-at the documentation of the `caption' package, especially the
-section about errors.
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-
 Underfull \vbox (badness 2837) has occurred while \output is active []
 
 
@@ -2652,21 +2588,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [60]
-
-! Package caption Error: No float type 'algorithmEng' defined.
-
-See the caption package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.252 ...mple annotation and moderate fine-tuning}
-                                                  
-If you do not understand this error, please take a closer look
-at the documentation of the `caption' package, especially the
-section about errors.
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
@@ -2867,8 +2788,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [78]
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
-[]\TU/TimesNewRoman(0)/m/n/12.045 OUYANG D, HE S, ZHANG G, et
+Underfull \hbox (badness 5077) in paragraph at lines 111--111
+[]\TU/TimesNewRoman(0)/m/n/12.045 REDMON J, DIVVALA S, GIRSHICK R, et al. You O
+nly Look
  []
 
 
@@ -2883,6 +2805,16 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 
 ]
+Underfull \hbox (badness 10000) in paragraph at lines 111--111
+[]\TU/TimesNewRoman(0)/m/n/12.045 OUYANG D, HE S, ZHANG G, et
+ []
+
+
+Underfull \hbox (badness 5832) in paragraph at lines 111--111
+\TU/TimesNewRoman(0)/m/n/12.045 Associating Every Detection Box in 2024[]J[]. E
+xpert Systems with
+ []
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
@@ -2891,12 +2823,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [80]
-Underfull \hbox (badness 5832) in paragraph at lines 111--111
-\TU/TimesNewRoman(0)/m/n/12.045 Associating Every Detection Box in 2024[]J[]. E
-xpert Systems with
- []
-
-
 Underfull \hbox (badness 10000) in paragraph at lines 111--111
 []\TU/TimesNewRoman(0)/m/n/12.045 MAGGIOLINO
  []
@@ -3117,27 +3043,19 @@ L3 programming layer <2026/08/21>
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-
-LaTeX Warning: There were undefined references.
-
 Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 9B84F12DB27099A8E44EF54C75682B65;11978.
-
-Package biblatex Warning: Please (re)run Biber on the file:
-(biblatex)                main
-(biblatex)                and rerun LaTeX afterwards.
-
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33330 strings out of 402987
- 722648 string characters out of 5448523
- 1743176 words of memory out of 5000000
- 61521 multiletter control sequences out of 15000+600000
+ 33363 strings out of 402987
+ 723178 string characters out of 5448523
+ 1743803 words of memory out of 5000000
+ 61554 multiletter control sequences out of 15000+600000
  644122 words of font info for 175 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 107i,14n,125p,1199b,5124s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,14n,125p,1199b,5126s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on main.pdf (111 pages).

@@ -134,6 +134,7 @@
 \RequirePackage{newfloat}
 \DeclareFloatingEnvironment[fileext=lof2]{figureEng}[Fig.][List of Figures]
 \DeclareFloatingEnvironment[fileext=lot2]{tableEng}[Tab.][List of Tables]
+\DeclareFloatingEnvironment[fileext=loa2]{algorithmEng}[Algorithm][List of Algorithms]
 
 %% 表格与图片编号
 \renewcommand{\thetable}{\thechapter{}-\arabic{table}}

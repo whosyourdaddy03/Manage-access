@@ -26,11 +26,11 @@
 \textcolor{black}{原始标注以XML文本文件保存。}每幅图像的宽和高分别记为 $W$、$H$，目标框由左上角 $(x_{\min},y_{\min})$ 与右下角 $(x_{\max},y_{\max})$ 表示，这些宽高和坐标均以像素计，下标 $\min$、$\max$ 分别表示框在两个坐标方向上的最小值和最大值。\textcolor{black}{为便于统一完成模型训练、验证和导出，减少重复编写训练程序的工作量，本文采用Ultralytics模型训练框架。该框架}要求每幅图像对应同名文本文件，每行依次记录类别、归一化中心坐标、归一化宽度和归一化高度。为此，本文编写转换脚本，将XML中的无人机目标框转换为
 \begin{equation}
 \begin{aligned}
-c&=\operatorname{id}(\mathrm{UAV})=0,\\
-x_c&=\frac{x_{\min}+x_{\max}}{2W},
-&\qquad y_c&=\frac{y_{\min}+y_{\max}}{2H},\\
-w_n&=\frac{x_{\max}-x_{\min}}{W},
-&\qquad h_n&=\frac{y_{\max}-y_{\min}}{H},
+&c=\operatorname{id}(\mathrm{UAV})=0,\\
+&x_c=\frac{x_{\min}+x_{\max}}{2W},\qquad
+ y_c=\frac{y_{\min}+y_{\max}}{2H},\\
+&w_n=\frac{x_{\max}-x_{\min}}{W},\qquad
+ h_n=\frac{y_{\max}-y_{\min}}{H},
 \end{aligned}
 \label{eq:ch2_voc_yolo}
 \end{equation}
