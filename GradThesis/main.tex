@@ -15,16 +15,15 @@
 \usepackage{tabularx}
 \usepackage{amsmath}
 \usepackage{amssymb}
-\usepackage[labelfont=bf,textfont=bf,font=small]{subfig}
+\usepackage[labelfont=bf,textfont=bf]{subfig}
 \newcommand{\figref}[1]{~\ref{#1}~}
 \newcommand{\tabref}[1]{~\ref{#1}~}
 \newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcolumntype{Q}{>{\centering\arraybackslash}X}
 \newcolumntype{Z}{>{\raggedright\arraybackslash}X}
-\setlength{\jot}{5pt}
 \AtBeginEnvironment{table}{%
-  \renewcommand{\arraystretch}{1.4}%
+  \renewcommand{\arraystretch}{1.2}%
   \setlength{\tabcolsep}{6pt}%
 }
 
@@ -51,8 +50,8 @@
   \SupervisorUnit{北京科技大学}
   \SupervisorTitle{副教授}
 \fi
-\Title{面向反无人机场景的无人机识别与定位系统设计与实现}
-\EnglishTitle{Design and Implementation of a UAV Recognition and Localization System for Counter-UAV Scenarios}
+\Title{无人机识别与定位系统设计与实现}
+\EnglishTitle{Design and Implementation of a UAV Recognition and Localization System}
 \Date{2026年11月16日}
 \EnglishDate{Nov, 2026}
 \College{数理学院}
@@ -101,14 +100,14 @@
 \include{contents/chap5}
 \include{contents/chap6}
 
-\chapter*{参考文献}\addcontentsline{toc}{chapter}{参考文献}
 \nocite{*}
 % 参考文献区域内禁止西文断词（局部生效，不影响正文）
 {%
   \pretolerance=10000\relax
   \tolerance=10000\relax
+  \hyphenpenalty=10000\relax
   \emergencystretch=3em\relax
-  \printbibliography[heading=none]
+  \printbibliography
 }
 
 \ifanon\else

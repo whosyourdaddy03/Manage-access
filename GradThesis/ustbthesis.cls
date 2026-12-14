@@ -450,9 +450,8 @@ U D C &：& \ustb@UDCNumber & 密级 &: & \ustb@SecurityLevel \\
 }
 %% 表格信息
 \ProvideDocumentCommand{\ThirdPageTitleInfo}{}{
-\begin{center}\zihao{4}
-{\bfseries 论文题目：}\wideunderline[11cm]{\zihao{4}\songti 面向反无人机场景的无人机识别与定位}\\[0.4em]
-\phantom{\bfseries 论文题目：}\wideunderline[11cm]{\zihao{4}\songti 系统设计与实现}
+\begin{center}
+{\bfseries 论文题目：}\underline{\zihao{4}\songti\ustb@Title}
 \end{center}
 }
 

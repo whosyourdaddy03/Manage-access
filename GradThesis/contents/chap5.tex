@@ -338,7 +338,6 @@ v5和v7是本文两次仿真闭环实验记录的版本编号。v5对应微调�
 \bicaption{检测模型消融实验结果（\textcolor{black}{公开数据集}验证集，输入尺寸为$640\times640$）}{Detection model ablation results (public dataset validation set, input size $640\times640$)}
 \label{tab:ch5_ablation}
 \scriptsize
-\setlength{\tabcolsep}{3pt}
 \begin{tabularx}{\textwidth}{P{0.17\textwidth} Q Q Q Q Q Q Q Q Q}
 \toprule
 \textbf{模型} & \textbf{参数/M} & \textbf{mAP50} & \textbf{mAP50-95} & \textbf{P} & \textbf{R} & \textbf{FPS} & \textbf{AP$_{s}$} & \textbf{AP$_{m}$} & \textbf{AP$_{l}$} \\
@@ -417,20 +416,13 @@ Faster R-CNN采用区域建议和候选区域精修的两阶段流程。评价�
 
 v7 的 100\% 指 2818 帧全轨迹，而不是只截取 3至10\,m 中表现较好的片段；逐距离表进一步给出其中 3至10\,m 的实际分桶计数。另一方面，v7 在该统计中没有 10至12\,m 样本，所以虽然训练采集覆盖到 12\,m，也不能写为 10至12\,m 实测检出率 100\%。这一区别体现了“训练覆盖”“整段录像检出”和“距离外推”三种结论的边界。
 
-图~\ref{fig:ch5_deadzone}展示了微调前后的检测死区现象：微调前，部分距离区间内目标存在但模型未形成有效检测框；微调后，模型能够持续输出检测结果，结合自动标注策略，主要改善可解释为补充了目标域不同外观和尺度的样本，使模型在低响应区域也能获得超过门限的特征表示，这一结论和实验现象保持一致，但是对渲染风格、尺度和轨迹差异各自的贡献无法进行区分。图~\ref{fig:ch5_sim_analysis}(a)和(b)分别给出微调后仿真实验的方位角误差和俯仰角误差，可用于比较在不同距离下，原始的测量数据和滤波结果的误差分布情况。
+图~\ref{fig:ch5_deadzone}展示了微调前后的检测死区现象：微调前，部分距离区间内目标存在但模型未形成有效检测框；微调后，模型能够持续输出检测结果，结合自动标注策略，主要改善可解释为补充了目标域不同外观和尺度的样本，使模型在低响应区域也能获得超过门限的特征表示，这一结论和实验现象保持一致，但是对渲染风格、尺度和轨迹差异各自的贡献无法进行区分。
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.90\textwidth]{images/pictures/deadzone_before_after.pdf}
 \bicaption{仿真微调前后检测死区现象对比}{Comparison of the detection dead-zone phenomenon before and after fine-tuning}
 \label{fig:ch5_deadzone}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.92\textwidth]{images/pictures/sim_angle_error_2panel.pdf}
-\bicaption{微调后仿真角度误差分析}{Simulation angle-error analysis after fine-tuning}
-\label{fig:ch5_sim_analysis}
 \end{figure}
 
 \subsection{不同距离区间的检测结果}
@@ -466,7 +458,7 @@ v5 的分段结果修正了“7--9\,m 已经可靠”的直觉：该区间检出
 \section{结果分析}
 \label{sec:ch5_discussion}
 
-综合离线与仿真结果，本文方法的价值主要体现在两个层面。第一，\textcolor{black}{高分辨率检测层与注意力模块}的组合确实改善了\textcolor{black}{公开数据集}验证划分上的小目标检测。mAP50 由 81.3\% 提升至 83.5\%，召回率 由 75.9\% 提升至 79.2\%，AP$_{\mathrm{small}}$ 由 6.1\% 提升至 9.8\%，而参数量由 3.01\,M 略降至 2.94\,M。AP$_{\mathrm{small}}$ 的绝对数值仍然不高，说明极小无人机的检测远未饱和；相对提升不能被表述为已经解决所有小目标问题。组合模型取得最高小目标与召回指标的同时，mAP50-95、精确率 和 AP$_{\mathrm{large}}$ 并未同步领先，这一取舍应完整保留。
+综合离线与实测结果，本文方法的价值主要体现在两个层面。第一，\textcolor{black}{高分辨率检测层与注意力模块}的组合确实改善了\textcolor{black}{公开数据集}验证划分上的小目标检测。mAP50 由 81.3\% 提升至 83.5\%，召回率 由 75.9\% 提升至 79.2\%，AP$_{\mathrm{small}}$ 由 6.1\% 提升至 9.8\%，而参数量由 3.01\,M 略降至 2.94\,M。AP$_{\mathrm{small}}$ 的绝对数值仍然不高，说明极小无人机的检测远未饱和；相对提升不能被表述为已经解决所有小目标问题。组合模型取得最高小目标与召回指标的同时，mAP50-95、精确率 和 AP$_{\mathrm{large}}$ 并未同步领先，这一取舍应完整保留。
 
 第二，性能提升不是来自单向叠加模块。\textcolor{black}{高分辨率检测层}单独使用已经提高了小目标 AP 和召回，但降低了精确率与速度；\textcolor{black}{注意力模块}单独使用则出现多项指标下降。组合后结果优于各自单独配置，支持二者在当前结构下存在互补关系，却不足以证明注意力的一般普适机理。对\textcolor{black}{注意力模块}单独下降，目前只能提出与训练配置、特征重加权和数据分布有关的合理推测，尚需通过更换插入位置、延长训练、重复随机种子以及分析注意力响应图等控制实验加以验证。本章不把未经实验验证的解释写成确定结论。
 
