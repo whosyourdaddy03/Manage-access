@@ -26,10 +26,11 @@
 
 \setlength{\parindent}{2em}
 %\setlength{\parskip}{0.5em plus .2ex minus .5ex}
-\setlength{\parskip}{0pt}
+\setlength{\parskip}{0.1em plus .1ex minus .1ex}
 %\renewcommand{\baselinestretch}{1.2}
 \linespread{1.3}
 \xeCJKsetup{CJKmath=true}
+\setCJKmainfont{SimSun}[AutoFakeBold=2.5]
 
 \everydisplay{
 \abovedisplayskip0.4em plus 0.1em
