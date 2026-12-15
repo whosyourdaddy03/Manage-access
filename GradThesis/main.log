@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  15 DEC 2026 22:58
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  15 DEC 2026 22:22
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1910,10 +1910,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 Package newfloat Info: Setting Plan B file extension to `lof'... on input line 
 1.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
 (fancyhdr)                \setlength{\headheight}{12.64723pt}.
@@ -1936,9 +1932,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [2]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
@@ -2951,10 +2944,10 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33366 strings out of 402987
- 722779 string characters out of 5448523
+ 33354 strings out of 402987
+ 722003 string characters out of 5448523
  1742303 words of memory out of 5000000
- 61548 multiletter control sequences out of 15000+600000
+ 61536 multiletter control sequences out of 15000+600000
  644122 words of font info for 175 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  107i,14n,125p,1199b,5146s stack positions out of 10000i,1000n,20000p,200000b,200000s
