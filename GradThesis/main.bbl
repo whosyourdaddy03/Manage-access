@@ -201,45 +201,85 @@
       \keyw{c_uav_vision_2022_zhao}
     \endentry
     \entry{rf_drone}{article}{}{}
-      \name{author}{2}{}{%
-        {{hash=a3fd4f0ea9e0c4ee7050feb90555899e}{%
-           family={Sharma},
-           familyi={S\bibinitperiod},
+      \name{author}{6}{}{%
+        {{hash=14684b222def739e2cfe81000ed8a7ac}{%
+           family={Aouladhadj},
+           familyi={A\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=7fb1cb3df31eec3d934daab58eb8be9c}{%
+           family={Kpre},
+           familyi={K\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod}}}%
+        {{hash=1a4249785b0e1324b0e72fb975967cdd}{%
+           family={Deniau},
+           familyi={D\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=969b4e4383f95bd1f917684df34e16dc}{%
+           family={Kharchouf},
+           familyi={K\bibinitperiod},
            given={A.},
            giveni={A\bibinitperiod}}}%
-        {{hash=adde42e7ae9f9cfaf37685adc50d4abb}{%
-           family={Tiwari},
-           familyi={T\bibinitperiod},
-           given={S.},
-           giveni={S\bibinitperiod}}}%
+        {{hash=2d595cad3cb00d1ee47fa4c3bc22ffa3}{%
+           family={Gransart},
+           familyi={G\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=3b58e363fc8401d971dae25439e67ff0}{%
+           family={Gaquière},
+           familyi={G\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
       }
-      \name{namea}{2}{}{%
-        {{hash=a3fd4f0ea9e0c4ee7050feb90555899e}{%
-           family={Sharma},
-           familyi={S\bibinitperiod},
+      \name{namea}{6}{}{%
+        {{hash=14684b222def739e2cfe81000ed8a7ac}{%
+           family={Aouladhadj},
+           familyi={A\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=7fb1cb3df31eec3d934daab58eb8be9c}{%
+           family={Kpre},
+           familyi={K\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod}}}%
+        {{hash=1a4249785b0e1324b0e72fb975967cdd}{%
+           family={Deniau},
+           familyi={D\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=969b4e4383f95bd1f917684df34e16dc}{%
+           family={Kharchouf},
+           familyi={K\bibinitperiod},
            given={A.},
            giveni={A\bibinitperiod}}}%
-        {{hash=adde42e7ae9f9cfaf37685adc50d4abb}{%
-           family={Tiwari},
-           familyi={T\bibinitperiod},
-           given={S.},
-           giveni={S\bibinitperiod}}}%
+        {{hash=2d595cad3cb00d1ee47fa4c3bc22ffa3}{%
+           family={Gransart},
+           familyi={G\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=3b58e363fc8401d971dae25439e67ff0}{%
+           family={Gaquière},
+           familyi={G\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
-      \strng{namehash}{0244a8a37f160ab981a23f8c14a1440a}
-      \strng{fullhash}{2c8076365961e4dbace9c241dc0a1485}
-      \strng{fullhashraw}{2c8076365961e4dbace9c241dc0a1485}
-      \strng{bibnamehash}{2c8076365961e4dbace9c241dc0a1485}
-      \strng{authorbibnamehash}{2c8076365961e4dbace9c241dc0a1485}
-      \strng{authornamehash}{0244a8a37f160ab981a23f8c14a1440a}
-      \strng{authorfullhash}{2c8076365961e4dbace9c241dc0a1485}
-      \strng{authorfullhashraw}{2c8076365961e4dbace9c241dc0a1485}
-      \strng{nameabibnamehash}{2c8076365961e4dbace9c241dc0a1485}
-      \strng{nameanamehash}{0244a8a37f160ab981a23f8c14a1440a}
-      \strng{nameafullhash}{2c8076365961e4dbace9c241dc0a1485}
-      \strng{nameafullhashraw}{2c8076365961e4dbace9c241dc0a1485}
+      \strng{namehash}{40a6e610ceed4b305cbe3869d9db90b1}
+      \strng{fullhash}{d4c453af85b312ea4f80aa48dc038cd0}
+      \strng{fullhashraw}{d4c453af85b312ea4f80aa48dc038cd0}
+      \strng{bibnamehash}{1c2bc9e6e9b5152524b30896048de805}
+      \strng{authorbibnamehash}{1c2bc9e6e9b5152524b30896048de805}
+      \strng{authornamehash}{40a6e610ceed4b305cbe3869d9db90b1}
+      \strng{authorfullhash}{d4c453af85b312ea4f80aa48dc038cd0}
+      \strng{authorfullhashraw}{d4c453af85b312ea4f80aa48dc038cd0}
+      \strng{nameabibnamehash}{1c2bc9e6e9b5152524b30896048de805}
+      \strng{nameanamehash}{40a6e610ceed4b305cbe3869d9db90b1}
+      \strng{nameafullhash}{d4c453af85b312ea4f80aa48dc038cd0}
+      \strng{nameafullhashraw}{d4c453af85b312ea4f80aa48dc038cd0}
       \field{sortinit}{4}
       \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
@@ -248,7 +288,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
-      \field{number}{14}
+      \field{number}{17}
       \field{title}{Drone Detection and Tracking Using RF Identification Signals}
       \field{usera}{J}
       \field{userd}{english}
@@ -256,7 +296,7 @@
       \field{volume}{23}
       \field{year}{2023}
       \field{dateera}{ce}
-      \field{pages}{7650}
+      \field{pages}{7649}
       \range{pages}{1}
       \keyw{rf_drone}
     \endentry
@@ -567,7 +607,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
-      \field{number}{6}
+      \field{number}{11}
       \field{title}{Drone Detection and Tracking in Real-Time by Fusion of Different Sensing Modalities}
       \field{usera}{J}
       \field{userd}{english}
@@ -575,7 +615,7 @@
       \field{volume}{6}
       \field{year}{2022}
       \field{dateera}{ce}
-      \field{pages}{133}
+      \field{pages}{317}
       \range{pages}{1}
       \keyw{optical_cuav}
     \endentry
@@ -1454,46 +1494,75 @@
       \keyw{ema}
     \endentry
     \entry{yolov8_mpeb}{article}{}{}
-      \name{author}{2}{}{%
-        {{hash=61ad10c626e1d641e0b1d7b5f48d3233}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
+      \name{author}{5}{}{%
+        {{hash=786af77513e12c05e5d39eb6e8c541e1}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
+        {{hash=3c164f83cf83d38682dd718d72da345a}{%
+           family={Cui},
+           familyi={C\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=7a5b9ec1ffb3b966d0ad4172802680c6}{%
+           family={Ji},
+           familyi={J\bibinitperiod},
            given={Y.},
            giveni={Y\bibinitperiod}}}%
-        {{hash=ae6f64f7b429f6425fbe070323390f1b}{%
+        {{hash=c9a3728dcc2397d1bab78a791b51779b}{%
            family={Li},
            familyi={L\bibinitperiod},
-           given={Z.},
-           giveni={Z\bibinitperiod}}}%
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=0ee6724aae227dcac2949962d898b300}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
       }
-      \name{namea}{2}{}{%
-        {{hash=61ad10c626e1d641e0b1d7b5f48d3233}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
+      \name{namea}{5}{}{%
+        {{hash=786af77513e12c05e5d39eb6e8c541e1}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
+        {{hash=3c164f83cf83d38682dd718d72da345a}{%
+           family={Cui},
+           familyi={C\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=7a5b9ec1ffb3b966d0ad4172802680c6}{%
+           family={Ji},
+           familyi={J\bibinitperiod},
            given={Y.},
            giveni={Y\bibinitperiod}}}%
-        {{hash=ae6f64f7b429f6425fbe070323390f1b}{%
+        {{hash=c9a3728dcc2397d1bab78a791b51779b}{%
            family={Li},
            familyi={L\bibinitperiod},
-           given={Z.},
-           giveni={Z\bibinitperiod}}}%
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=0ee6724aae227dcac2949962d898b300}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
-      \strng{namehash}{a173ffd7d2f7a3e749ffa08afcdc6031}
-      \strng{fullhash}{704dae351bdafe0831635d7b5f101cd0}
-      \strng{fullhashraw}{704dae351bdafe0831635d7b5f101cd0}
-      \strng{bibnamehash}{704dae351bdafe0831635d7b5f101cd0}
-      \strng{authorbibnamehash}{704dae351bdafe0831635d7b5f101cd0}
-      \strng{authornamehash}{a173ffd7d2f7a3e749ffa08afcdc6031}
-      \strng{authorfullhash}{704dae351bdafe0831635d7b5f101cd0}
-      \strng{authorfullhashraw}{704dae351bdafe0831635d7b5f101cd0}
-      \strng{nameabibnamehash}{704dae351bdafe0831635d7b5f101cd0}
-      \strng{nameanamehash}{a173ffd7d2f7a3e749ffa08afcdc6031}
-      \strng{nameafullhash}{704dae351bdafe0831635d7b5f101cd0}
-      \strng{nameafullhashraw}{704dae351bdafe0831635d7b5f101cd0}
-      \field{extraname}{2}
+      \strng{namehash}{43cf08168455f20d4a5389a9d2823d92}
+      \strng{fullhash}{8aefa0488a165ca3266dd7ee9a0242c9}
+      \strng{fullhashraw}{8aefa0488a165ca3266dd7ee9a0242c9}
+      \strng{bibnamehash}{ec50d5bbe2a16e6fa6d9bb24b41e9b42}
+      \strng{authorbibnamehash}{ec50d5bbe2a16e6fa6d9bb24b41e9b42}
+      \strng{authornamehash}{43cf08168455f20d4a5389a9d2823d92}
+      \strng{authorfullhash}{8aefa0488a165ca3266dd7ee9a0242c9}
+      \strng{authorfullhashraw}{8aefa0488a165ca3266dd7ee9a0242c9}
+      \strng{nameabibnamehash}{ec50d5bbe2a16e6fa6d9bb24b41e9b42}
+      \strng{nameanamehash}{43cf08168455f20d4a5389a9d2823d92}
+      \strng{nameafullhash}{8aefa0488a165ca3266dd7ee9a0242c9}
+      \strng{nameafullhashraw}{8aefa0488a165ca3266dd7ee9a0242c9}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
@@ -1515,56 +1584,75 @@
       \keyw{yolov8_mpeb}
     \endentry
     \entry{global_local_mav}{article}{}{}
-      \name{author}{3}{}{%
+      \name{author}{5}{}{%
+        {{hash=ea9d9369b21d1be95330a6f41200b314}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+        {{hash=ca5d8c01ece6364a02e9fe2849da33ed}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
         {{hash=1f26f664835ac6c347db22001b657f1a}{%
            family={Zhang},
            familyi={Z\bibinitperiod},
            given={Y.},
            giveni={Y\bibinitperiod}}}%
-        {{hash=3702f1c146e64a6c91fc47b81ea59fc7}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={J.},
-           giveni={J\bibinitperiod}}}%
-        {{hash=240f15f7d0b589c89d5552453f46785d}{%
-           family={Liu},
-           familyi={L\bibinitperiod},
-           given={H.},
-           giveni={H\bibinitperiod}}}%
+        {{hash=7605b60e61210edb67ac210db54a3ab8}{%
+           family={Gao},
+           familyi={G\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=2103a088c0216ee336ca8b820fbefc02}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
       }
-      \name{namea}{3}{}{%
+      \name{namea}{5}{}{%
+        {{hash=ea9d9369b21d1be95330a6f41200b314}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+        {{hash=ca5d8c01ece6364a02e9fe2849da33ed}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
         {{hash=1f26f664835ac6c347db22001b657f1a}{%
            family={Zhang},
            familyi={Z\bibinitperiod},
            given={Y.},
            giveni={Y\bibinitperiod}}}%
-        {{hash=3702f1c146e64a6c91fc47b81ea59fc7}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={J.},
-           giveni={J\bibinitperiod}}}%
-        {{hash=240f15f7d0b589c89d5552453f46785d}{%
-           family={Liu},
-           familyi={L\bibinitperiod},
-           given={H.},
-           giveni={H\bibinitperiod}}}%
+        {{hash=7605b60e61210edb67ac210db54a3ab8}{%
+           family={Gao},
+           familyi={G\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=2103a088c0216ee336ca8b820fbefc02}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
-      \strng{namehash}{3c1307f04a2326d8574987ac3a9ef4db}
-      \strng{fullhash}{d86e46291a8dc2959eb3ee544d862eaf}
-      \strng{fullhashraw}{d86e46291a8dc2959eb3ee544d862eaf}
-      \strng{bibnamehash}{d86e46291a8dc2959eb3ee544d862eaf}
-      \strng{authorbibnamehash}{d86e46291a8dc2959eb3ee544d862eaf}
-      \strng{authornamehash}{3c1307f04a2326d8574987ac3a9ef4db}
-      \strng{authorfullhash}{d86e46291a8dc2959eb3ee544d862eaf}
-      \strng{authorfullhashraw}{d86e46291a8dc2959eb3ee544d862eaf}
-      \strng{nameabibnamehash}{d86e46291a8dc2959eb3ee544d862eaf}
-      \strng{nameanamehash}{3c1307f04a2326d8574987ac3a9ef4db}
-      \strng{nameafullhash}{d86e46291a8dc2959eb3ee544d862eaf}
-      \strng{nameafullhashraw}{d86e46291a8dc2959eb3ee544d862eaf}
-      \field{extraname}{2}
+      \strng{namehash}{0f91ff2b94ded1774e70f3ebcb25e5c5}
+      \strng{fullhash}{65b15571537e4f71accab955d162381d}
+      \strng{fullhashraw}{65b15571537e4f71accab955d162381d}
+      \strng{bibnamehash}{322d5041702f50190d5d69fbc47e5cd0}
+      \strng{authorbibnamehash}{322d5041702f50190d5d69fbc47e5cd0}
+      \strng{authornamehash}{0f91ff2b94ded1774e70f3ebcb25e5c5}
+      \strng{authorfullhash}{65b15571537e4f71accab955d162381d}
+      \strng{authorfullhashraw}{65b15571537e4f71accab955d162381d}
+      \strng{nameabibnamehash}{322d5041702f50190d5d69fbc47e5cd0}
+      \strng{nameanamehash}{0f91ff2b94ded1774e70f3ebcb25e5c5}
+      \strng{nameafullhash}{65b15571537e4f71accab955d162381d}
+      \strng{nameafullhashraw}{65b15571537e4f71accab955d162381d}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
@@ -1573,7 +1661,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
-      \field{title}{Global-Local MAV Detection Under Challenging Conditions Based on Feature Enhancement}
+      \field{title}{Global-Local MAV Detection Under Challenging Conditions Based on Appearance and Motion}
       \field{usera}{J}
       \field{userd}{english}
       \field{userf}{english}
@@ -2223,31 +2311,31 @@
            familyi={Z\bibinitperiod},
            given={Y.},
            giveni={Y\bibinitperiod}}}%
-        {{hash=575f83334f9ebfd3471d755c5e7911c6}{%
-           family={Sun},
-           familyi={S\bibinitperiod},
-           given={P.},
-           giveni={P\bibinitperiod}}}%
-        {{hash=0f60fb19d048e40c3e2510ca11e6fed2}{%
-           family={Jiang},
-           familyi={J\bibinitperiod},
-           given={Y.},
-           giveni={Y\bibinitperiod}}}%
-        {{hash=4502ea5dcc2b2cf1ac11fe01b5f68826}{%
-           family={Liu},
+        {{hash=d90f53b6c47cfea3540b0fb9da23dbd7}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=28d11abb6ee02762af4dd806ea796d66}{%
+           family={Lv},
+           familyi={L\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=ae6f64f7b429f6425fbe070323390f1b}{%
+           family={Li},
            familyi={L\bibinitperiod},
            given={Z.},
            giveni={Z\bibinitperiod}}}%
-        {{hash=bbe869383a7d3458b82c516a21e4482c}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={X.},
-           giveni={X\bibinitperiod}}}%
-        {{hash=3768cb3691d9f8be784a4b189ba55772}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={F.},
-           giveni={F\bibinitperiod}}}%
+        {{hash=f615c7f3ade30768cc264817fe5562bb}{%
+           family={Lan},
+           familyi={L\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=2103a088c0216ee336ca8b820fbefc02}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
       }
       \name{namea}{6}{}{%
         {{hash=ca5d8c01ece6364a02e9fe2849da33ed}{%
@@ -2255,47 +2343,47 @@
            familyi={Z\bibinitperiod},
            given={Y.},
            giveni={Y\bibinitperiod}}}%
-        {{hash=575f83334f9ebfd3471d755c5e7911c6}{%
-           family={Sun},
-           familyi={S\bibinitperiod},
-           given={P.},
-           giveni={P\bibinitperiod}}}%
-        {{hash=0f60fb19d048e40c3e2510ca11e6fed2}{%
-           family={Jiang},
-           familyi={J\bibinitperiod},
-           given={Y.},
-           giveni={Y\bibinitperiod}}}%
-        {{hash=4502ea5dcc2b2cf1ac11fe01b5f68826}{%
-           family={Liu},
+        {{hash=d90f53b6c47cfea3540b0fb9da23dbd7}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=28d11abb6ee02762af4dd806ea796d66}{%
+           family={Lv},
+           familyi={L\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=ae6f64f7b429f6425fbe070323390f1b}{%
+           family={Li},
            familyi={L\bibinitperiod},
            given={Z.},
            giveni={Z\bibinitperiod}}}%
-        {{hash=bbe869383a7d3458b82c516a21e4482c}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={X.},
-           giveni={X\bibinitperiod}}}%
-        {{hash=3768cb3691d9f8be784a4b189ba55772}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={F.},
-           giveni={F\bibinitperiod}}}%
+        {{hash=f615c7f3ade30768cc264817fe5562bb}{%
+           family={Lan},
+           familyi={L\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=2103a088c0216ee336ca8b820fbefc02}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
       \strng{namehash}{adf392e5e6f3be2f22819a9c51335732}
-      \strng{fullhash}{68f4463a044a47fa460a9f7cdbd4b0cd}
-      \strng{fullhashraw}{68f4463a044a47fa460a9f7cdbd4b0cd}
-      \strng{bibnamehash}{aabdf89bb8714ba23c706bf38ea9a184}
-      \strng{authorbibnamehash}{aabdf89bb8714ba23c706bf38ea9a184}
+      \strng{fullhash}{25d74ad430df2f1ad2b24d5168c085e5}
+      \strng{fullhashraw}{25d74ad430df2f1ad2b24d5168c085e5}
+      \strng{bibnamehash}{6366dd0517540905953bd4bdfdbe65df}
+      \strng{authorbibnamehash}{6366dd0517540905953bd4bdfdbe65df}
       \strng{authornamehash}{adf392e5e6f3be2f22819a9c51335732}
-      \strng{authorfullhash}{68f4463a044a47fa460a9f7cdbd4b0cd}
-      \strng{authorfullhashraw}{68f4463a044a47fa460a9f7cdbd4b0cd}
-      \strng{nameabibnamehash}{aabdf89bb8714ba23c706bf38ea9a184}
+      \strng{authorfullhash}{25d74ad430df2f1ad2b24d5168c085e5}
+      \strng{authorfullhashraw}{25d74ad430df2f1ad2b24d5168c085e5}
+      \strng{nameabibnamehash}{6366dd0517540905953bd4bdfdbe65df}
       \strng{nameanamehash}{adf392e5e6f3be2f22819a9c51335732}
-      \strng{nameafullhash}{68f4463a044a47fa460a9f7cdbd4b0cd}
-      \strng{nameafullhashraw}{68f4463a044a47fa460a9f7cdbd4b0cd}
+      \strng{nameafullhash}{25d74ad430df2f1ad2b24d5168c085e5}
+      \strng{nameafullhashraw}{25d74ad430df2f1ad2b24d5168c085e5}
       \field{extraname}{1}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2306,7 +2394,7 @@
       \field{languageid}{english}
       \field{lansortorder}{4}
       \field{number}{2}
-      \field{title}{An Experimental Evaluation of Deep Learning Methods for Small Object Detection in UAV Videos}
+      \field{title}{Air-to-Air Visual Detection of Micro-UAVs: An Experimental Evaluation of Deep Learning}
       \field{usera}{J}
       \field{userd}{english}
       \field{userf}{english}
@@ -2598,7 +2686,7 @@
       \keyw{chen_uav_loc_bench}
     \endentry
     \entry{vision_anti_uav_survey}{article}{}{}
-      \name{author}{3}{}{%
+      \name{author}{7}{}{%
         {{hash=faba45eee1e52646f1a9764527f1d4af}{%
            family={Wang},
            familyi={W\bibinitperiod},
@@ -2609,13 +2697,33 @@
            familyi={L\bibinitperiod},
            given={Q.},
            giveni={Q\bibinitperiod}}}%
-        {{hash=994f2fd4e66d19064972fd2268d65ab5}{%
+        {{hash=03f02239e3407a5fff7fead3e67d4f62}{%
+           family={Mao},
+           familyi={M\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=3702f1c146e64a6c91fc47b81ea59fc7}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=6a9862dfeedb689cade95934598286ee}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={C.\bibnamedelimi L.\bibnamedelimi P.},
+           giveni={C\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=4a2ae9decc7d5138a4166cf6cb9b85f0}{%
+           family={Shangguan},
+           familyi={S\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=32e563370422457790db030ab2c13183}{%
            family={Zhang},
            familyi={Z\bibinitperiod},
-           given={H.-S.},
-           giveni={H\bibinithyphendelim S\bibinitperiod}}}%
+           given={H.},
+           giveni={H\bibinitperiod}}}%
       }
-      \name{namea}{3}{}{%
+      \name{namea}{7}{}{%
         {{hash=faba45eee1e52646f1a9764527f1d4af}{%
            family={Wang},
            familyi={W\bibinitperiod},
@@ -2626,28 +2734,48 @@
            familyi={L\bibinitperiod},
            given={Q.},
            giveni={Q\bibinitperiod}}}%
-        {{hash=994f2fd4e66d19064972fd2268d65ab5}{%
+        {{hash=03f02239e3407a5fff7fead3e67d4f62}{%
+           family={Mao},
+           familyi={M\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=3702f1c146e64a6c91fc47b81ea59fc7}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=6a9862dfeedb689cade95934598286ee}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={C.\bibnamedelimi L.\bibnamedelimi P.},
+           giveni={C\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=4a2ae9decc7d5138a4166cf6cb9b85f0}{%
+           family={Shangguan},
+           familyi={S\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=32e563370422457790db030ab2c13183}{%
            family={Zhang},
            familyi={Z\bibinitperiod},
-           given={H.-S.},
-           giveni={H\bibinithyphendelim S\bibinitperiod}}}%
+           given={H.},
+           giveni={H\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
       \strng{namehash}{d8e677ed679073949e6e4e6f16f7cbc3}
-      \strng{fullhash}{c4702c9564956285fb43502e14929b36}
-      \strng{fullhashraw}{c4702c9564956285fb43502e14929b36}
-      \strng{bibnamehash}{c4702c9564956285fb43502e14929b36}
-      \strng{authorbibnamehash}{c4702c9564956285fb43502e14929b36}
+      \strng{fullhash}{bacf093ea429b6f9a444c46921bfd88c}
+      \strng{fullhashraw}{bacf093ea429b6f9a444c46921bfd88c}
+      \strng{bibnamehash}{b01b02270efd70c71b241eb90b50efa5}
+      \strng{authorbibnamehash}{b01b02270efd70c71b241eb90b50efa5}
       \strng{authornamehash}{d8e677ed679073949e6e4e6f16f7cbc3}
-      \strng{authorfullhash}{c4702c9564956285fb43502e14929b36}
-      \strng{authorfullhashraw}{c4702c9564956285fb43502e14929b36}
-      \strng{nameabibnamehash}{c4702c9564956285fb43502e14929b36}
+      \strng{authorfullhash}{bacf093ea429b6f9a444c46921bfd88c}
+      \strng{authorfullhashraw}{bacf093ea429b6f9a444c46921bfd88c}
+      \strng{nameabibnamehash}{b01b02270efd70c71b241eb90b50efa5}
       \strng{nameanamehash}{d8e677ed679073949e6e4e6f16f7cbc3}
-      \strng{nameafullhash}{c4702c9564956285fb43502e14929b36}
-      \strng{nameafullhashraw}{c4702c9564956285fb43502e14929b36}
-      \field{extraname}{3}
+      \strng{nameafullhash}{bacf093ea429b6f9a444c46921bfd88c}
+      \strng{nameafullhashraw}{bacf093ea429b6f9a444c46921bfd88c}
+      \field{extraname}{2}
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
@@ -2656,7 +2784,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
-      \field{number}{10}
+      \field{number}{9}
       \field{title}{A Survey on Vision-Based Anti Unmanned Aerial Vehicles Methods}
       \field{usera}{J}
       \field{userd}{english}
@@ -2664,7 +2792,7 @@
       \field{volume}{8}
       \field{year}{2024}
       \field{dateera}{ce}
-      \field{pages}{458}
+      \field{pages}{518}
       \range{pages}{1}
       \keyw{vision_anti_uav_survey}
     \endentry
@@ -2816,55 +2944,76 @@
       \keyw{sort}
     \endentry
     \entry{ocsort}{inproceedings}{}{}
-      \name{author}{3}{}{%
-        {{hash=988290e61d61ea612cd29b959f16cad7}{%
-           family={Ahmed},
-           familyi={A\bibinitperiod},
-           given={A.\bibnamedelimi M.},
-           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
-        {{hash=39856f0439f35f79a8eed8b12d26166c}{%
-           family={Wang},
+      \name{author}{5}{}{%
+        {{hash=3cec0f5b4f98c013123343f9b73c4808}{%
+           family={Cao},
+           familyi={C\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=8176f7b4aadd68afdb6915b09f0ea2cb}{%
+           family={Pang},
+           familyi={P\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=ad185cb1ced7dbd18f165ae1a897c3d8}{%
+           family={Weng},
            familyi={W\bibinitperiod},
-           given={H.},
-           giveni={H\bibinitperiod}}}%
-        {{hash=c792eda15a421cf9cc8d73528e9cf458}{%
-           family={Luo},
-           familyi={L\bibinitperiod},
-           given={Y.},
-           giveni={Y\bibinitperiod}}}%
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=3f84dccee986e5dfa959ac6af01109b5}{%
+           family={Khirodkar},
+           familyi={K\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=a321fdb66850cf8fd59bfe97fa50d8f2}{%
+           family={Kitani},
+           familyi={K\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
       }
-      \name{namea}{3}{}{%
-        {{hash=988290e61d61ea612cd29b959f16cad7}{%
-           family={Ahmed},
-           familyi={A\bibinitperiod},
-           given={A.\bibnamedelimi M.},
-           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
-        {{hash=39856f0439f35f79a8eed8b12d26166c}{%
-           family={Wang},
+      \name{namea}{5}{}{%
+        {{hash=3cec0f5b4f98c013123343f9b73c4808}{%
+           family={Cao},
+           familyi={C\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=8176f7b4aadd68afdb6915b09f0ea2cb}{%
+           family={Pang},
+           familyi={P\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=ad185cb1ced7dbd18f165ae1a897c3d8}{%
+           family={Weng},
            familyi={W\bibinitperiod},
-           given={H.},
-           giveni={H\bibinitperiod}}}%
-        {{hash=c792eda15a421cf9cc8d73528e9cf458}{%
-           family={Luo},
-           familyi={L\bibinitperiod},
-           given={Y.},
-           giveni={Y\bibinitperiod}}}%
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=3f84dccee986e5dfa959ac6af01109b5}{%
+           family={Khirodkar},
+           familyi={K\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=a321fdb66850cf8fd59bfe97fa50d8f2}{%
+           family={Kitani},
+           familyi={K\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
-      \strng{namehash}{37d8bce9d3c685096b5064a4e8185a00}
-      \strng{fullhash}{a373e909533aeddbaab49fc2c4c09553}
-      \strng{fullhashraw}{a373e909533aeddbaab49fc2c4c09553}
-      \strng{bibnamehash}{a373e909533aeddbaab49fc2c4c09553}
-      \strng{authorbibnamehash}{a373e909533aeddbaab49fc2c4c09553}
-      \strng{authornamehash}{37d8bce9d3c685096b5064a4e8185a00}
-      \strng{authorfullhash}{a373e909533aeddbaab49fc2c4c09553}
-      \strng{authorfullhashraw}{a373e909533aeddbaab49fc2c4c09553}
-      \strng{nameabibnamehash}{a373e909533aeddbaab49fc2c4c09553}
-      \strng{nameanamehash}{37d8bce9d3c685096b5064a4e8185a00}
-      \strng{nameafullhash}{a373e909533aeddbaab49fc2c4c09553}
-      \strng{nameafullhashraw}{a373e909533aeddbaab49fc2c4c09553}
+      \strng{namehash}{591c40d91dd750fb7f02f925a4d510fa}
+      \strng{fullhash}{b178c953e5fd55623fe7586a8cf92af1}
+      \strng{fullhashraw}{b178c953e5fd55623fe7586a8cf92af1}
+      \strng{bibnamehash}{cf012cbc69a27ef6cee5061ac6afff1f}
+      \strng{authorbibnamehash}{cf012cbc69a27ef6cee5061ac6afff1f}
+      \strng{authornamehash}{591c40d91dd750fb7f02f925a4d510fa}
+      \strng{authorfullhash}{b178c953e5fd55623fe7586a8cf92af1}
+      \strng{authorfullhashraw}{b178c953e5fd55623fe7586a8cf92af1}
+      \strng{nameabibnamehash}{cf012cbc69a27ef6cee5061ac6afff1f}
+      \strng{nameanamehash}{591c40d91dd750fb7f02f925a4d510fa}
+      \strng{nameafullhash}{b178c953e5fd55623fe7586a8cf92af1}
+      \strng{nameafullhashraw}{b178c953e5fd55623fe7586a8cf92af1}
+      \field{extraname}{1}
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
@@ -2873,7 +3022,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
-      \field{title}{OC-SORT: Observation-Centric SORT Rethinking SORT for Multi-Person Tracking}
+      \field{title}{Observation-Centric SORT: Rethinking SORT for Robust Multi-Object Tracking}
       \field{usera}{C}
       \field{userd}{english}
       \field{userf}{english}
@@ -2993,7 +3142,7 @@
       \strng{nameanamehash}{3c1307f04a2326d8574987ac3a9ef4db}
       \strng{nameafullhash}{280e22ff64731374abfb65bc5bd08c54}
       \strng{nameafullhashraw}{280e22ff64731374abfb65bc5bd08c54}
-      \field{extraname}{3}
+      \field{extraname}{2}
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
@@ -3013,46 +3162,76 @@
       \keyw{bytetrack}
     \endentry
     \entry{adaptive_kf}{article}{}{}
-      \name{author}{2}{}{%
-        {{hash=317adb20c6b3ea65befa45a219f6410d}{%
+      \name{author}{5}{}{%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=66d548e0e670e107fc4a80dc0c3825b3}{%
            family={Li},
            familyi={L\bibinitperiod},
-           given={T.},
-           giveni={T\bibinitperiod}}}%
-        {{hash=bbe869383a7d3458b82c516a21e4482c}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={X.},
-           giveni={X\bibinitperiod}}}%
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=e1e24125fad7f1b6c66d26501937ec52}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=1fb6d669be33ccc30fc5a1911273dc42}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=d98348699bcd318da70f71abe32cbc70}{%
+           family={Tao},
+           familyi={T\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
       }
-      \name{namea}{2}{}{%
-        {{hash=317adb20c6b3ea65befa45a219f6410d}{%
+      \name{namea}{5}{}{%
+        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=66d548e0e670e107fc4a80dc0c3825b3}{%
            family={Li},
            familyi={L\bibinitperiod},
-           given={T.},
-           giveni={T\bibinitperiod}}}%
-        {{hash=bbe869383a7d3458b82c516a21e4482c}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={X.},
-           giveni={X\bibinitperiod}}}%
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=e1e24125fad7f1b6c66d26501937ec52}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=1fb6d669be33ccc30fc5a1911273dc42}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=d98348699bcd318da70f71abe32cbc70}{%
+           family={Tao},
+           familyi={T\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
-      \strng{namehash}{1b51630e01543fb47d0499704747318a}
-      \strng{fullhash}{d7f235aa647543dd032e21f8383bedd9}
-      \strng{fullhashraw}{d7f235aa647543dd032e21f8383bedd9}
-      \strng{bibnamehash}{d7f235aa647543dd032e21f8383bedd9}
-      \strng{authorbibnamehash}{d7f235aa647543dd032e21f8383bedd9}
-      \strng{authornamehash}{1b51630e01543fb47d0499704747318a}
-      \strng{authorfullhash}{d7f235aa647543dd032e21f8383bedd9}
-      \strng{authorfullhashraw}{d7f235aa647543dd032e21f8383bedd9}
-      \strng{nameabibnamehash}{d7f235aa647543dd032e21f8383bedd9}
-      \strng{nameanamehash}{1b51630e01543fb47d0499704747318a}
-      \strng{nameafullhash}{d7f235aa647543dd032e21f8383bedd9}
-      \strng{nameafullhashraw}{d7f235aa647543dd032e21f8383bedd9}
-      \field{extraname}{1}
+      \strng{namehash}{0954792dbe24f33db81eda5a866f3dba}
+      \strng{fullhash}{0b6b575577486d1c2302ae2da4e414f2}
+      \strng{fullhashraw}{0b6b575577486d1c2302ae2da4e414f2}
+      \strng{bibnamehash}{ffb610a69967584b36005690c906dfaf}
+      \strng{authorbibnamehash}{ffb610a69967584b36005690c906dfaf}
+      \strng{authornamehash}{0954792dbe24f33db81eda5a866f3dba}
+      \strng{authorfullhash}{0b6b575577486d1c2302ae2da4e414f2}
+      \strng{authorfullhashraw}{0b6b575577486d1c2302ae2da4e414f2}
+      \strng{nameabibnamehash}{ffb610a69967584b36005690c906dfaf}
+      \strng{nameanamehash}{0954792dbe24f33db81eda5a866f3dba}
+      \strng{nameafullhash}{0b6b575577486d1c2302ae2da4e414f2}
+      \strng{nameafullhashraw}{0b6b575577486d1c2302ae2da4e414f2}
+      \field{extraname}{4}
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
@@ -3062,7 +3241,7 @@
       \field{languageid}{english}
       \field{lansortorder}{4}
       \field{number}{3}
-      \field{title}{Adaptive Kalman Filter with Power Transformation for Online State Estimation}
+      \field{title}{Adaptive Kalman Filter with Power Transformation for Online Multi-Object Tracking}
       \field{usera}{J}
       \field{userd}{english}
       \field{userf}{english}
@@ -3072,66 +3251,6 @@
       \field{pages}{1231\bibrangedash 1244}
       \range{pages}{14}
       \keyw{adaptive_kf}
-    \endentry
-    \entry{adaptive_noise}{article}{}{}
-      \name{author}{2}{}{%
-        {{hash=60aeb23a507616b6ae2488ddaab41f0e}{%
-           family={Chen},
-           familyi={C\bibinitperiod},
-           given={X.},
-           giveni={X\bibinitperiod}}}%
-        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
-           family={Liu},
-           familyi={L\bibinitperiod},
-           given={Y.},
-           giveni={Y\bibinitperiod}}}%
-      }
-      \name{namea}{2}{}{%
-        {{hash=60aeb23a507616b6ae2488ddaab41f0e}{%
-           family={Chen},
-           familyi={C\bibinitperiod},
-           given={X.},
-           giveni={X\bibinitperiod}}}%
-        {{hash=ce084360cc68e7db4fe6cae1287b3adf}{%
-           family={Liu},
-           familyi={L\bibinitperiod},
-           given={Y.},
-           giveni={Y\bibinitperiod}}}%
-      }
-      \list{language}{1}{%
-        {english}%
-      }
-      \strng{namehash}{52c9d9676745ece155d3f3f01e225c43}
-      \strng{fullhash}{ae7f07454b44d4ae160468b7d7e5713b}
-      \strng{fullhashraw}{ae7f07454b44d4ae160468b7d7e5713b}
-      \strng{bibnamehash}{ae7f07454b44d4ae160468b7d7e5713b}
-      \strng{authorbibnamehash}{ae7f07454b44d4ae160468b7d7e5713b}
-      \strng{authornamehash}{52c9d9676745ece155d3f3f01e225c43}
-      \strng{authorfullhash}{ae7f07454b44d4ae160468b7d7e5713b}
-      \strng{authorfullhashraw}{ae7f07454b44d4ae160468b7d7e5713b}
-      \strng{nameabibnamehash}{ae7f07454b44d4ae160468b7d7e5713b}
-      \strng{nameanamehash}{52c9d9676745ece155d3f3f01e225c43}
-      \strng{nameafullhash}{ae7f07454b44d4ae160468b7d7e5713b}
-      \strng{nameafullhashraw}{ae7f07454b44d4ae160468b7d7e5713b}
-      \field{extraname}{2}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Image and Vision Computing}
-      \field{langid}{english}
-      \field{languageid}{english}
-      \field{lansortorder}{4}
-      \field{title}{Multi-Object Tracking with Adaptive Measurement Noise and Input Noise}
-      \field{usera}{J}
-      \field{userd}{english}
-      \field{userf}{english}
-      \field{volume}{144}
-      \field{year}{2024}
-      \field{dateera}{ce}
-      \field{pages}{104964}
-      \range{pages}{1}
-      \keyw{adaptive_noise}
     \endentry
     \entry{track_elas_2024_he}{article}{}{}
       \name{author}{6}{}{%
@@ -3303,8 +3422,8 @@
       \strng{nameanamehash}{b21c66ebb9b5d2f4e9e8105f9ebd5164}
       \strng{nameafullhash}{4f0cc31a07388cad96d006544bdb65ab}
       \strng{nameafullhashraw}{4f0cc31a07388cad96d006544bdb65ab}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Neural Networks}
@@ -3402,7 +3521,6 @@
       \strng{nameanamehash}{07deedc850922fbae22ec754a60c3406}
       \strng{nameafullhash}{8e7f29e624f832c324c4cce8f5da4625}
       \strng{nameafullhashraw}{8e7f29e624f832c324c4cce8f5da4625}
-      \field{extraname}{2}
       \field{sortinit}{4}
       \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
@@ -4047,8 +4165,8 @@
       \strng{nameanamehash}{129f9caa20b1d8f3321b680754aad878}
       \strng{nameafullhash}{ca8db76b75097bc5ab051c20738bd5d8}
       \strng{nameafullhashraw}{ca8db76b75097bc5ab051c20738bd5d8}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Robotics and Automation Letters}
@@ -4144,8 +4262,8 @@
       \field{userf}{english}
       \field{year}{2018}
       \field{dateera}{ce}
-      \field{pages}{147\bibrangedash 196}
-      \range{pages}{50}
+      \field{pages}{621\bibrangedash 635}
+      \range{pages}{15}
       \keyw{airsim}
     \endentry
     \entry{uav_tracking_bench}{inproceedings}{}{}
@@ -4369,7 +4487,7 @@
       \strng{nameanamehash}{8dc7cd842a202a8e7c93bbeccc432375}
       \strng{nameafullhash}{89949dd9d6c8e240f4a714e48bbbee77}
       \strng{nameafullhashraw}{89949dd9d6c8e240f4a714e48bbbee77}
-      \field{extraname}{4}
+      \field{extraname}{5}
       \field{sortinit}{5}
       \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
@@ -4560,6 +4678,7 @@
       \strng{nameanamehash}{5956303287c85cc5d4e3c7206bb37e12}
       \strng{nameafullhash}{9977e28848f6074da3758872e8b20868}
       \strng{nameafullhashraw}{9977e28848f6074da3758872e8b20868}
+      \field{extraname}{2}
       \field{sortinit}{5}
       \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
@@ -4640,7 +4759,7 @@
       \strng{nameanamehash}{1f1bee2e586d67c93527ee652ed80f5e}
       \strng{nameafullhash}{72488c8db5e6b8161281c201596654f2}
       \strng{nameafullhashraw}{72488c8db5e6b8161281c201596654f2}
-      \field{extraname}{4}
+      \field{extraname}{3}
       \field{sortinit}{5}
       \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
@@ -4731,8 +4850,8 @@
       \strng{nameanamehash}{a163bde2fbd33dd6eeed900c7c682365}
       \strng{nameafullhash}{8b9226850d86835704f25a6a27871a75}
       \strng{nameafullhashraw}{8b9226850d86835704f25a6a27871a75}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Sensors}
@@ -4900,7 +5019,7 @@
       \strng{nameanamehash}{63a0136e2d26cff591ab980ef867efe5}
       \strng{nameafullhash}{da756727a7faea3fe29b8cde728fcae6}
       \strng{nameafullhashraw}{da756727a7faea3fe29b8cde728fcae6}
-      \field{extraname}{3}
+      \field{extraname}{2}
       \field{sortinit}{6}
       \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
@@ -5549,8 +5668,8 @@
       \strng{nameanamehash}{b206d944c6db6d3734015e8d587a4f4a}
       \strng{nameafullhash}{fe6ff1cb8df5bd78b7e45d1bcbfecff1}
       \strng{nameafullhashraw}{fe6ff1cb8df5bd78b7e45d1bcbfecff1}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{International Conference on Learning Representations}
@@ -5802,7 +5921,7 @@
       \strng{nameanamehash}{f47fed362a086303e4dff3389a021cc5}
       \strng{nameafullhash}{a3e676fb9240e33862908bfa71c3771c}
       \strng{nameafullhashraw}{a3e676fb9240e33862908bfa71c3771c}
-      \field{extraname}{4}
+      \field{extraname}{3}
       \field{sortinit}{7}
       \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
@@ -5871,7 +5990,7 @@
       \strng{nameanamehash}{f47fed362a086303e4dff3389a021cc5}
       \strng{nameafullhash}{c303d8407deb0f545310c417a9b0bc55}
       \strng{nameafullhashraw}{c303d8407deb0f545310c417a9b0bc55}
-      \field{extraname}{5}
+      \field{extraname}{4}
       \field{sortinit}{7}
       \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
