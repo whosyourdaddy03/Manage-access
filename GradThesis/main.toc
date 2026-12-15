@@ -19,8 +19,8 @@
 \contentsline {subsection}{\numberline {2.2.2}按时间顺序划分数据并设置隔离帧}{14}{subsection.2.2.2}%
 \contentsline {subsection}{\numberline {2.2.3}数据增强与小目标尺度统计}{14}{subsection.2.2.3}%
 \contentsline {section}{\numberline {2.3}注意力机制与特征增强}{16}{section.2.3}%
-\contentsline {section}{\numberline {2.4}无人机方位解算}{17}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}针孔相机模型与坐标系}{17}{subsection.2.4.1}%
+\contentsline {section}{\numberline {2.4}无人机方位解算}{16}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}针孔相机模型与坐标系}{16}{subsection.2.4.1}%
 \contentsline {subsection}{\numberline {2.4.2}基于目标等效尺寸的距离估计}{17}{subsection.2.4.2}%
 \contentsline {subsection}{\numberline {2.4.3}方位角与俯仰角解算}{18}{subsection.2.4.3}%
 \contentsline {section}{\numberline {2.5}卡尔曼滤波与噪声估计}{19}{section.2.5}%
@@ -40,7 +40,7 @@
 \contentsline {subsection}{\numberline {3.4.1}多源数据输入}{25}{subsection.3.4.1}%
 \contentsline {subsection}{\numberline {3.4.2}目标检测与三态跟踪}{25}{subsection.3.4.2}%
 \contentsline {subsection}{\numberline {3.4.3}单目定位与轨迹预测}{26}{subsection.3.4.3}%
-\contentsline {subsection}{\numberline {3.4.4}数据记录与结果输出}{27}{subsection.3.4.4}%
+\contentsline {subsection}{\numberline {3.4.4}数据记录与结果输出}{26}{subsection.3.4.4}%
 \contentsline {section}{\numberline {3.5}系统测试}{27}{section.3.5}%
 \contentsline {subsection}{\numberline {3.5.1}性能测试}{27}{subsection.3.5.1}%
 \contentsline {subsection}{\numberline {3.5.2}异常处理测试}{28}{subsection.3.5.2}%
@@ -57,9 +57,9 @@
 \contentsline {subsection}{\numberline {4.4.2}三态跟踪与滤波带来的改善}{37}{subsection.4.4.2}%
 \contentsline {subsection}{\numberline {4.4.3}状态转换与遮挡可靠性}{39}{subsection.4.4.3}%
 \contentsline {subsection}{\numberline {4.4.4}未来轨迹预测效果}{40}{subsection.4.4.4}%
-\contentsline {section}{\numberline {4.5}结果分析}{41}{section.4.5}%
-\contentsline {subsection}{\numberline {4.5.1}滤波前后测距误差对比}{41}{subsection.4.5.1}%
-\contentsline {subsection}{\numberline {4.5.2}方位误差及轨迹预测误差分析}{42}{subsection.4.5.2}%
+\contentsline {section}{\numberline {4.5}结果分析}{40}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}滤波前后测距误差对比}{40}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}方位误差及轨迹预测误差分析}{41}{subsection.4.5.2}%
 \contentsline {subsection}{\numberline {4.5.3}关键参数影响及适用条件}{42}{subsection.4.5.3}%
 \contentsline {chapter}{\numberline {\bfseries 5\hspace {.3em}}小目标检测模型与结果分析}{45}{chapter.5}%
 \contentsline {section}{\numberline {5.1}问题描述}{45}{section.5.1}%
