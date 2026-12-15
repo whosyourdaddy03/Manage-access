@@ -424,9 +424,9 @@
 \vfill
 
 \begin{center}
-Master Degree Candidate： \ustb@EnglishAuthor
+Master Degree Candidate: \ustb@EnglishAuthor
 
-Supervisor \ustb@EnglishSupervisor
+Supervisor: \ustb@EnglishSupervisor
 
 \ustb@EnglishCollege
 
@@ -434,7 +434,7 @@ University of Science and Technology Beijing
 
 \ustb@EnglishAddress
 
-\ustb@EnglishCity \ \ustb@Postcode ， \ustb@EnglishCountry
+\ustb@EnglishCity \ \ustb@Postcode, \ustb@EnglishCountry
 \end{center}
 \vfill
 
