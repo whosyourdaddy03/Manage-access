@@ -3621,65 +3621,85 @@
       \keyw{track_ellipse_2024_stuckey}
     \endentry
     \entry{liang_tracking_al}{article}{}{}
-      \name{author}{4}{}{%
-        {{hash=eae847448355a6af337a795b5a8dab36}{%
+      \name{author}{6}{}{%
+        {{hash=628e6252e261c74d5ba62f1f18e77e1f}{%
            family={Liang},
            familyi={L\bibinitperiod},
-           given={Y.},
+           given={Yingqin},
            giveni={Y\bibinitperiod}}}%
-        {{hash=ef77e7504555b19034ce0cdc3d562665}{%
+        {{hash=85ae621d30f5b90f245ff2ecef34dd6b}{%
            family={Huang},
            familyi={H\bibinitperiod},
-           given={F.},
+           given={Feng},
            giveni={F\bibinitperiod}}}%
-        {{hash=6009c5ab6c90a53af756f5c08f95646b}{%
+        {{hash=bdaa1b79a067965f2e37e89fd1aee2fd}{%
            family={Qiu},
            familyi={Q\bibinitperiod},
-           given={Z.},
+           given={Zhaobing},
            giveni={Z\bibinitperiod}}}%
-        {{hash=bbf7939a621b80b94344d0a838a82089}{%
+        {{hash=327f1654a83585c6f59651c2413701eb}{%
            family={Shu},
            familyi={S\bibinitperiod},
-           given={X.},
+           given={Xiu},
            giveni={X\bibinitperiod}}}%
+        {{hash=faf218fe18e108789540e27681fe45b3}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Qiao},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=812e785169bc62cddb8e98b693f218b6}{%
+           family={Yuan},
+           familyi={Y\bibinitperiod},
+           given={Di},
+           giveni={D\bibinitperiod}}}%
       }
-      \name{namea}{4}{}{%
-        {{hash=eae847448355a6af337a795b5a8dab36}{%
+      \name{namea}{6}{}{%
+        {{hash=628e6252e261c74d5ba62f1f18e77e1f}{%
            family={Liang},
            familyi={L\bibinitperiod},
-           given={Y.},
+           given={Yingqin},
            giveni={Y\bibinitperiod}}}%
-        {{hash=ef77e7504555b19034ce0cdc3d562665}{%
+        {{hash=85ae621d30f5b90f245ff2ecef34dd6b}{%
            family={Huang},
            familyi={H\bibinitperiod},
-           given={F.},
+           given={Feng},
            giveni={F\bibinitperiod}}}%
-        {{hash=6009c5ab6c90a53af756f5c08f95646b}{%
+        {{hash=bdaa1b79a067965f2e37e89fd1aee2fd}{%
            family={Qiu},
            familyi={Q\bibinitperiod},
-           given={Z.},
+           given={Zhaobing},
            giveni={Z\bibinitperiod}}}%
-        {{hash=bbf7939a621b80b94344d0a838a82089}{%
+        {{hash=327f1654a83585c6f59651c2413701eb}{%
            family={Shu},
            familyi={S\bibinitperiod},
-           given={X.},
+           given={Xiu},
            giveni={X\bibinitperiod}}}%
+        {{hash=faf218fe18e108789540e27681fe45b3}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Qiao},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=812e785169bc62cddb8e98b693f218b6}{%
+           family={Yuan},
+           familyi={Y\bibinitperiod},
+           given={Di},
+           giveni={D\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
-      \strng{namehash}{fbb2c70f99145a0398a137c1c77d9d42}
-      \strng{fullhash}{c86f230dc5dcdee6c6d97c62064eb493}
-      \strng{fullhashraw}{c86f230dc5dcdee6c6d97c62064eb493}
-      \strng{bibnamehash}{893b880df451ac1578e88749480bae3a}
-      \strng{authorbibnamehash}{893b880df451ac1578e88749480bae3a}
-      \strng{authornamehash}{fbb2c70f99145a0398a137c1c77d9d42}
-      \strng{authorfullhash}{c86f230dc5dcdee6c6d97c62064eb493}
-      \strng{authorfullhashraw}{c86f230dc5dcdee6c6d97c62064eb493}
-      \strng{nameabibnamehash}{893b880df451ac1578e88749480bae3a}
-      \strng{nameanamehash}{fbb2c70f99145a0398a137c1c77d9d42}
-      \strng{nameafullhash}{c86f230dc5dcdee6c6d97c62064eb493}
-      \strng{nameafullhashraw}{c86f230dc5dcdee6c6d97c62064eb493}
+      \strng{namehash}{8446b3d7b6c549520d8f716021c0e790}
+      \strng{fullhash}{a9f401711653b4f4f3446953bb7ef353}
+      \strng{fullhashraw}{a9f401711653b4f4f3446953bb7ef353}
+      \strng{bibnamehash}{c1d79d769d474d97bcfed0e575d378e1}
+      \strng{authorbibnamehash}{c1d79d769d474d97bcfed0e575d378e1}
+      \strng{authornamehash}{8446b3d7b6c549520d8f716021c0e790}
+      \strng{authorfullhash}{a9f401711653b4f4f3446953bb7ef353}
+      \strng{authorfullhashraw}{a9f401711653b4f4f3446953bb7ef353}
+      \strng{nameabibnamehash}{c1d79d769d474d97bcfed0e575d378e1}
+      \strng{nameanamehash}{8446b3d7b6c549520d8f716021c0e790}
+      \strng{nameafullhash}{a9f401711653b4f4f3446953bb7ef353}
+      \strng{nameafullhashraw}{a9f401711653b4f4f3446953bb7ef353}
       \field{sortinit}{4}
       \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
@@ -3695,6 +3715,8 @@
       \field{volume}{639}
       \field{year}{2025}
       \field{dateera}{ce}
+      \field{pages}{130265}
+      \range{pages}{1}
       \keyw{liang_tracking_al}
     \endentry
     \entry{hartley_mvg}{book}{}{}
@@ -5036,6 +5058,8 @@
       \field{volume}{29}
       \field{year}{2025}
       \field{dateera}{ce}
+      \field{pages}{83}
+      \range{pages}{1}
       \keyw{sod_soo_yolo_2025_chen}
     \endentry
     \entry{yolo_air}{article}{}{}

@@ -69,7 +69,7 @@
 
 \RenewDocumentCommand\contentsname{}{目\hspace{1em}录}
 \renewcommand\tableofcontents{%
-\cleardoublepage %保证在奇数页
+\clearpage %不强制奇数页（避免英文摘要后出现空白页）
 \pagestyle{fancy} %页面风格是empty
 %\setlength{\baselineskip}{20pt}
 \linespread{1.3} %设置1.3倍行距
@@ -518,7 +518,7 @@ U D C &：& \ustb@UDCNumber & 密级 &: & \ustb@SecurityLevel \\
 \noindent {\bfseries\zihao{-4} 关键词：}\ustb@ChineseKeywords \cleardoublepage}
 
 \ProvideDocumentEnvironment{EnglishAbstract}{}%
-{\cleardoublepage
+{\clearpage
 \pagestyle{fancy}
 \begin{center}
 \zihao{-3}\bfseries\ustb@EnglishTitle
