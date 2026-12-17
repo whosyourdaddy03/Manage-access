@@ -189,6 +189,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
+      \field{number}{12}
       \field{title}{Vision-Based Anti-UAV Detection and Tracking}
       \field{usera}{J}
       \field{userd}{english}
@@ -296,7 +297,7 @@
       \field{volume}{23}
       \field{year}{2023}
       \field{dateera}{ce}
-      \field{pages}{7649}
+      \field{pages}{7650}
       \range{pages}{1}
       \keyw{rf_drone}
     \endentry
@@ -457,6 +458,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
+      \field{number}{11}
       \field{title}{Sound Source Localization for Unmanned Aerial Vehicles in Low Signal-to-Noise Ratio Environments}
       \field{usera}{J}
       \field{userd}{english}
@@ -826,7 +828,7 @@
       \keyw{yolo}
     \endentry
     \entry{rt_detr}{inproceedings}{}{}
-      \name{author}{3}{}{%
+      \name{author}{4}{}{%
         {{hash=d5ff4bd5ca210dc62374b1352daac212}{%
            family={Zhao},
            familyi={Z\bibinitperiod},
@@ -842,8 +844,13 @@
            familyi={X\bibinitperiod},
            given={S.},
            giveni={S\bibinitperiod}}}%
+        {{hash=2442e42fe05afb213c8e9887ef46adcf}{%
+           family={Wei},
+           familyi={W\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
       }
-      \name{namea}{3}{}{%
+      \name{namea}{4}{}{%
         {{hash=d5ff4bd5ca210dc62374b1352daac212}{%
            family={Zhao},
            familyi={Z\bibinitperiod},
@@ -859,22 +866,27 @@
            familyi={X\bibinitperiod},
            given={S.},
            giveni={S\bibinitperiod}}}%
+        {{hash=2442e42fe05afb213c8e9887ef46adcf}{%
+           family={Wei},
+           familyi={W\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
       \strng{namehash}{f0b017a1562c07215d8549b750478149}
-      \strng{fullhash}{ff208aaec86ce60e560fb4758a5a368c}
-      \strng{fullhashraw}{ff208aaec86ce60e560fb4758a5a368c}
-      \strng{bibnamehash}{ff208aaec86ce60e560fb4758a5a368c}
-      \strng{authorbibnamehash}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{fullhash}{6c2b322a34749e16ca56ee2c9dbb0a43}
+      \strng{fullhashraw}{6c2b322a34749e16ca56ee2c9dbb0a43}
+      \strng{bibnamehash}{d955f9c37778b4391fc78745ad25c57b}
+      \strng{authorbibnamehash}{d955f9c37778b4391fc78745ad25c57b}
       \strng{authornamehash}{f0b017a1562c07215d8549b750478149}
-      \strng{authorfullhash}{ff208aaec86ce60e560fb4758a5a368c}
-      \strng{authorfullhashraw}{ff208aaec86ce60e560fb4758a5a368c}
-      \strng{nameabibnamehash}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{authorfullhash}{6c2b322a34749e16ca56ee2c9dbb0a43}
+      \strng{authorfullhashraw}{6c2b322a34749e16ca56ee2c9dbb0a43}
+      \strng{nameabibnamehash}{d955f9c37778b4391fc78745ad25c57b}
       \strng{nameanamehash}{f0b017a1562c07215d8549b750478149}
-      \strng{nameafullhash}{ff208aaec86ce60e560fb4758a5a368c}
-      \strng{nameafullhashraw}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{nameafullhash}{6c2b322a34749e16ca56ee2c9dbb0a43}
+      \strng{nameafullhashraw}{6c2b322a34749e16ca56ee2c9dbb0a43}
       \field{extraname}{2}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -969,7 +981,7 @@
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{booktitle}{International Conference on Learning Representations}
+      \field{booktitle}{9th International Conference on Learning Representations (ICLR 2021)}
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
@@ -1398,11 +1410,11 @@
            familyi={H\bibinitperiod},
            given={S.},
            giveni={S\bibinitperiod}}}%
-        {{hash=5ee5d3d5470ac29a2e7c8df70ed54725}{%
+        {{hash=ee30f2412a6be1672063a1e76bfc3bab}{%
            family={Zhang},
            familyi={Z\bibinitperiod},
-           given={Z.},
-           giveni={Z\bibinitperiod}}}%
+           given={G.},
+           giveni={G\bibinitperiod}}}%
         {{hash=038f0fdd7e236813f6a46ced7288f3c1}{%
            family={Huang},
            familyi={H\bibinitperiod},
@@ -1420,11 +1432,11 @@
            familyi={H\bibinitperiod},
            given={S.},
            giveni={S\bibinitperiod}}}%
-        {{hash=5ee5d3d5470ac29a2e7c8df70ed54725}{%
+        {{hash=ee30f2412a6be1672063a1e76bfc3bab}{%
            family={Zhang},
            familyi={Z\bibinitperiod},
-           given={Z.},
-           giveni={Z\bibinitperiod}}}%
+           given={G.},
+           giveni={G\bibinitperiod}}}%
         {{hash=038f0fdd7e236813f6a46ced7288f3c1}{%
            family={Huang},
            familyi={H\bibinitperiod},
@@ -1435,17 +1447,17 @@
         {english}%
       }
       \strng{namehash}{01294c059d9cd70d43772db4695cc11b}
-      \strng{fullhash}{58986d04063675d5e713b073dc067a35}
-      \strng{fullhashraw}{58986d04063675d5e713b073dc067a35}
-      \strng{bibnamehash}{5f5c58660ea0dcc65c4fabf8d033ff39}
-      \strng{authorbibnamehash}{5f5c58660ea0dcc65c4fabf8d033ff39}
+      \strng{fullhash}{9f63bfb15bca9f6b018995371e21e094}
+      \strng{fullhashraw}{9f63bfb15bca9f6b018995371e21e094}
+      \strng{bibnamehash}{8331d04ba96fb27da671fb0b48e6320f}
+      \strng{authorbibnamehash}{8331d04ba96fb27da671fb0b48e6320f}
       \strng{authornamehash}{01294c059d9cd70d43772db4695cc11b}
-      \strng{authorfullhash}{58986d04063675d5e713b073dc067a35}
-      \strng{authorfullhashraw}{58986d04063675d5e713b073dc067a35}
-      \strng{nameabibnamehash}{5f5c58660ea0dcc65c4fabf8d033ff39}
+      \strng{authorfullhash}{9f63bfb15bca9f6b018995371e21e094}
+      \strng{authorfullhashraw}{9f63bfb15bca9f6b018995371e21e094}
+      \strng{nameabibnamehash}{8331d04ba96fb27da671fb0b48e6320f}
       \strng{nameanamehash}{01294c059d9cd70d43772db4695cc11b}
-      \strng{nameafullhash}{58986d04063675d5e713b073dc067a35}
-      \strng{nameafullhashraw}{58986d04063675d5e713b073dc067a35}
+      \strng{nameafullhash}{9f63bfb15bca9f6b018995371e21e094}
+      \strng{nameafullhashraw}{9f63bfb15bca9f6b018995371e21e094}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
@@ -1460,7 +1472,7 @@
       \field{userf}{english}
       \field{year}{2023}
       \field{dateera}{ce}
-      \field{pages}{4835\bibrangedash 4839}
+      \field{pages}{1\bibrangedash 5}
       \range{pages}{5}
       \keyw{ema}
     \endentry
@@ -1632,6 +1644,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
+      \field{number}{9}
       \field{title}{Global-Local MAV Detection Under Challenging Conditions Based on Appearance and Motion}
       \field{usera}{J}
       \field{userd}{english}
@@ -3745,7 +3758,7 @@
       \field{usera}{M}
       \field{userd}{english}
       \field{userf}{english}
-      \field{year}{2004}
+      \field{year}{2003}
       \field{dateera}{ce}
       \keyw{hartley_mvg}
     \endentry
@@ -4253,7 +4266,7 @@
       \field{usera}{C}
       \field{userd}{english}
       \field{userf}{english}
-      \field{year}{2018}
+      \field{year}{2017}
       \field{dateera}{ce}
       \field{pages}{621\bibrangedash 635}
       \range{pages}{15}
@@ -4590,6 +4603,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
+      \field{number}{6}
       \field{title}{A Small Object Detection Method for Drone-Captured Images Based on Improved YOLOv7}
       \field{usera}{J}
       \field{userd}{english}
@@ -4769,8 +4783,8 @@
       \field{volume}{81}
       \field{year}{2024}
       \field{dateera}{ce}
-      \field{pages}{1\bibrangedash 17}
-      \range{pages}{17}
+      \field{pages}{202}
+      \range{pages}{1}
       \keyw{sod_odds_yolov8_2024_zhang}
     \endentry
     \entry{sod_yolov5s_dsd_2023_sun}{article}{}{}
@@ -4851,6 +4865,7 @@
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
+      \field{number}{15}
       \field{title}{YOLOv5s-DSD: An Improved Aerial Image Detection Algorithm Based on YOLOv5s}
       \field{usera}{J}
       \field{userd}{english}
@@ -5509,7 +5524,7 @@
       \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{booktitle}{Advances in Neural Information Processing Systems (NeurIPS)}
+      \field{booktitle}{Advances in Neural Information Processing Systems (NIPS 2017)}
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
@@ -5519,7 +5534,7 @@
       \field{userf}{french}
       \field{year}{2017}
       \field{dateera}{ce}
-      \field{pages}{6000\bibrangedash 6010}
+      \field{pages}{5998\bibrangedash 6008}
       \range{pages}{11}
       \keyw{transformers}
     \endentry
