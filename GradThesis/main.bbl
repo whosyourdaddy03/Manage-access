@@ -826,7 +826,12 @@
       \keyw{yolo}
     \endentry
     \entry{rt_detr}{inproceedings}{}{}
-      \name{author}{6}{}{%
+      \name{author}{3}{}{%
+        {{hash=d5ff4bd5ca210dc62374b1352daac212}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
         {{hash=7a5dfd04ccc0824eb1188da58fbe294e}{%
            family={Lv},
            familyi={L\bibinitperiod},
@@ -837,28 +842,13 @@
            familyi={X\bibinitperiod},
            given={S.},
            giveni={S\bibinitperiod}}}%
-        {{hash=746c23a7e527727576c544551cadb0f8}{%
-           family={Zhao},
-           familyi={Z\bibinitperiod},
-           given={Q.},
-           giveni={Q\bibinitperiod}}}%
-        {{hash=cc4aadc875d7abdbaf96dfa4a83d8b77}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={Z.},
-           giveni={Z\bibinitperiod}}}%
-        {{hash=582467bbf15555b58c0c28c0211d49aa}{%
-           family={Wei},
-           familyi={W\bibinitperiod},
-           given={L.},
-           giveni={L\bibinitperiod}}}%
-        {{hash=7ea4b28c888462994ef43cd7772edea7}{%
-           family={Cui},
-           familyi={C\bibinitperiod},
-           given={H.},
-           giveni={H\bibinitperiod}}}%
       }
-      \name{namea}{6}{}{%
+      \name{namea}{3}{}{%
+        {{hash=d5ff4bd5ca210dc62374b1352daac212}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
         {{hash=7a5dfd04ccc0824eb1188da58fbe294e}{%
            family={Lv},
            familyi={L\bibinitperiod},
@@ -869,58 +859,39 @@
            familyi={X\bibinitperiod},
            given={S.},
            giveni={S\bibinitperiod}}}%
-        {{hash=746c23a7e527727576c544551cadb0f8}{%
-           family={Zhao},
-           familyi={Z\bibinitperiod},
-           given={Q.},
-           giveni={Q\bibinitperiod}}}%
-        {{hash=cc4aadc875d7abdbaf96dfa4a83d8b77}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={Z.},
-           giveni={Z\bibinitperiod}}}%
-        {{hash=582467bbf15555b58c0c28c0211d49aa}{%
-           family={Wei},
-           familyi={W\bibinitperiod},
-           given={L.},
-           giveni={L\bibinitperiod}}}%
-        {{hash=7ea4b28c888462994ef43cd7772edea7}{%
-           family={Cui},
-           familyi={C\bibinitperiod},
-           given={H.},
-           giveni={H\bibinitperiod}}}%
       }
       \list{language}{1}{%
         {english}%
       }
-      \strng{namehash}{bd75a562a11136510a21dcf194a9b465}
-      \strng{fullhash}{e01168e15bb3d4de7f8368b2637e61da}
-      \strng{fullhashraw}{e01168e15bb3d4de7f8368b2637e61da}
-      \strng{bibnamehash}{e7314965ec0d8603a5e1ee0d3d405e10}
-      \strng{authorbibnamehash}{e7314965ec0d8603a5e1ee0d3d405e10}
-      \strng{authornamehash}{bd75a562a11136510a21dcf194a9b465}
-      \strng{authorfullhash}{e01168e15bb3d4de7f8368b2637e61da}
-      \strng{authorfullhashraw}{e01168e15bb3d4de7f8368b2637e61da}
-      \strng{nameabibnamehash}{e7314965ec0d8603a5e1ee0d3d405e10}
-      \strng{nameanamehash}{bd75a562a11136510a21dcf194a9b465}
-      \strng{nameafullhash}{e01168e15bb3d4de7f8368b2637e61da}
-      \strng{nameafullhashraw}{e01168e15bb3d4de7f8368b2637e61da}
+      \strng{namehash}{f0b017a1562c07215d8549b750478149}
+      \strng{fullhash}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{fullhashraw}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{bibnamehash}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{authorbibnamehash}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{authornamehash}{f0b017a1562c07215d8549b750478149}
+      \strng{authorfullhash}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{authorfullhashraw}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{nameabibnamehash}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{nameanamehash}{f0b017a1562c07215d8549b750478149}
+      \strng{nameafullhash}{ff208aaec86ce60e560fb4758a5a368c}
+      \strng{nameafullhashraw}{ff208aaec86ce60e560fb4758a5a368c}
+      \field{extraname}{2}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{booktitle}{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition}
+      \field{booktitle}{IEEE/CVF Conference on Computer Vision and Pattern Recognition}
       \field{langid}{english}
       \field{languageid}{english}
       \field{lansortorder}{4}
-      \field{title}{RT-DETR: DETRs Beat YOLOs on Real-Time Object Detection}
+      \field{title}{DETRs Beat YOLOS on Real-Time Object Detection}
       \field{usera}{C}
       \field{userd}{english}
       \field{userf}{english}
-      \field{year}{2023}
+      \field{year}{2024}
       \field{dateera}{ce}
-      \field{pages}{2420\bibrangedash 2430}
-      \range{pages}{11}
+      \field{pages}{16965\bibrangedash 16974}
+      \range{pages}{10}
       \keyw{rt_detr}
     \endentry
     \entry{dino}{inproceedings}{}{}
@@ -4610,7 +4581,7 @@
       \strng{nameanamehash}{0c1df2939fb4de7d9d1c3f59e961adc5}
       \strng{nameafullhash}{12f3fbfc2352897b10ed2c9390591115}
       \strng{nameafullhashraw}{12f3fbfc2352897b10ed2c9390591115}
-      \field{extraname}{2}
+      \field{extraname}{3}
       \field{sortinit}{5}
       \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
@@ -5056,7 +5027,7 @@
       \field{userd}{english}
       \field{userf}{english}
       \field{volume}{29}
-      \field{year}{2025}
+      \field{year}{2026}
       \field{dateera}{ce}
       \field{pages}{83}
       \range{pages}{1}
