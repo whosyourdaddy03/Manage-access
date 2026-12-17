@@ -131,7 +131,7 @@
 \begin{equation}
 \mathbf x_k=\begin{bmatrix}x&y&z&v_x&v_y&v_z\end{bmatrix}^{\mathrm{T}},
 \qquad
-\mathbf z_k=\mathbf H\mathbf x_k+\mathbf v_k.
+\mathbf z_k=\mathbf H\mathbf x_k+\mathbf v_k,
 \label{eq:ch2_state}
 \end{equation}
 \textcolor{black}{其中，$k$ 为帧序号，$x,y,z$ 为三个方向的位置，$v_x,v_y,v_z$ 为对应速度，上标 $\mathrm{T}$ 表示将这些分量排列为列向量；$\mathbf z_k$ 为根据检测框中心和估计距离构造的三维位置量测，$\mathbf H$ 用于从状态中提取位置部分，$\mathbf v_k$ 表示量测误差。模型假设目标在短时间内近似匀速，本文按每秒 $30$ 帧的时间基准，用上一帧位置、速度和帧间隔预测当前位置。}
@@ -141,7 +141,7 @@
 \begin{aligned}
 &\hat{\mathbf x}_{k|k-1}=\mathbf F_k\hat{\mathbf x}_{k-1|k-1},\\
 &\hat{\mathbf x}_{k|k}=\hat{\mathbf x}_{k|k-1}
-+\mathbf K_k(\mathbf z_k-\mathbf H\hat{\mathbf x}_{k|k-1}).
++\mathbf K_k(\mathbf z_k-\mathbf H\hat{\mathbf x}_{k|k-1}),
 \end{aligned}
 \label{eq:ch2_predict}
 \end{equation}
@@ -154,7 +154,7 @@
 \textcolor{black}{量测噪声表示检测框抖动和距离估计误差的不确定性。目标距离及检测稳定性变化时，固定噪声难以反映当前量测质量。近期研究根据检测置信度调整量测噪声\cite{adaptive_kf}。本文在每次状态更新后，以当前量测与更新后位置之差 $\mathbf e_k$ 在线调整量测噪声：}
 \begin{equation}
 \mathbf R_k=(1-\eta)\mathbf R_{k-1}+\eta\mathbf e_k\mathbf e_k^{\mathrm{T}},
-\qquad \eta=0.12.
+\qquad \eta=0.12,
 \label{eq:ch2_R_update}
 \end{equation}
 \textcolor{black}{其中，$\mathbf R_{k-1}$ 和 $\mathbf R_k$ 为调整前后的量测噪声矩阵，$\mathbf e_k$ 为位置残差，上标 $\mathrm{T}$ 表示转置，$\eta$ 控制新残差的影响程度。该式每次保留 $88\%$ 的历史估计、加入 $12\%$ 的当前信息，供下一帧使用。矩阵元素下限设置为 $0.000001$，从而能够避免连续小残差使其过度减小。该递推是在线权重调整的工程近似，并非是对真实传感器噪声的精确测量；方位角和俯仰角仍由当前检测框直接计算，不参与状态计算。}

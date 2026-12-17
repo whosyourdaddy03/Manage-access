@@ -60,7 +60,7 @@
 方位角和俯仰角描述目标偏离相机正前方的方向，在真实检测帧由检测框中心直接计算：
 \begin{equation}
 \alpha_k=\arctan\frac{u_k-c_x}{f_x},\qquad
-\beta_k=\arctan\frac{v_k-c_y}{f_y}.
+\beta_k=\arctan\frac{v_k-c_y}{f_y},
 \label{eq:ch4-angle}
 \end{equation}
 其中，$\alpha_k$和$\beta_k$分别表示第$k$帧的方位角和俯仰角；$(u_k,v_k)$是检测框中心在画面中的位置，$(c_x,c_y)$是相机正前方对应的画面中心位置，$f_x$和$f_y$是相机在水平与垂直方向的焦距。$\arctan$用于把目标相对画面中心的像素偏移换算成角度，程序显示时再转换为角度值。目标偏离画面中心越多，计算出的方向偏角通常越大。短时预测期间没有新的检测框中心，系统才根据预测位置估计角度，并明确标记为预测结果。仿真角度评价采用目标相对相机正前方的偏角，不直接使用世界坐标中的绝对方位，避免相机自动跟随目标时把相机自身转动误算为算法误差。
@@ -68,7 +68,7 @@
 检测框的轻微抖动会使距离和位置不断变化，因此系统使用卡尔曼滤波，把上一时刻的运动趋势与当前测量结果结合起来。滤波器同时记录目标在三个方向上的位置和速度，先根据之前的速度预测当前位置，再利用当前测量进行修正。预测方程为
 \begin{equation}
 \hat{\mathbf{x}}_{k|k-1}=\mathbf{F}_k\hat{\mathbf{x}}_{k-1|k-1},\qquad
-\mathbf{P}_{k|k-1}=\mathbf{F}_k\mathbf{P}_{k-1|k-1}\mathbf{F}_k^{\mathrm{T}}+\mathbf{Q}.
+\mathbf{P}_{k|k-1}=\mathbf{F}_k\mathbf{P}_{k-1|k-1}\mathbf{F}_k^{\mathrm{T}}+\mathbf{Q},
 \label{eq:ch4-predict}
 \end{equation}
 其中，$\hat{\mathbf{x}}$表示系统估计的位置和速度，下标$k|k-1$表示利用上一帧信息预测第$k$帧；$\mathbf{F}_k$按照“原位置加上速度乘时间”的关系推进目标状态，时间间隔取$\Delta t=1/30\,\mathrm{s}$；$\mathbf{P}$表示当前估计有多大不确定性；$\mathbf{Q}$用于容纳目标加速等未被匀速模型描述的变化，六个状态分量的固定强度设为0.008。第一个式子预测目标的位置和速度，第二个式子同步估计这种预测的不确定程度。
@@ -80,7 +80,7 @@
 &\mathbf{K}_k=\mathbf{P}_{k|k-1}\mathbf{H}^{\mathrm{T}}\mathbf{S}_k^{-1},\\
 &\hat{\mathbf{x}}_{k|k}=\hat{\mathbf{x}}_{k|k-1}+\mathbf{K}_k
 (\mathbf{z}_k^m-\mathbf{H}\hat{\mathbf{x}}_{k|k-1}),\\
-&\mathbf{P}_{k|k}=(\mathbf{I}_6-\mathbf{K}_k\mathbf{H})\mathbf{P}_{k|k-1}.
+&\mathbf{P}_{k|k}=(\mathbf{I}_6-\mathbf{K}_k\mathbf{H})\mathbf{P}_{k|k-1},
 \end{aligned}
 \label{eq:ch4-kalman}
 \end{equation}
