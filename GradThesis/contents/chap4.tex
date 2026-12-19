@@ -184,7 +184,16 @@
 
 \subsection{三态跟踪与滤波带来的改善}
 
-三态跟踪主要改善缺检时的航迹连续性，卡尔曼滤波主要减小距离和位置的波动，对两者的作用分别进行评价。仿真系统的具体结果见表~\ref{tab:ch4-esim}。2818帧全部检出，为连续跟踪提供了输入基础，但这一检出率主要来自检测模型的仿真样本微调，不能归功于三态跟踪或滤波。
+三态跟踪主要改善缺检时的航迹连续性，卡尔曼滤波主要减小距离和位置的波动，对两者的作用分别进行评价。图~\ref{fig:ch4-sim-analysis}给出了同次实验的角度误差分布，其中子图（a）为方位角误差，子图（b）为俯仰角误差，用于观察误差的集中范围及中位数，并与上述统计结果相互印证。
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.96\textwidth]{images/pictures/sim_angle_error_2panel.pdf}
+	\bicaption{仿真系统的角度误差双联分析视图}{Paired angle-error analysis view of the simulation system}
+	\label{fig:ch4-sim-analysis}
+\end{figure}
+
+滤波后，稳态中位绝对误差由0.16\,m降至0.13\,m，说明典型样本的测距误差有所下降；但均方根误差由0.26\,m变为0.32\,m，说明滤波并没有改善所有统计指标，少数较大误差仍需保留在结论中。方位角误差中位数为0.05$^{\circ}$，方向计算总体较稳定；俯仰角存在约0.93$^{\circ}$的持续偏差，不能由滤波结果掩盖。仿真系统的具体结果见表~\ref{tab:ch4-esim}。2818帧全部检出，为连续跟踪提供了输入基础，但这一检出率主要来自检测模型的仿真样本微调，不能归功于三态跟踪或滤波。
 
 \begin{table}[htbp]
 \centering
@@ -207,17 +216,6 @@
 \bottomrule
 \end{tabularx}
 \end{table}
-
-滤波后，稳态中位绝对误差由0.16\,m降至0.13\,m，说明典型样本的测距误差有所下降；但均方根误差由0.26\,m变为0.32\,m，说明滤波并没有改善所有统计指标，少数较大误差仍需保留在结论中。方位角误差中位数为0.05$^{\circ}$，方向计算总体较稳定；俯仰角存在约0.93$^{\circ}$的持续偏差，不能由滤波结果掩盖。
-
-图~\ref{fig:ch4-sim-analysis}给出了同次实验的角度误差分布，其中子图（a）为方位角误差，子图（b）为俯仰角误差，用于观察误差的集中范围及中位数，并与上述统计结果相互印证。
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.96\textwidth]{images/pictures/sim_angle_error_2panel.pdf}
-\bicaption{仿真系统的角度误差双联分析视图}{Paired angle-error analysis view of the simulation system}
-\label{fig:ch4-sim-analysis}
-\end{figure}
 
 实拍视频的对比结果见表~\ref{tab:ch4-e3-filter}。本文滤波方法将距离均方根误差由4.061\,m降至2.760\,m，距离序列的波动幅度由3.9594\,m降至2.6633\,m；与15帧滑动平均和固定测量噪声的卡尔曼滤波相比，也取得了更低的误差。这说明在当前实拍序列和统一参照下，滤波后的距离更加平稳。不过，相机未标定和参照构造方式都会带来较大影响，这些数值不能解释为真实空间中的绝对测距误差。
 
