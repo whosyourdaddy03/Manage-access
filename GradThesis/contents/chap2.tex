@@ -129,12 +129,12 @@
 
 \textcolor{black}{卡尔曼滤波用于把运动预测与当前量测结合起来，在检测结果存在抖动或短时缺失时，给出较连续的目标位置和速度估计\cite{kalman}。本文将目标状态表示为}
 \begin{equation}
-\mathbf x_k=\begin{bmatrix}x&y&z&v_x&v_y&v_z\end{bmatrix}^{\mathrm{T}},
+\mathbf x_k^{\mathrm{T}}=\Bigl[\,x\quad y\quad z\quad v_x\quad v_y\quad v_z\,\Bigr],
 \qquad
 \mathbf z_k=\mathbf H\mathbf x_k+\mathbf v_k,
 \label{eq:ch2_state}
 \end{equation}
-\textcolor{black}{其中，$k$ 为帧序号，$x,y,z$ 为三个方向的位置，$v_x,v_y,v_z$ 为对应速度，上标 $\mathrm{T}$ 表示将这些分量排列为列向量；$\mathbf z_k$ 为根据检测框中心和估计距离构造的三维位置量测，$\mathbf H$ 用于从状态中提取位置部分，$\mathbf v_k$ 表示量测误差。模型假设目标在短时间内近似匀速，本文按每秒 $30$ 帧的时间基准，用上一帧位置、速度和帧间隔预测当前位置。}
+\textcolor{black}{其中，$k$ 为帧序号，$x,y,z$ 为三个方向的位置，$v_x,v_y,v_z$ 为对应速度，六个分量横向排列为行向量，即列向量 $\mathbf x_k$ 的转置；$\mathbf z_k$ 为根据检测框中心和估计距离构造的三维位置量测，$\mathbf H$ 用于从状态中提取位置部分，$\mathbf v_k$ 表示量测误差。模型假设目标在短时间内近似匀速，本文按每秒 $30$ 帧的时间基准，用上一帧位置、速度和帧间隔预测当前位置。}
 
 \textcolor{black}{每帧处理分为预测和更新两步，其核心关系可简写为}
 \begin{equation}
