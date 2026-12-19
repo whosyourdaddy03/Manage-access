@@ -1,15 +1,15 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'main.blg'
-[85] biber-MSWIN64:342> INFO - === 
-[123] Biber.pm:421> INFO - Reading 'main.bcf'
-[245] Biber.pm:1002> INFO - Found 69 citekeys in bib section 0
-[255] Biber.pm:4487> INFO - Processing section 0
-[264] Biber.pm:4678> INFO - Looking for bibtex file 'myrefs.bib' for section 0
-[343] bibtex.pm:1713> INFO - LaTeX decoding ...
-[404] bibtex.pm:1519> INFO - Found BibTeX data source 'myrefs.bib'
-[1150] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1150] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1150] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
-[1150] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[1190] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
-[1284] bbl.pm:779> INFO - Output to main.bbl
+[98] biber-MSWIN64:342> INFO - === 
+[141] Biber.pm:421> INFO - Reading 'main.bcf'
+[279] Biber.pm:1002> INFO - Found 69 citekeys in bib section 0
+[290] Biber.pm:4487> INFO - Processing section 0
+[300] Biber.pm:4678> INFO - Looking for bibtex file 'myrefs.bib' for section 0
+[387] bibtex.pm:1713> INFO - LaTeX decoding ...
+[461] bibtex.pm:1519> INFO - Found BibTeX data source 'myrefs.bib'
+[1294] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1294] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1294] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
+[1294] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[1335] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[1430] bbl.pm:779> INFO - Output to main.bbl
