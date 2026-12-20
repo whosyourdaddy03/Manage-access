@@ -80,8 +80,22 @@
 \SubmissionDate{2026年12月20日}
 \EnglishSubmissionDate{Dec, 2026}
 
+% 定义空白页专用 pagestyle：清除 fancyhdr 所有页眉页脚和横线
+\fancypagestyle{blank}{%
+  \fancyhead{}
+  \fancyfoot{}
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+}
+
 \begin{document}
 \raggedbottom
+
+% 重定义 \cleardoublepage，让双面印刷产生的空白页完全空白
+\makeatletter
+\gdef\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+  \hbox{}\thispagestyle{blank}\newpage\fi\fi}
+\makeatother
 
 \TitlePage
 \SecondPage
