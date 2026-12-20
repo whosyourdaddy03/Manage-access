@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  20 DEC 2026 13:01
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  20 DEC 2026 16:16
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2044,9 +2044,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [11]
-Package hyperref Info: bookmark level for unknown tableEng defaults to 0 on inp
-ut line 58.
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
@@ -2055,6 +2052,8 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [12]
+Package hyperref Info: bookmark level for unknown tableEng defaults to 0 on inp
+ut line 58.
 
 Package fontspec Info: 
 (fontspec)             Could not resolve font "FangSong/BI" (it probably
@@ -2876,10 +2875,10 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33364 strings out of 402987
- 722863 string characters out of 5448523
+ 33355 strings out of 402987
+ 722264 string characters out of 5448523
  1742549 words of memory out of 5000000
- 61546 multiletter control sequences out of 15000+600000
+ 61537 multiletter control sequences out of 15000+600000
  644106 words of font info for 173 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  107i,14n,125p,1199b,5152s stack positions out of 10000i,1000n,20000p,200000b,200000s
