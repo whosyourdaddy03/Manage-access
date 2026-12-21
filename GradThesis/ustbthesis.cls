@@ -391,7 +391,7 @@
 
 \ProvideDocumentCommand{\SecondPage}{}{
 \cleardoublepage
-\pagestyle{brief}
+\pagestyle{empty}
 %\TitleBanner %中文标题信息
 \phantom{}\vskip6pt
 \noindent \begin{center}
