@@ -19,13 +19,13 @@
 \contentsline {subsection}{\numberline {2.2.2}按时间顺序划分数据并设置隔离帧}{12}{subsection.2.2.2}%
 \contentsline {subsection}{\numberline {2.2.3}数据增强与小目标尺度统计}{12}{subsection.2.2.3}%
 \contentsline {section}{\numberline {2.3}注意力机制与特征增强}{14}{section.2.3}%
-\contentsline {section}{\numberline {2.4}无人机方位解算}{15}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}针孔相机模型与坐标系}{15}{subsection.2.4.1}%
+\contentsline {section}{\numberline {2.4}无人机方位解算}{14}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}针孔相机模型与坐标系}{14}{subsection.2.4.1}%
 \contentsline {subsection}{\numberline {2.4.2}基于目标等效尺寸的距离估计}{15}{subsection.2.4.2}%
 \contentsline {subsection}{\numberline {2.4.3}方位角与俯仰角解算}{16}{subsection.2.4.3}%
 \contentsline {section}{\numberline {2.5}卡尔曼滤波与噪声估计}{17}{section.2.5}%
 \contentsline {subsection}{\numberline {2.5.1}状态预测与量测更新}{17}{subsection.2.5.1}%
-\contentsline {subsection}{\numberline {2.5.2}过程噪声与量测噪声}{18}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.2}过程噪声与量测噪声}{17}{subsection.2.5.2}%
 \contentsline {chapter}{\numberline {\bfseries 3\hspace {.3em}}系统需求与技术实现}{19}{chapter.3}%
 \contentsline {section}{\numberline {3.1}需求分析}{19}{section.3.1}%
 \contentsline {section}{\numberline {3.2}无人机飞行仿真环境构建}{20}{section.3.2}%

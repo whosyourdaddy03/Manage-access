@@ -10,7 +10,7 @@
 \ProvideDocumentCommand{\chuhao}{}{\fontsize{42pt}{80pt}\selectfont}
 %\RequirePackage[margin=1in]{geometry}
 %\RequirePackage[left=2.5cm,right=2.5cm, top=3cm,bottom=2.5cm,includeheadfoot]{geometry}
-\RequirePackage[left=3cm,right=3cm, top=3cm,bottom=2cm,bindingoffset=1cm,]{geometry}
+\RequirePackage[left=3cm,right=3cm, top=3cm,bottom=2cm,bindingoffset=1cm,footskip=0.7cm,]{geometry}
 \RequirePackage{graphicx}
 \RequirePackage[multidot,filenameencoding=utf8,space]{grffile}
 %\RequirePackage[most,minted]{tcolorbox}
