@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  21 DEC 2026 22:47
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  22 DEC 2026 13:08
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2603,11 +2603,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [70]
-Underfull \hbox (badness 5077) in paragraph at lines 125--125
-[]\TU/TimesNewRoman(0)/m/n/12.045 REDMON J, DIVVALA S, GIRSHICK R, et al. You O
-nly Look
- []
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
@@ -2620,15 +2615,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 125--125
-[]\TU/TimesNewRoman(0)/m/n/12.045 ZHANG H, LI F, LIU S, et al. DINO: DETR with
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 125--125
-[]\TU/TimesNewRoman(0)/m/n/12.045 OUYANG D, HE S, ZHANG G,
- []
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
@@ -2661,11 +2647,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-0.64723pt}.
 
 [75]
-Underfull \hbox (badness 5681) in paragraph at lines 125--125
-\TU/TimesNewRoman(0)/m/n/12.045 with Deep Convolutional Neural Networks[]C[]\TU
-/lmtt/m/n/12.045 //\TU/TimesNewRoman(0)/m/n/12.045 Advances in Neural
- []
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 12.64723pt, for example:
@@ -2780,7 +2761,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 
 ])
-Overfull \hbox (22.56966pt too wide) in paragraph at lines 3--134
+Overfull \hbox (22.56966pt too wide) in paragraph at lines 3--133
 [] 
  []
 
@@ -2818,6 +2799,6 @@ Here is how much of TeX's memory you used:
  61548 multiletter control sequences out of 15000+600000
  644106 words of font info for 173 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 107i,14n,125p,1199b,5152s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,14n,125p,1199b,5150s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on main.pdf (101 pages).
