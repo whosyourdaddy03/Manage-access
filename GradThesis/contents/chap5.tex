@@ -79,7 +79,14 @@
 
 因此，补充样本不能只针对单一姿态或随机选取画面，而应该覆盖不同距离下的目标大小。在表~\ref{tab:ch5_sampling}中给出了距离分层与采样目的之间的对应关系：在近距离区间范围内重点补充较大的目标，中间过渡区间主要用于连接容易失效和相对可用的画面，原相对有效区间保留一定的样本来维持现有能力，远距离区间则持续补充小目标样本。
 
-\begin{table}[htbp]
+\subsection{按距离补充仿真样本并自动标注}
+\label{subsec:ch5_autolabel}
+
+仿真环境能够同时提供图像和目标的真实位置，因此可以同时采集画面并且自动生成训练标注。按表~\ref{tab:ch5_sampling}的距离区间采集样本时，可在保存图像的同时计算目标距离，再根据相机参数、目标距离和等效尺寸估算目标框位置。将目标框裁剪至图像边界并转换格式后，把标注与对应图像一起用于训练。
+
+自动标注减少了逐帧手工框选的工作量，使补充不同距离的目标样本更容易实施。不过，这种方法依赖目标近似位于画面中心、目标位置与图像同步以及等效尺寸能够近似表示目标大小等条件，生成的目标框不一定与人工精确框选完全一致。因此，它主要用于低成本补充仿真画面和不同大小的目标，而不是替代精细的人工标注。
+
+\begin{table}[!htb]
 \centering
 \bicaption{仿真失效分析与距离分层采样设计}{Simulation failure analysis and distance-stratified sampling design}
 \label{tab:ch5_sampling}
@@ -97,13 +104,6 @@
 \bottomrule
 \end{tabularx}
 \end{table}
-
-\subsection{按距离补充仿真样本并自动标注}
-\label{subsec:ch5_autolabel}
-
-仿真环境能够同时提供图像和目标的真实位置，因此可以同时采集画面并且自动生成训练标注。按表~\ref{tab:ch5_sampling}的距离区间采集样本时，可在保存图像的同时计算目标距离，再根据相机参数、目标距离和等效尺寸估算目标框位置。将目标框裁剪至图像边界并转换格式后，把标注与对应图像一起用于训练。
-
-自动标注减少了逐帧手工框选的工作量，使补充不同距离的目标样本更容易实施。不过，这种方法依赖目标近似位于画面中心、目标位置与图像同步以及等效尺寸能够近似表示目标大小等条件，生成的目标框不一定与人工精确框选完全一致。因此，它主要用于低成本补充仿真画面和不同大小的目标，而不是替代精细的人工标注。
 
 为了减少重复的相邻画面，在同一距离区间内的相邻保存样本至少间隔5个处理帧，并且在达到各区间配额后停止采集，最终形成了450帧的样本。数据划分前将随机种子设置为42，将固定样本打乱顺序，再按照80\%:20\%将450帧样本划分为360帧训练样本和90帧验证样本，这种划分方式属于帧级随机划分，不是按不同飞行段进行独立划分，所以在训练集和验证集中仍然可能存在相似画面。因此，这些验证样本主要用于观察训练过程，模型是否真正改善连续检测还需由另一段仿真录像检验。
 
@@ -135,7 +135,7 @@
 
 训练与验证划分严格按实际转换逻辑执行：010 序列全部进入训练集；020 序列按文件名时间顺序，前 85\% 进入训练集，中间舍弃 100 帧作为间隔，后段进入验证集。间隔能够降低边界两侧的时序相关性，但训练与验证仍来自同一 020 序列的前后部分，因此不能称为“序列独立验证”。这一口径比随机逐帧划分更保守，却仍可能保留背景、设备与飞行场景相关性，所得指标应理解为当前时间后移划分下，\textcolor{black}{模型对未参与训练的后段画面的适应结果}。
 
-四组正式对比均训练30轮并采用$640\times640$输入，关闭自动混合精度，即不混用不同数值精度进行训练，\textcolor{black}{对应配置为AMP=false}。受高分辨率分支显存开销影响，基线与\textcolor{black}{仅注意力模型}每批处理16帧，\textcolor{black}{仅高分辨率层模型与组合改进模型}每批处理8帧。表~\ref{tab:ch5_train_config} 仅列出实际执行且影响结果复现的主要设置；批量差异是为适配显存而作出的工程安排，解释细小指标差异时应保留这一条件，而不将其描述为完全无关的变量。
+四组正式对比均训练30轮并采用$640\times640$输入，关闭自动混合精度。受高分辨率分支显存开销影响，基线与\textcolor{black}{仅注意力模型}每批处理16帧，\textcolor{black}{仅高分辨率层模型与组合改进模型}每批处理8帧。表~\ref{tab:ch5_train_config} 仅列出实际执行且影响结果复现的主要设置；批量差异是为适配显存而作出的工程安排，解释细小指标差异时应保留这一条件，而不将其描述为完全无关的变量。
 
 \begin{table}[htbp]
 \centering
@@ -150,7 +150,7 @@
 训练轮次 & 30轮 \\
 输入尺寸 & $640\times640$ \\
 批量大小 & 基线与\textcolor{black}{仅注意力}为 16；\textcolor{black}{仅高分辨率层与组合改进模型}为 8 \\
-自动混合精度 & \textcolor{black}{关闭，对应配置为AMP=false} \\
+自动混合精度 & 关闭 \\
 数据划分 & 010 全部训练；020 前 85\% 训练，间隔 100 帧，后段验证 \\
 类别与格式 & 单类别无人机；VOC规范的XML标注转归一化\textcolor{black}{目标检测文本} \\
 精度选取 & 采用训练记录中mAP50-95最优训练轮次的验证结果 \\
@@ -220,12 +220,14 @@ w_b&=2.62h_b,
 
 在进行微调时将保证整个网络结构不变，以公开数据集训练得到的组合模型最佳参数初始化，其目的是保留模型已学到的无人机特征，进一步适应仿真画面。但是由于补充样本仅有 450 帧，训练应该采用较低学习率和较少训练轮次，而不能够从随机参数重新开始训练，避免大幅度改变已有参数。在表~\ref{tab:ch5_finetune_config}中汇总了主要的训练设置，在训练过程中保留验证记录并定期保存模型，用于选择合适的模型参数。
 
-\begin{table}[htbp]
+数据增强需要在增加样本变化和保持标注可靠性之间取舍。多图拼合或叠加、旋转、错切、透视和上下翻转均关闭，因为这些操作会明显改变目标大小及中心注视关系，削弱按距离补充样本的作用。完全关闭所有增强又容易使模型记住少量样本的固定外观，因此保留水平翻转、少量平移和缩放以及颜色扰动，使模型仍能接触一定的位置、大小和光照变化，具体参数见表~\ref{tab:ch5_finetune_config}。
+
+\begin{table}[!htb]
 \centering
 \bicaption{仿真微调训练配置}{Simulation fine-tuning training configuration}
 \label{tab:ch5_finetune_config}
-\small
-\begin{tabularx}{\textwidth}{P{0.28\textwidth} Z}
+\zihao{5}
+\begin{tabularx}{\textwidth}{P{0.34\textwidth} Z}
 \toprule
 \textbf{参数} & \textbf{取值} \\
 \midrule
@@ -243,8 +245,6 @@ w_b&=2.62h_b,
 \bottomrule
 \end{tabularx}
 \end{table}
-
-数据增强需要在增加样本变化和保持标注可靠性之间取舍。多图拼合或叠加、旋转、错切、透视和上下翻转均关闭，因为这些操作会明显改变目标大小及中心注视关系，削弱按距离补充样本的作用。完全关闭所有增强又容易使模型记住少量样本的固定外观，因此保留水平翻转、少量平移和缩放以及颜色扰动，使模型仍能接触一定的位置、大小和光照变化，具体参数见表~\ref{tab:ch5_finetune_config}。
 
 仿真样本自动标注与适度微调流程见算法~\ref{alg:ch5-finetune}。采集阶段负责补充不同距离下的仿真样本，训练阶段保持\textcolor{black}{网络各层及其连接方式}不变，最终模型是否可用仍由另一段仿真录像检验。
 
@@ -286,30 +286,31 @@ w_b&=2.62h_b,
 
 检测结果还可绘制到原图并保存，用于检查目标框的位置、尺度和连续性。典型样本对比见图~\ref{fig:ch5_compare}。可视化主要服务于误差检查和现象展示，定量结论仍以统一脚本输出的指标为准。
 
-\begin{figure}[htbp]
-\centering
-\subfloat[样本一：基线模型]{\includegraphics[width=0.90\textwidth]{images/pictures/compare_01_baseline.png}}
-\par\vspace{6pt}
-\subfloat[样本一：协同模型]{\includegraphics[width=0.90\textwidth]{images/pictures/compare_01_combined.png}}
-\bicaption{基线与协同模型的典型检测样本对比（绿框为无人机检测结果）}{Comparison of representative detection samples between baseline and collaborative models (green boxes indicate UAV detections)}
-\label{fig:ch5_compare}
-\end{figure}
-
-\begin{figure}[htbp]
-\ContinuedFloat
-\centering
-\subfloat[样本二：基线模型]{\includegraphics[width=0.90\textwidth]{images/pictures/compare_02_baseline.png}}
-\par\vspace{6pt}
-\subfloat[样本二：协同模型]{\includegraphics[width=0.90\textwidth]{images/pictures/compare_02_combined.png}}
-\bicaption{基线与协同模型的典型检测样本对比（续；绿框为无人机检测结果）}{Comparison of representative detection samples between baseline and collaborative models (continued; green boxes indicate UAV detections)}
-\end{figure}
-
 \section{实验验证}
 \label{sec:ch5_experiments}
 
 本节分别检验前述两项处理：公开数据上的结构对比用于判断小目标检测是否改善，仿真录像上的微调前后对比用于判断连续检出是否改善。评价时同时保留精确率、处理速度和不同距离区间的结果，避免只用单一指标概括模型效果。
 
 图~\ref{fig:ch5_compare}中的两组样本反映了不同的检测改善。第一组中，子图（a）的基线模型未检出目标，子图（b）的组合模型以0.28的置信度给出检测框，高于本文0.25的在线判定门限，体现了组合结构对弱小目标漏检的改善。第二组中，子图（c）和子图（d）均已正确检出目标，置信度分别为0.32和0.40；该组差异在于组合模型增强了目标响应，而不是将漏检转变为检出。置信度提高并不直接代表定位精度同步提高，目标框的定位质量仍需结合IoU等指标评价。两组图片用于直观展示检出与否及置信响应的差异，整体性能仍以消融实验和仿真统计结果为准。
+
+\begin{figure}[p]
+\centering
+\subfloat[样本一：基线模型]{\includegraphics[width=0.92\textwidth]{images/pictures/compare_01_baseline.png}}
+\par\vspace{8pt}
+\subfloat[样本一：协同模型]{\includegraphics[width=0.92\textwidth]{images/pictures/compare_01_combined.png}}
+\bicaption{基线与协同模型的典型检测样本对比（绿框为无人机检测结果）}{Comparison of representative detection samples between baseline and collaborative models (green boxes indicate UAV detections)}
+\label{fig:ch5_compare}
+\end{figure}
+
+\begin{figure}[p]
+\ContinuedFloat
+\centering
+\subfloat[样本二：基线模型]{\includegraphics[width=0.92\textwidth]{images/pictures/compare_02_baseline.png}}
+\par\vspace{8pt}
+\subfloat[样本二：协同模型]{\includegraphics[width=0.92\textwidth]{images/pictures/compare_02_combined.png}}
+\bicaption{基线与协同模型的典型检测样本对比（续；绿框为无人机检测结果）}{Comparison of representative detection samples between baseline and collaborative models (continued; green boxes indicate UAV detections)}
+\end{figure}
+\FloatBarrier
 
 \subsection{实验设置与评价指标}
 \label{subsec:ch5_metrics}
@@ -337,8 +338,9 @@ v5和v7是本文两次仿真闭环实验记录的版本编号。v5对应微调�
 \centering
 \bicaption{检测模型消融实验结果（\textcolor{black}{公开数据集}验证集，输入尺寸为$640\times640$）}{Detection model ablation results (public dataset validation set, input size $640\times640$)}
 \label{tab:ch5_ablation}
-\scriptsize
-\begin{tabularx}{\textwidth}{P{0.17\textwidth} Q Q Q Q Q Q Q Q Q}
+\zihao{5}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l*{9}{c}@{}}
 \toprule
 \textbf{模型} & \textbf{参数/M} & \textbf{mAP50} & \textbf{mAP50-95} & \textbf{P} & \textbf{R} & \textbf{FPS} & \textbf{AP$_{s}$} & \textbf{AP$_{m}$} & \textbf{AP$_{l}$} \\
 \midrule
@@ -347,29 +349,22 @@ v5和v7是本文两次仿真闭环实验记录的版本编号。v5对应微调�
 \textcolor{black}{仅注意力} & 3.02 & 76.2 & 36.3 & 85.5 & 72.2 & 101.0 & 4.1 & 75.0 & 10.7 \\
 \textcolor{black}{组合改进模型} & 2.94 & \textbf{83.5} & 41.2 & 88.2 & \textbf{79.2} & 98.4 & \textbf{9.8} & \textbf{78.0} & 7.5 \\
 \bottomrule
-\end{tabularx}
+\end{tabular*}
 \end{table}
 
 单独加入\textcolor{black}{高分辨率检测层}后，mAP50 从 81.3\% 提高到 82.3\%，召回率 从 75.9\% 提高到 77.6\%，AP$_{\mathrm{small}}$ 从 6.1\% 提高到 8.3\%，相对增幅约 36.1\%。这与高分辨率层保留小目标响应的设计目标一致。与此同时，精确率下降2.3个百分点，mAP50-95下降0.5个百分点，每秒处理帧数从123.0降至90.3，说明更多候选和更高计算量确实带来代价。\textcolor{black}{高分辨率检测层}并非改善所有指标，而是使性能重心转向小目标召回。
 
-\textcolor{black}{组合改进模型}的 mAP50 达到 83.5\%，召回率 达到 79.2\%，AP$_{\mathrm{small}}$ 达到 9.8\%，AP$_{\mathrm{medium}}$ 达到 78.0\%。相对与基线模型 mAP50 和 召回率 分别提高 2.2 与 3.3 个百分点，AP$_{\mathrm{small}}$ 提高 3.7 个百分点，相对增幅约 60.7\%。最终模型每秒可处理98.4帧，虽低于基线，但对每秒30帧的视频仍有约3.28倍的名义处理余量；该比值不等同于完整系统实际帧率，因为视频解码、界面和通信还占用时间。
+\textcolor{black}{组合改进模型}的 mAP50 达到 83.5\%，召回率 达到 79.2\%，AP$_{\mathrm{small}}$ 达到 9.8\%，AP$_{\mathrm{medium}}$ 达到 78.0\%。与基线模型相比，mAP50 和召回率分别提高 2.2 与 3.3 个百分点，AP$_{\mathrm{small}}$ 提高 3.7 个百分点，相对增幅约 60.7\%。最终模型每秒可处理98.4帧，虽低于基线，但对每秒30帧的视频仍有约3.28倍的名义处理余量；该比值不等同于完整系统实际帧率，因为视频解码、界面和通信还占用时间。
 
 另一方面，组合模型的 mAP50-95 为 41.2\%，略低于基线的 41.8\%，精确率 也低 3.0 个百分点。AP$_{\mathrm{large}}$ 从基线 12.8\% 降至 7.5\%。这些结果说明，模型收益集中于小目标和召回，而不是全面提升边界定位及大尺度目标表现。对本任务而言，适量误检可再由门限和时序状态处理，漏检则更容易直接中断航迹，因此选择组合模型具有任务依据；若应用更重视高 IoU 定位或大目标精度，则不能据此表认定它仍是最佳选择。
 
 精确率—召回率曲线和归一化混淆矩阵分别见图~\ref{fig:ch5_pr}与图~\ref{fig:ch5_cm}，两图均对应组合改进模型。曲线用于观察不同置信度下精确率与召回率的整体权衡，混淆矩阵用于检查目标和背景之间的误判方向。它们与汇总表共同构成判断依据，而不是用单个高分样本代替统计结果。
 
-\begin{figure}[htbp]
+\begin{figure}[!htb]
 \centering
-\includegraphics[width=0.72\textwidth]{images/pictures/pr_curve_p2ema.png}
+\includegraphics[width=0.64\textwidth]{images/pictures/pr_curve_p2ema.png}
 \bicaption{\textcolor{black}{组合改进模型在公开数据集验证集上的}精确率—召回率曲线}{Precision-recall curves of the combined improved model on the public dataset validation set}
 \label{fig:ch5_pr}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.68\textwidth]{images/pictures/confusion_matrix_p2ema.png}
-\bicaption{\textcolor{black}{组合改进模型在公开数据集验证集上的归一化混淆矩阵}}{Normalized confusion matrix of the combined improved model on the public dataset validation set}
-\label{fig:ch5_cm}
 \end{figure}
 
 由图~\ref{fig:ch5_pr}可见，组合改进模型的曲线在召回率约0.8以前仍保持较高精确率；当召回率继续提高时，精确率下降明显加快，接近0.9时已进入低精确率区域。曲线对应的mAP@0.5为0.835，与表~\ref{tab:ch5_ablation}中的83.5\%一致。这表明组合模型能够在较大范围内兼顾精确率与召回率，但继续降低置信度以追求更高召回会引入更多误检。由于该图未叠加其余三组曲线，各组的权衡差异需以汇总表为准：单独加入高分辨率检测层后，mAP50和召回率均有所提高；组合模型进一步取得四组最高的mAP50、召回率和小目标AP，说明组合策略对本文关注的小目标检测能力和连续检出能力的改善最为明显。
@@ -377,6 +372,13 @@ v5和v7是本文两次仿真闭环实验记录的版本编号。v5对应微调�
 需要特别讨论的是，注意力模块单独使用时性能下降明显：mAP50为76.2\%，比基线低5.1个百分点；mAP50-95降至36.3\%，召回率降至72.2\%，AP$_{\mathrm{small}}$仅为4.1\%。因此，本章不能笼统声称注意力模块必然增强检测。一种合理的解释是，在当前的数据分割、30轮训练和插入模式下，重加权可能会改变原始的有效特征响应，使弱小目标与背景之间的竞争关系发生负面变化，但独立实验尚未验证这一解释；训练轮数、批处理和随机优化过程也可能影响单组结果。这些只是可能的原因，不被视为已被证明的机制。数据可以直接支持的结论是，注意力模块在当前配置下单独使用时未带来性能提升，并且当与高分辨率检测层相结合时，它可以实现更好的小目标和召回指标，这些指标依赖于配置。
 
 图~\ref{fig:ch5_cm}按真实类别对各列进行归一化。真实无人机中，0.84被预测为无人机，0.16被预测为背景，分别对应该矩阵工作点下的正确检出和漏检；真实背景列中的1.00表示矩阵记录的背景误检均被归为无人机，并不表示全部背景均被误报。由于单类别检测矩阵不统计未产生检测框的真阴性背景，且图中没有四组原始计数，因此不能由该图计算各组误判数量的变化。结合汇总表只能判断变化方向：高分辨率检测层及组合模型提高了召回率，对应漏检减少；其精确率较基线下降，说明检出结果中的误检占比有所增加。矩阵中的0.84与表中79.2\%的召回率数值不同，本文分别按图示归一化结果和汇总指标解读，不作直接替换。
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.60\textwidth]{images/pictures/confusion_matrix_p2ema.png}
+\bicaption{\textcolor{black}{组合改进模型在公开数据集验证集上的归一化混淆矩阵}}{Normalized confusion matrix of the combined improved model on the public dataset validation set}
+\label{fig:ch5_cm}
+\end{figure}
 
 消融实验的核心假设是保留充分的高分辨率空间信息，通过这些空间信息可以改善小目标的响应；重加权是否有效主要取决于具体配置。实验结果目前支持前者，在单独添加高分辨率检测层时，小目标AP和召回率得到了明显的提高，并且组合模型的增幅达到了最大，整体检测性能的实际贡献得到了验证。对于后者，仅注意力组的指标下降说明该模块在当前配置下单独使用未带来提升；组合配置有效也不能反向证明其独立贡献，也不能够说明两个模块必须合作。组合模型的好处主要体现在小目标检测和召回能力的提高，伴随着精度、处理速度、高IoU定位和大目标指标的部分下降，这与本文中优先减少漏检和保持连续跟踪的任务目标是一致的。
 
@@ -418,26 +420,31 @@ v7 的 100\% 指 2818 帧全轨迹，而不是只截取 3至10\,m 中表现较�
 
 图~\ref{fig:ch5_deadzone}展示了微调前后的检测死区现象：微调前，部分距离区间内目标存在但模型未形成有效检测框；微调后，模型能够持续输出检测结果，结合自动标注策略，主要改善可解释为补充了目标域不同外观和尺度的样本，使模型在低响应区域也能获得超过门限的特征表示，这一结论和实验现象保持一致，但是对渲染风格、尺度和轨迹差异各自的贡献无法进行区分。
 
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.90\textwidth]{images/pictures/deadzone_before_after.pdf}
-\bicaption{仿真微调前后检测死区现象对比}{Comparison of the detection dead-zone phenomenon before and after fine-tuning}
-\label{fig:ch5_deadzone}
-\end{figure}
-
 \subsection{不同距离区间的检测结果}
 \label{subsec:ch5_distance}
 
 为定位原有效窗口及检查微调后的分段覆盖，将 v5 与 v7 按真值距离划分为 1\,m 间隔，结果见表~\ref{tab:ch5_distance}。各段检出率的分母为该版本录像落在相应距离区间的全部帧。v5 与 v7 不是同帧配对录制，同一距离区间的样本数也不一致，故 v7 的 100\% 不能用于反推 v5 中相同图像能否被恢复，更不能据此计算\textcolor{black}{配对结果，即利用相同画面上的逐帧差异判断提升是否超出随机波动}。
 
-\begin{table}[htbp]
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.82\textwidth]{images/pictures/deadzone_before_after.pdf}
+\bicaption{仿真微调前后检测死区现象对比}{Comparison of the detection dead-zone phenomenon before and after fine-tuning}
+\label{fig:ch5_deadzone}
+\end{figure}
+
+v5 的分段结果修正了“7--9\,m 已经可靠”的直觉：该区间检出率仅为 28.9\% 和 21.6\%，只是高于其他区间，所以应称为相对有效工作窗口，而非稳定工作窗口。3--5\,m的零检出与近距大尺度分布外诊断一致，5--7\,m 的低比例体现过渡区弱响应，9--10\,m 的零检出则与远距有效信息不足相符。v7 在 3--10\,m 每个实际有样本的区间均达到 100\%，与整段 2818 帧全检出相互印证，说明改善并非只来自样本最多的单一区间。
+
+\begin{table}[!htb]
 \centering
 \bicaption{微调前后逐距离样本数与检出率}{Sample counts and detection rates by distance bin before and after fine-tuning}
 \label{tab:ch5_distance}
-\small
-\begin{tabularx}{\textwidth}{P{0.13\textwidth} P{0.10\textwidth} P{0.10\textwidth} P{0.10\textwidth} P{0.10\textwidth} Z}
+\zihao{5}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabularx}{\textwidth}{@{}P{0.13\textwidth} P{0.095\textwidth} P{0.095\textwidth} P{0.095\textwidth} P{0.095\textwidth} Z@{}}
 \toprule
-\textbf{距离区间} & \textbf{v5 样本数} & \textbf{v5 检出率} & \textbf{v7 样本数} & \textbf{v7 检出率} & \textbf{现象说明} \\
+\multirow{2}{*}{\textbf{距离区间}} & \multicolumn{2}{c}{\textbf{微调前 v5}} & \multicolumn{2}{c}{\textbf{微调后 v7}} & \multirow{2}{*}{\textbf{现象说明}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & \textbf{样本数} & \textbf{检出率} & \textbf{样本数} & \textbf{检出率} & \\
 \midrule
 3--4\,m & 289 & 0\% & 367 & 100\% & 近距大尺度盲区得到覆盖 \\
 4--5\,m & 224 & 0\% & 267 & 100\% & 近距大尺度盲区得到覆盖 \\
@@ -450,8 +457,6 @@ v7 的 100\% 指 2818 帧全轨迹，而不是只截取 3至10\,m 中表现较�
 \bottomrule
 \end{tabularx}
 \end{table}
-
-v5 的分段结果修正了“7--9\,m 已经可靠”的直觉：该区间检出率仅为 28.9\% 和 21.6\%，只是高于其他区间，所以应称为相对有效工作窗口，而非稳定工作窗口。3--5\,m的零检出与近距大尺度分布外诊断一致，5--7\,m 的低比例体现过渡区弱响应，9--10\,m 的零检出则与远距有效信息不足相符。v7 在 3--10\,m 每个实际有样本的区间均达到 100\%，与整段 2818 帧全检出相互印证，说明改善并非只来自样本最多的单一区间。
 
 该表也存在明确限制。首先，距离是分层变量，但两次轨迹中的姿态、速度和背景并未逐帧控制；其次，各区间样本量差异较大，尤其是 v5 的 9--10\,m 只有 90 帧；最后，10--12\,m 缺少 v7 独立仿真样本。因此，结果可以支持“微调消除了当前实测轨迹中的检测死区”，不能支持“模型在所有 3--12\,m 场景均必然全帧检出”，也不能据此给出每个距离段独立训练贡献的定量分解。
 
@@ -468,13 +473,13 @@ v5 的分段结果修正了“7--9\,m 已经可靠”的直觉：该区间检出
 
 在使用 450 帧自动标注样本进行 20 轮低学习率的微调之后， v7 的2818 帧全轨迹均能够以 0.25 的阈值检出。其中，在3至10\,m 的各分段检测率均为 100\%，这一结果表明，当补充样本的目标明确且标注一致时，少量样本也能\textcolor{black}{明显改善模型对仿真画面的适应效果}。自动标注通过使用模拟真值来降低人工成本，但是因其中心过于近似、固定横纵比和等效尺寸的假设可能会导致系统产生偏差；之前使用 360/90 的随机划分不能提供独立的飞行航线验证。因此，真正支持部署改进的证据主要来自于另一个v7的模拟视频，而不是微调集的内部精度。
 
-同时，v5 与 v7 的非配对性质限制了因果解释强度。两段录像在帧数、距离分布样本以及可能出现的运动状态上并不是完全相同的，90.0 个百分点的全帧检出率差异是实际观测结果，但不是严格受控的重复轨迹试验。若后续需要量化域微调的\textcolor{black}{统计显著性，}，应该使用微调前后模型来处理同一组录制帧，或者在随机相同种子和轨迹下重复进行仿真实验，并报告用于反映统计不确定性的置信区间。当飞行距离处于10至12\,m，应该补充独立飞行录像后再对远距离边界进行判断，不能通过训练采样覆盖直接外推。
+同时，v5 与 v7 的非配对性质限制了因果解释强度。两段录像在帧数、距离分布样本以及可能出现的运动状态上并不是完全相同的，90.0 个百分点的全帧检出率差异是实际观测结果，但不是严格受控的重复轨迹试验。若后续需要量化域微调的统计显著性，应该使用微调前后模型来处理同一组录制帧，或者在随机相同种子和轨迹下重复进行仿真实验，并报告用于反映统计不确定性的置信区间。当飞行距离处于10至12\,m，应该补充独立飞行录像后再对远距离边界进行判断，不能通过训练采样覆盖直接外推。
 
-从系统衔接看，最终等效尺寸标定为 0.270\,m，与采集标签时使用的 0.230\,m 属于不同阶段参数，应分别管理。检测帧连续性的提高为后续测距和滤波提供了更充分的测量，但检测率本身的提高并不等同于定位误差在相同比例下的下降。实际部署仍然需要联合考虑目标规模、相机视野、置信阈值、活动空域先验和跟踪状态，以避免在模型适用范围之外，仅通过降低阈值来追求表面上的高检出率。
+生成仿真标注时采用的等效尺寸为0.230\,m，部署时的标定值为0.270\,m。连续检出为测距和滤波提供了更多观测，定位误差的变化仍需单独评估。实际部署时，应结合目标大小、相机视场、活动空域和跟踪状态设置置信度阈值，同时考察漏检与误检。
 
 从指标的内部关系来看，准确率和召回率的变化也会影响后续的阈值设计。基线模型具有较高的精确率，但召回率较低。简单提高置信度阈值虽然可以进一步减少误检，却会牺牲本已不足的目标响应；组合模型提高了召回率，并为阈值调整留下了更多的空间，但其准确性略低。在线系统仍然需要使用连续帧确认、活动空域约束和航迹保持抑制误检和错误锁定。因此，离线模型选择不能与在线状态机分离：前者提供候选质量，而后者决定候选如何转化为稳定的目标状态。在模拟中，0.25阈值用于在微调后实现全帧检测，这并不意味着较低的阈值必须更好，因为该实验没有同时报告各种阈值下的假检测增量。
 
-AP 分尺寸结果还需结合样本构成理解。小目标在原始标注中只占 11.2\%，其 AP 容易受到少量定位偏差和置信度排序变化影响；中目标数量较多，AP$_{\mathrm{medium}}$ 的整体水平明显高于小目标。大目标 AP 的下降则表明在单一网络中，强化颗粒度分支并未自动保持所有尺度的表现。若后续继续增加浅层计算，则应该同时检查不同面积组的样本数量和定位误差，避免把某一组的收益误认为是整体检测能力的等比例增强。此外，面积分组主要依据原始像素尺寸，而通过网络接受的是缩放后的输入，这两者之间的联系还会受到原图分辨率和缩放比例的影响，不能直接用分组名称替代实际的像素占用分析。
+各尺度的平均精度与样本构成有关。小目标占原始标注框的11.2\%，其平均精度容易受定位偏差和置信度排序影响。表~\ref{tab:ch5_ablation}中，四组模型对中目标的平均精度均高于小目标。与基线相比，组合模型的小目标平均精度从6.1\%升至9.8\%，大目标平均精度从12.8\%降至7.5\%。这两项指标的交并比阈值均为0.5。解释不同尺度上的表现时，还需区分原图标注框的面积与网络输入中目标所占的像素数，后者取决于原图分辨率和缩放比例。
 
 针对实验的复现性，本章已经明确了数据转换规则、训练轮数、输入尺寸、批量、自动混合精度开关、测速条件和微调脚本参数，并且，这些条件也构成了结果的适用范围。值得注意的是：\textcolor{black}{高分辨率检测层}相关模型与另外两组采用了不同的批量，020训练段和验证段又来自于相同的序列，因此小幅指标通常不适合被过度解释。后续实验应该更严格地统一批量，或者\textcolor{black}{先读取小批次，再累积梯度并统一更新参数，使其效果更接近大批量训练，}实验还应重复多个随机种子，并增加真正的跨序列、跨场景的外部测试。对于仿真部分，可以将同一段预先录制好的视频分别输入微调前后的模型，排除飞行轨迹带来的差异，再补充不同速度、姿态和光照组合，以此来区分\textcolor{black}{模型是真正适应不同目标尺度，还是只记住了特定场景画面}。
 

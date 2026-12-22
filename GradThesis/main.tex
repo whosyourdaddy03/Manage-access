@@ -8,9 +8,10 @@
     sortcites=true,
     autocite=inline,
     autopunct=true,
-    hyperref=true,
-    natbib]{biblatex}
+    hyperref=true]{biblatex}
 \addbibresource{myrefs.bib}
+% 长英文题名允许行尾留白，并禁止单条文献跨页拆出孤行。
+\AtBeginBibliography{\raggedright\interlinepenalty=10000\relax}
 
 \usepackage{tabularx}
 \usepackage{amsmath}
@@ -23,10 +24,6 @@
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcolumntype{Q}{>{\centering\arraybackslash}X}
 \newcolumntype{Z}{>{\raggedright\arraybackslash}X}
-\AtBeginEnvironment{table}{%
-  \renewcommand{\arraystretch}{1.2}%
-  \setlength{\tabcolsep}{6pt}%
-}
 
 % 盲审匿名只改这一处：\anontrue 为匿名稿，\anonfalse 为正式稿。
 \newif\ifanon
@@ -43,7 +40,7 @@
   \SupervisorTitle{}
   \hypersetup{pdfauthor={}}
 \else
-  \Author{梁 辰}
+  \Author{梁辰}
   \EnglishAuthor{Chen Liang}
   \StudentCode{M202440106}
   \Supervisor{段世红}
@@ -80,22 +77,8 @@
 \SubmissionDate{2026年12月22日}
 \EnglishSubmissionDate{Dec, 2026}
 
-% 定义空白页专用 pagestyle：清除 fancyhdr 所有页眉页脚和横线
-\fancypagestyle{blank}{%
-  \fancyhead{}
-  \fancyfoot{}
-  \renewcommand{\headrulewidth}{0pt}%
-  \renewcommand{\footrulewidth}{0pt}%
-}
-
 \begin{document}
 \raggedbottom
-
-% 重定义 \cleardoublepage，让双面印刷产生的空白页完全空白
-\makeatletter
-\gdef\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
-  \hbox{}\thispagestyle{blank}\newpage\fi\fi}
-\makeatother
 
 \TitlePage
 \SecondPage
@@ -116,12 +99,13 @@
 \include{contents/chap5}
 \include{contents/chap6}
 
-% 参考文献区域内禁止西文断词（局部生效，不影响正文）
+% 参考文献区域内禁止西文断词与单条文献跨页孤行（局部生效，不影响正文）
 {%
   \pretolerance=10000\relax
   \tolerance=10000\relax
   \hyphenpenalty=10000\relax
   \emergencystretch=3em\relax
+  \interlinepenalty=10000\relax
   \printbibliography[heading=bibintoc]
 }
 \label{LastBodyPage}

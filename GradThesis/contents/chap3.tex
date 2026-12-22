@@ -68,8 +68,8 @@
 \centering
 \bicaption{距离威胁分级及界面表现}{Distance threat levels and interface indicators}
 \label{tab:ch3_threat}
-\footnotesize
-\begin{tabularx}{\textwidth}{P{0.28\textwidth} P{0.13\textwidth} P{0.10\textwidth} P{0.30\textwidth}}
+\zihao{5}
+\begin{tabularx}{\textwidth}{P{0.28\textwidth} P{0.13\textwidth} P{0.10\textwidth} Q}
 \toprule
 \textbf{条件} & \textbf{等级} & \textbf{颜色} & \textbf{界面含义} \\
 \midrule
@@ -133,14 +133,15 @@ $z\geq8$\,m & 安全 & 绿色 & 目标位于当前远界之外 \\
 \centering
 \bicaption{性能测试结果}{Performance test results}
 \label{tab:ch3_perf_test}
-\footnotesize
-\begin{tabularx}{\textwidth}{P{0.22\textwidth} P{0.18\textwidth} P{0.14\textwidth} P{0.28\textwidth}}
+\zihao{5}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}P{0.145\textwidth} P{0.275\textwidth} P{0.14\textwidth} Q@{}}
 \toprule
 \textbf{测试指标} & \textbf{条件} & \textbf{结果} & \textbf{说明} \\
 \midrule
 处理帧率 & GPU 检测（仿真帧流） & 31--33\,fps & 接近仿真30\,fps的上限，无积压 \\
  & CPU 检测（同一模型） & 5.1--5.5\,fps & GPU 不可用时的降级运行，速度受限 \\
- & GPU 检测（视频回放） & 35--38\,fps & 本地解码开销较低，处理速度更快 \\
+ & GPU 检测（视频回放） & 35--38\,fps & 本地解码开销较低，处理速度\mbox{更快} \\
 各阶段耗时 & 模型推理单帧 & 8--12\,ms & GPU 上 YOLOv8n-p2-ema 的前向时间 \\
  & 跟踪与定位计算 & 0.5--1.2\,ms & 包含候选筛选、卡尔曼滤波和几何解算 \\
  & 界面刷新（含地图） & 2--4\,ms & Qt 渲染叠加框和航迹的耗时 \\
@@ -161,8 +162,9 @@ GPU 显存 & 满载运行 & 1.8--2.2\,GB & 含模型参数和中间特征图 \\
 \centering
 \bicaption{异常处理测试项及结果}{Exception handling test items and results}
 \label{tab:ch3_excep_test}
-\footnotesize
-\begin{tabularx}{\textwidth}{P{0.22\textwidth} P{0.16\textwidth} P{0.22\textwidth} P{0.28\textwidth}}
+\zihao{5}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabularx}{\textwidth}{@{}P{0.245\textwidth} P{0.165\textwidth} P{0.218\textwidth} Q@{}}
 \toprule
 \textbf{异常场景} & \textbf{触发方式} & \textbf{预期行为} & \textbf{实际结果} \\
 \midrule
@@ -173,7 +175,7 @@ GPU 显存 & 满载运行 & 1.8--2.2\,GB & 含模型参数和中间特征图 \\
 目标长时间不出现 & 仿真场景中关闭目标 & 保持搜索，不产生假定位 & 正常；状态灯保持灰色搜索 \\
 参数配置损坏 & 修改 JSON 配置文件为无效 & 使用默认值启动 & 正常；日志提示配置损坏，使用内置默认值 \\
 配置文件缺失 & 删除配置文件 & 使用默认值启动 & 正常；启动时自动创建默认配置 \\
-模型文件缺失 & 将 best.pt 替换为不存在的路径 & 启动时提示并退出 & 正常；启动日志报告文件未找到 \\
+模型文件缺失 & 将 best.pt 替换为不存在的\mbox{路径} & 启动时提示并退出 & 正常；启动日志报告文件未找到 \\
 检测模型加载失败 & 路径存在但文件损坏 & 启动时提示并退出 & 正常；报告权重文件损坏 \\
 处理过程中显存不足 & GPU 显存持续占用其他程序 & 模型加载失败，提示降级 & 正常；CPU 模式可手动启用 \\
 \bottomrule
