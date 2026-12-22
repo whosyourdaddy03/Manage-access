@@ -466,7 +466,7 @@ University of Science and Technology Beijing
 }
 
 \ProvideDocumentCommand{\ThirdPageAuthorInfo}{}{
-\centerline{\zihao{4}{\bfseries 作者：}\wideunderline[12em]{\ustb@Author}}
+\centerline{\zihao{4}{\bfseries 研究生：}\wideunderline[12em]{\ustb@Author}}
 }
 
 \ProvideDocumentCommand{\ThirdPageGroupInfo}{}{
@@ -503,10 +503,10 @@ University of Science and Technology Beijing
 \vfill\vspace{-0.6cm}\ThirdPageGroupInfo
 
 \vfill\begin{raggedright}
-    \noindent \zihao{4}\setlength{\baselineskip}{28bp}
-{\bfseries 论文提交日期：} \ustb@Date
-
-\noindent\vskip1em {\bfseries 学位授予单位：北\ 京\ 科\ 技\ 大\ 学}
+    \noindent\zihao{4}\setlength{\baselineskip}{28bp}%
+\noindent{\bfseries 论文提交日期：} \ustb@Date\par
+\vskip1em
+\noindent{\bfseries 学位授予单位：北\ 京\ 科\ 技\ 大\ 学}
 \end{raggedright}
 
 \vfill\vspace*{1.2cm}
@@ -663,7 +663,7 @@ ABSTRACT \addcontentsline{toc}{chapter}{ABSTRACT}
     chapter/beforeskip=-3bp,
     chapter/afterskip=23bp,
     chapter/pagestyle=fancy,
-    section/format = \heiti\bfseries\zihao{4},
+    section/format = \heiti\bfseries\zihao{-3},
     section/beforeskip = 13bp,
     section/afterskip = 13bp,
     subsection/format = \heiti\bfseries\zihao{4},

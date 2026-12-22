@@ -10,8 +10,8 @@
     autopunct=true,
     hyperref=true]{biblatex}
 \addbibresource{myrefs.bib}
-% 长英文题名允许行尾留白，并禁止单条文献跨页拆出孤行。
-\AtBeginBibliography{\raggedright\interlinepenalty=10000\relax}
+% 参考文献环境内禁止单条文献跨页拆出孤行，保留默认两端对齐
+\AtBeginBibliography{\interlinepenalty=10000\relax}
 
 \usepackage{tabularx}
 \usepackage{amsmath}
@@ -78,7 +78,7 @@
 \EnglishSubmissionDate{Dec, 2026}
 
 \begin{document}
-\raggedbottom
+\flushbottom
 
 \TitlePage
 \SecondPage
@@ -104,7 +104,8 @@
   \pretolerance=10000\relax
   \tolerance=10000\relax
   \hyphenpenalty=10000\relax
-  \emergencystretch=3em\relax
+  \exhyphenpenalty=10000\relax
+  \emergencystretch=2em\relax
   \interlinepenalty=10000\relax
   \printbibliography[heading=bibintoc]
 }

@@ -293,22 +293,16 @@ w_b&=2.62h_b,
 
 图~\ref{fig:ch5_compare}中的两组样本反映了不同的检测改善。第一组中，子图（a）的基线模型未检出目标，子图（b）的组合模型以0.28的置信度给出检测框，高于本文0.25的在线判定门限，体现了组合结构对弱小目标漏检的改善。第二组中，子图（c）和子图（d）均已正确检出目标，置信度分别为0.32和0.40；该组差异在于组合模型增强了目标响应，而不是将漏检转变为检出。置信度提高并不直接代表定位精度同步提高，目标框的定位质量仍需结合IoU等指标评价。两组图片用于直观展示检出与否及置信响应的差异，整体性能仍以消融实验和仿真统计结果为准。
 
-\begin{figure}[p]
+\begin{figure}[htbp]
 \centering
-\subfloat[样本一：基线模型]{\includegraphics[width=0.92\textwidth]{images/pictures/compare_01_baseline.png}}
-\par\vspace{8pt}
-\subfloat[样本一：协同模型]{\includegraphics[width=0.92\textwidth]{images/pictures/compare_01_combined.png}}
+\subfloat[样本一：基线模型]{\includegraphics[width=0.48\textwidth]{images/pictures/compare_01_baseline.png}}%
+\hfill
+\subfloat[样本一：协同模型]{\includegraphics[width=0.48\textwidth]{images/pictures/compare_01_combined.png}}\\[6pt]
+\subfloat[样本二：基线模型]{\includegraphics[width=0.48\textwidth]{images/pictures/compare_02_baseline.png}}%
+\hfill
+\subfloat[样本二：协同模型]{\includegraphics[width=0.48\textwidth]{images/pictures/compare_02_combined.png}}
 \bicaption{基线与协同模型的典型检测样本对比（绿框为无人机检测结果）}{Comparison of representative detection samples between baseline and collaborative models (green boxes indicate UAV detections)}
 \label{fig:ch5_compare}
-\end{figure}
-
-\begin{figure}[p]
-\ContinuedFloat
-\centering
-\subfloat[样本二：基线模型]{\includegraphics[width=0.92\textwidth]{images/pictures/compare_02_baseline.png}}
-\par\vspace{8pt}
-\subfloat[样本二：协同模型]{\includegraphics[width=0.92\textwidth]{images/pictures/compare_02_combined.png}}
-\bicaption{基线与协同模型的典型检测样本对比（续；绿框为无人机检测结果）}{Comparison of representative detection samples between baseline and collaborative models (continued; green boxes indicate UAV detections)}
 \end{figure}
 \FloatBarrier
 
