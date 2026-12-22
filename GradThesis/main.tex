@@ -92,6 +92,9 @@
 \pagenumbering{arabic}\setcounter{page}{1}
 \pagestyle{fancy}
 
+% 正文起不再强制奇数页起始，避免空白页
+\let\cleardoublepage=\clearpage
+
 \include{contents/chap1}
 \include{contents/chap2}
 \include{contents/chap3}

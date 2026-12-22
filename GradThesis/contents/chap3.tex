@@ -69,7 +69,7 @@
 \bicaption{距离威胁分级及界面表现}{Distance threat levels and interface indicators}
 \label{tab:ch3_threat}
 \zihao{5}
-\begin{tabularx}{\textwidth}{P{0.28\textwidth} P{0.13\textwidth} P{0.10\textwidth} Q}
+\begin{tabularx}{\textwidth}{P{0.32\textwidth} P{0.13\textwidth} P{0.10\textwidth} Q}
 \toprule
 \textbf{条件} & \textbf{等级} & \textbf{颜色} & \textbf{界面含义} \\
 \midrule
@@ -125,8 +125,6 @@ $z\geq8$\,m & 安全 & 绿色 & 目标位于当前远界之外 \\
 
 \section{系统测试}
 
-\subsection{性能测试}
-
 性能测试关注系统在正常运行条件下的处理速度和资源占用。分别使用 GPU 加速和 CPU 运行检测模型，在三种输入源下各连续运行5分钟，记录处理帧率、各阶段耗时和内存占用，结果见表~\ref{tab:ch3_perf_test}。
 
 \begin{table}[htbp]
@@ -153,33 +151,3 @@ GPU 显存 & 满载运行 & 1.8--2.2\,GB & 含模型参数和中间特征图 \\
 \end{table}
 
 从测试结果看，系统在 GPU 加速下的处理帧率与仿真帧流的30\,fps基本匹配，能够实时处理；各阶段耗时分布中模型推理占主要部分，跟踪定位和界面刷新开销较小。CPU 降级模式下帧率约为5\,fps，虽然较慢但可正常运行，适合无 GPU 环境下的功能验证。内存和显存占用在满载后保持稳定，没有发现明显的持续增长。
-
-\subsection{异常处理测试}
-
-异常处理测试模拟系统运行中可能遇到的各类异常场景，检查系统能否正确应对而不崩溃，同时给出合理的降级行为。测试项和结果见表~\ref{tab:ch3_excep_test}。
-
-\begin{table}[htbp]
-\centering
-\bicaption{异常处理测试项及结果}{Exception handling test items and results}
-\label{tab:ch3_excep_test}
-\zihao{5}
-\setlength{\tabcolsep}{3.2pt}
-\begin{tabularx}{\textwidth}{@{}P{0.245\textwidth} P{0.165\textwidth} P{0.218\textwidth} Q@{}}
-\toprule
-\textbf{异常场景} & \textbf{触发方式} & \textbf{预期行为} & \textbf{实际结果} \\
-\midrule
-仿真帧流断开 & 强制关闭 TCP 服务器 & 停止接收图像，等待重连 & 正常；持续尝试重连，界面提示等待中 \\
-摄像头不可用 & 连接不存在的摄像头 & 提示设备不可用，不崩溃 & 正常；切换到其他可用输入 \\
-视频文件损坏 & 加载损坏的 MP4 & 打开失败提示，不崩溃 & 正常；日志记录错误，可选其他文件 \\
-画面全黑或静止 & 切换到无目标画面 & 保持搜索状态，不建立锁定 & 正常；检测置信度持续低于阈值 \\
-目标长时间不出现 & 仿真场景中关闭目标 & 保持搜索，不产生假定位 & 正常；状态灯保持灰色搜索 \\
-参数配置损坏 & 修改 JSON 配置文件为无效 & 使用默认值启动 & 正常；日志提示配置损坏，使用内置默认值 \\
-配置文件缺失 & 删除配置文件 & 使用默认值启动 & 正常；启动时自动创建默认配置 \\
-模型文件缺失 & 将 best.pt 替换为不存在的\mbox{路径} & 启动时提示并退出 & 正常；启动日志报告文件未找到 \\
-检测模型加载失败 & 路径存在但文件损坏 & 启动时提示并退出 & 正常；报告权重文件损坏 \\
-处理过程中显存不足 & GPU 显存持续占用其他程序 & 模型加载失败，提示降级 & 正常；CPU 模式可手动启用 \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-从结果看，系统在各项异常下均能按预期行为应对，不会因单个异常导致整体崩溃；可恢复的异常会自动尝试恢复，不可恢复的异常会给出明确提示并安全退出。其中参数配置损坏和缺失时自动回退到默认值的行为，保证了系统即使在配置文件意外损坏的情况下仍可正常启动。
