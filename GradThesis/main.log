@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  22 DEC 2026 19:05
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.19)  22 DEC 2026 20:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1658,7 +1658,7 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * bindingoffset: 28.45274pt
-* modes: includefoot 
+* modes: includefoot twoside 
 * h-part:(L,W,R)=(85.35826pt, 398.33861pt, 85.35826pt)
 * v-part:(T,H,B)=(85.35826pt, 702.2139pt, 57.47469pt)
 * \paperwidth=597.50787pt
@@ -1672,7 +1672,7 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 * \headsep=27.50273pt
 * \topskip=12.0pt
 * \footskip=19.07124pt
-* \marginparwidth=38.0pt
+* \marginparwidth=88.0pt
 * \marginparsep=7.0pt
 * \columnsep=10.0pt
 * \skip\footins=10.8pt plus 4.0pt minus 2.0pt
@@ -1680,8 +1680,8 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 * \voffset=0.0pt
 * \mag=1000
 * \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
+* \@twosidetrue
+* \@mparswitchtrue
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
@@ -1760,41 +1760,17 @@ Package fontspec Info:
 
 ] [2
 
-
 ] [3
 
 ] [4
 
+] [5] [6
+
 ]
 Package hyperref Info: Option `pageanchor' set `true' on input line 85.
-
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 86.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 86.
-
 \openout2 = `contents/abstract.aux'.
 
-(contents/abstract.tex
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 1.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 1.
-
+ (contents/abstract.tex
 
 Package fontspec Info: 
 (fontspec)             Could not resolve font "SimHei/BI" (it probably doesn't
@@ -1823,73 +1799,24 @@ Package fontspec Info:
 ;"
 
 
+
 LaTeX Font Warning: Font shape `TU/SimHei(0)/b/n' undefined
 (Font)              using `TU/SimHei(0)/m/n' instead on input line 1.
-
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 15.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 15.
 
 [1
 
 
 
+] [2
 
-]
+] [3
 
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 17.
+] [4
 
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 17.
-
-[2
-
-
-])
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 89.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 89.
-
-(main.toc
+]) (main.toc
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 32.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 32.
-
-[3
-
+ [5
 
 
 
@@ -1897,51 +1824,24 @@ ine 32.
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [4])
+ [6])
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
 
-[5] [6
-
+[7] [8
 
 ]
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 99.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 99.
-
 \openout2 = `contents/chap1.aux'.
 
-(contents/chap1.tex
+ (contents/chap1.tex
 \bfseries 1
 Package newfloat Info: Setting Plan B file extension to `lof'... on input line 
 1.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 16.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 16.
-
-[1
-
+ [1
 
 
 
@@ -1972,20 +1872,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 13.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 13.
-
-[9
+ [9
 
 
 
@@ -2024,20 +1911,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 24.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 24.
-
-[19
+ [19
 
 
 
@@ -2064,30 +1938,14 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 [25]
 \openout2 = `contents/chap4.aux'.
 
- (contents/chap4.tex
-\bfseries 4
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 20.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 20.
-
-[26
+ (contents/chap4.tex [26
 
 
 
 
 ]
+\bfseries 4
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [27]
@@ -2100,6 +1958,9 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [30]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [31]
 Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on in
 put line 111.
 Package hyperref Info: bookmark level for unknown algorithmEng defaults to 0 on
@@ -2107,24 +1968,21 @@ Package hyperref Info: bookmark level for unknown algorithmEng defaults to 0 on
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [31]
-[32]
+ [32]
+[33]
 File: images/pictures/dashboard_statemachine.png Graphic file (type bmp)
 <images/pictures/dashboard_statemachine.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [33]
+ [34]
 File: images/pictures/sim_angle_error_2panel.pdf Graphic file (type pdf)
 <use images/pictures/sim_angle_error_2panel.pdf>
 
 Underfull \vbox (badness 1655) has occurred while \output is active []
 
- [34]
-Underfull \vbox (badness 1163) has occurred while \output is active []
-
  [35]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 1163) has occurred while \output is active []
 
  [36]
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -2133,16 +1991,19 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [38]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [39]
 File: images/pictures/chart_threshold.png Graphic file (type bmp)
 <images/pictures/chart_threshold.png>
 
 Underfull \vbox (badness 5771) has occurred while \output is active []
 
- [39]
+ [40]
 File: images/pictures/chart_size.png Graphic file (type bmp)
 <images/pictures/chart_size.png>
 )
-[40] [41]
+[41] [42]
 \openout2 = `contents/chap5.aux'.
 
  (contents/chap5.tex
@@ -2150,20 +2011,7 @@ File: images/pictures/chart_size.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 15.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 15.
-
-[42
+ [43
 
 
 
@@ -2171,36 +2019,36 @@ ine 15.
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [43]
+ [44]
 File: images/pictures/network_arch.pdf Graphic file (type pdf)
 <use images/pictures/network_arch.pdf>
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [44]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [45]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [46]
-[47]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [48]
+ [47]
+[48]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [49]
 File: images/pictures/training_curves_p2ema.pdf Graphic file (type pdf)
 <use images/pictures/training_curves_p2ema.pdf>
 
-[49] [50]
+[50] [51]
 Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [51]
-Underfull \vbox (badness 4713) has occurred while \output is active []
 
  [52]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 4713) has occurred while \output is active []
 
  [53]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [54]
 File: images/pictures/compare_01_baseline.png Graphic file (type bmp)
 <images/pictures/compare_01_baseline.png>
 File: images/pictures/compare_01_combined.png Graphic file (type bmp)
@@ -2210,34 +2058,34 @@ File: images/pictures/compare_02_baseline.png Graphic file (type bmp)
 File: images/pictures/compare_02_combined.png Graphic file (type bmp)
 <images/pictures/compare_02_combined.png>
 
-[54]
+[55]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [55]
+ [56]
 File: images/pictures/pr_curve_p2ema.png Graphic file (type bmp)
 <images/pictures/pr_curve_p2ema.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [56]
-[57]
+ [57]
+[58]
 File: images/pictures/confusion_matrix_p2ema.png Graphic file (type bmp)
 <images/pictures/confusion_matrix_p2ema.png>
 
 Underfull \vbox (badness 3148) has occurred while \output is active []
 
- [58]
-[59]
+ [59]
+[60]
 File: images/pictures/deadzone_before_after.pdf Graphic file (type pdf)
 <use images/pictures/deadzone_before_after.pdf>
- [60]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
  [61]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [62])
-[63]
+ [62]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [63])
+[64]
 \openout2 = `contents/chap6.aux'.
 
  (contents/chap6.tex
@@ -2245,25 +2093,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 21.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 21.
-
-[64
+ [65
 
 
 
 
-]) [65]
+])
+[66]
 
 Package fontspec Info: 
 (fontspec)             Could not resolve font "FangSong/BI" (it probably
@@ -2292,141 +2128,71 @@ Package fontspec Info:
 xt;"
 
 
-Underfull \hbox (badness 5077) in paragraph at lines 119--119
+Underfull \hbox (badness 5077) in paragraph at lines 110--110
 []\TU/TimesNewRoman(0)/m/n/12.045 REDMON J, DIVVALA S, GIRSHICK R, et al. You O
 nly Look
  []
 
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 119.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 119.
-
-[66
+[67
 
 
 
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 []\TU/TimesNewRoman(0)/m/n/12.045 ZHANG H, LI F, LIU S, et al. DINO: DETR with
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 []\TU/TimesNewRoman(0)/m/n/12.045 OUYANG D, HE S, ZHANG G,
  []
 
-[67] [68] [69] [70]
-Underfull \hbox (badness 5681) in paragraph at lines 119--119
+[68] [69] [70] [71]
+Underfull \hbox (badness 5681) in paragraph at lines 110--110
 \TU/TimesNewRoman(0)/m/n/12.045 with Deep Convolutional Neural Networks[]C[]\TU
 /lmtt/m/n/12.045 //\TU/TimesNewRoman(0)/m/n/12.045 Advances in Neural
  []
 
-[71] [72]
+[72] [73]
 \openout2 = `contents/thanks.aux'.
 
- (contents/thanks.tex)
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 124.
+ (contents/thanks.tex [74
 
 
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 124.
-
-[73
-
-
+]) [75
 
 ]
 \openout2 = `contents/mresume.aux'.
 
- (contents/mresume.tex)
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 125.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 125.
-
-[74
+ (contents/mresume.tex [76
 
 
 
 
+]) [77
 
 ]
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 127.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 127.
-
-[75
+[78
 
 
 
+] [79
 
-]
+] [80
 
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 128.
-
-
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 128.
-
-[76
-
+] [81
 
 ]
 \openout2 = `contents/dataset.aux'.
 
- (contents/dataset.tex)
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 128.
+ (contents/dataset.tex [82
 
 
-Package fancyhdr Warning: \fancyfoot's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 128.
+]) [83
 
-[77
+]
 
-
-
-] 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
 (main.aux (contents/abstract.aux) (contents/chap1.aux) (contents/chap2.aux)
 (contents/chap3.aux) (contents/chap4.aux) (contents/chap5.aux)
@@ -2449,10 +2215,10 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 Here is how much of TeX's memory you used:
  33126 strings out of 402987
  721375 string characters out of 5448523
- 1736990 words of memory out of 5000000
+ 1737063 words of memory out of 5000000
  61310 multiletter control sequences out of 15000+600000
  644090 words of font info for 171 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 107i,14n,125p,1199b,5212s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,14n,125p,1199b,5216s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (87 pages).
+Output written on main.pdf (97 pages).

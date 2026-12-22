@@ -9,7 +9,7 @@
 \ifustbMacFonts
   \PassOptionsToClass{fontset=none}{ctexbook}
 \fi
-\LoadClass[zihao=-4,a4paper,oneside]{ctexbook}
+\LoadClass[zihao=-4,a4paper,twoside,openright]{ctexbook}
 \RequirePackage{calc,etoolbox,expl3,xparse}
 
 \RequirePackage[x11names,svgnames,table]{xcolor}
@@ -302,7 +302,7 @@
 \ProvideDocumentCommand{\ChineseKeywords}{m}{\gdef\ustb@ChineseKeywords{#1}}
 \gdef\ustb@ChineseKeywords{}
 
-\RequirePackage{fancyhdr}
+\RequirePackage[twoside]{fancyhdr}
 
 
 % 正文浮动表格与算法统一采用五号字，表格采用 1.25 行距与标准 6pt 列间距
@@ -510,11 +510,7 @@ University of Science and Technology Beijing
 \end{raggedright}
 
 \vfill\vspace*{1.2cm}
-\clearpage
-% 第三页后插入空白页作为第4页
-\thispagestyle{empty}
-\mbox{}
-\clearpage
+\cleardoublepage
 \hypersetup{pageanchor=true}
 }
 
