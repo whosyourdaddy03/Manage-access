@@ -1,5 +1,5 @@
 \contentsline {chapter}{摘要}{I}{chapter*.2}%
-\contentsline {chapter}{ABSTRACT}{III}{section*.3}%
+\contentsline {chapter}{ABSTRACT}{II}{section*.3}%
 \contentsline {chapter}{\numberline {\bfseries 1\hspace {.3em}}引言}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}研究背景与意义}{1}{section.1.1}%
 \contentsline {subsection}{\numberline {1.1.1}低空无人机安全监视需求}{1}{subsection.1.1.1}%
@@ -72,22 +72,22 @@
 \contentsline {section}{\numberline {5.4}模型实现}{48}{section.5.4}%
 \contentsline {subsection}{\numberline {5.4.1}模型构建与检查}{48}{subsection.5.4.1}%
 \contentsline {subsection}{\numberline {5.4.2}数据集训练}{48}{subsection.5.4.2}%
-\contentsline {subsection}{\numberline {5.4.3}仿真样本处理与微调训练}{50}{subsection.5.4.3}%
-\contentsline {subsection}{\numberline {5.4.4}模型推理及检测结果输出}{53}{subsection.5.4.4}%
-\contentsline {section}{\numberline {5.5}实验验证}{54}{section.5.5}%
-\contentsline {subsection}{\numberline {5.5.1}实验设置与评价指标}{55}{subsection.5.5.1}%
-\contentsline {subsection}{\numberline {5.5.2}消融实验}{56}{subsection.5.5.2}%
-\contentsline {subsection}{\numberline {5.5.3}主流检测模型对比}{59}{subsection.5.5.3}%
+\contentsline {subsection}{\numberline {5.4.3}仿真样本处理与微调训练}{51}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}模型推理及检测结果输出}{52}{subsection.5.4.4}%
+\contentsline {section}{\numberline {5.5}实验验证}{53}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}实验设置与评价指标}{54}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}消融实验}{55}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}主流检测模型对比}{58}{subsection.5.5.3}%
 \contentsline {subsection}{\numberline {5.5.4}仿真微调前后对比}{59}{subsection.5.5.4}%
 \contentsline {subsection}{\numberline {5.5.5}不同距离区间的检测结果}{60}{subsection.5.5.5}%
 \contentsline {section}{\numberline {5.6}结果分析}{61}{section.5.6}%
-\contentsline {chapter}{\numberline {\bfseries 6\hspace {.3em}}总结与展望}{65}{chapter.6}%
-\contentsline {section}{\numberline {6.1}全文工作总结}{65}{section.6.1}%
-\contentsline {section}{\numberline {6.2}不足与后续工作}{65}{section.6.2}%
-\contentsline {chapter}{参考文献}{67}{chapter*.30}%
-\contentsline {chapter}{致谢}{74}{chapter*.32}%
-\contentsline {chapter}{作者简历及在学研究成果}{75}{chapter*.34}%
-\contentsline {chapter}{独创性声明}{76}{chapter*.40}%
-\contentsline {chapter}{关于论文使用授权的说明}{77}{chapter*.42}%
-\contentsline {chapter}{学位论文数据集}{78}{chapter*.44}%
+\contentsline {chapter}{\numberline {\bfseries 6\hspace {.3em}}总结与展望}{64}{chapter.6}%
+\contentsline {section}{\numberline {6.1}全文工作总结}{64}{section.6.1}%
+\contentsline {section}{\numberline {6.2}不足与后续工作}{64}{section.6.2}%
+\contentsline {chapter}{参考文献}{66}{chapter*.30}%
+\contentsline {chapter}{致谢}{73}{chapter*.32}%
+\contentsline {chapter}{作者简历及在学研究成果}{74}{chapter*.34}%
+\contentsline {chapter}{独创性声明}{75}{chapter*.40}%
+\contentsline {chapter}{关于论文使用授权的说明}{76}{chapter*.42}%
+\contentsline {chapter}{学位论文数据集}{77}{chapter*.44}%
 \contentsfinish 

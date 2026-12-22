@@ -9,7 +9,7 @@
 \ifustbMacFonts
   \PassOptionsToClass{fontset=none}{ctexbook}
 \fi
-\LoadClass[zihao=-4,a4paper,twoside]{ctexbook}
+\LoadClass[zihao=-4,a4paper,oneside]{ctexbook}
 \RequirePackage{calc,etoolbox,expl3,xparse}
 
 \RequirePackage[x11names,svgnames,table]{xcolor}
@@ -510,7 +510,11 @@ University of Science and Technology Beijing
 \end{raggedright}
 
 \vfill\vspace*{1.2cm}
-\cleardoublepage
+\clearpage
+% 第三页后插入空白页作为第4页
+\thispagestyle{empty}
+\mbox{}
+\clearpage
 \hypersetup{pageanchor=true}
 }
 
