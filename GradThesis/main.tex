@@ -116,11 +116,12 @@
 \include{contents/chap5}
 \include{contents/chap6}
 
-% 参考文献区域：禁止西文单词中间断词（满足"单词不换行"），
-% 但不拉伸词间距（满足"字间距不大面积空白"）。
+% 参考文献区域内禁止西文断词（局部生效，不影响正文）
 {%
+  \pretolerance=10000\relax
+  \tolerance=10000\relax
   \hyphenpenalty=10000\relax
-  \exhyphenpenalty=10000\relax
+  \emergencystretch=3em\relax
   \printbibliography[heading=bibintoc]
 }
 \label{LastBodyPage}
